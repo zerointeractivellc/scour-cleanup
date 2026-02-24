@@ -1,0 +1,2686 @@
+# Greek translation for bleachbit
+# Copyright (c) 2010 Rosetta Contributors and Canonical Ltd 2010
+# This file is distributed under the same license as the Scour package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2010.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: bleachbit\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-27 08:54-0700\n"
+"PO-Revision-Date: 2026-01-22 06:04+0000\n"
+"Last-Translator: \"Vasilis K.\" <skyhirules@gmail.com>\n"
+"Language-Team: Greek <https://hosted.weblate.org/projects/bleachbit/main/el/"
+">\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.16-dev\n"
+"X-Launchpad-Export-Date: 2021-06-15 14:28+0000\n"
+
+#: ../cleaners/realplayer.xml ../cleaners/windows_media_player.xml
+#: ../cleaners/audacious.xml ../cleaners/exaile.xml ../cleaners/winamp.xml
+#: ../cleaners/vlc.xml
+msgid "Media player"
+msgstr "Αναπαραγωγέας πολυμέσων"
+
+#: ../cleaners/realplayer.xml ../cleaners/librewolf.xml ../cleaners/safari.xml
+#: ../cleaners/waterfox.xml ../cleaners/epiphany.xml ../cleaners/zen.xml
+#: ../cleaners/konqueror.xml ../cleaners/silverlight.xml
+#: ../cleaners/chromium.xml ../cleaners/slack.xml ../cleaners/thunderbird.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml ../cleaners/liferea.xml
+#: ../cleaners/brave.xml ../cleaners/seamonkey.xml ../cleaners/flash.xml
+#: ../cleaners/google_chrome.xml ../cleaners/internet_explorer.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml ../cleaners/discord.xml
+msgid "Cookies"
+msgstr "Cookies"
+
+#: ../cleaners/realplayer.xml ../cleaners/librewolf.xml ../cleaners/safari.xml
+#: ../cleaners/waterfox.xml ../cleaners/epiphany.xml ../cleaners/zen.xml
+#: ../cleaners/konqueror.xml ../cleaners/silverlight.xml
+#: ../cleaners/chromium.xml ../cleaners/slack.xml ../cleaners/thunderbird.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml ../cleaners/liferea.xml
+#: ../cleaners/brave.xml ../cleaners/seamonkey.xml ../cleaners/flash.xml
+#: ../cleaners/google_chrome.xml ../cleaners/internet_explorer.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml ../cleaners/discord.xml
+msgid ""
+"Delete cookies, which contain information such as web site preferences, "
+"authentication, and tracking identification"
+msgstr ""
+"Διαγραφή των cookies, που περιέχουν πληροφορίες όπως προτιμήσεις "
+"ιστοσελίδων, πιστοποίηση και καταγραφή αναγνώρισης"
+
+#: ../cleaners/realplayer.xml ../cleaners/bash.xml ../cleaners/elinks.xml
+#: ../cleaners/easytag.xml ../cleaners/safari.xml ../cleaners/chromium.xml
+#: ../cleaners/sqlite3.xml ../cleaners/windows_defender.xml
+#: ../cleaners/slack.xml ../cleaners/brave.xml ../cleaners/nautilus.xml
+#: ../cleaners/links2.xml ../cleaners/d4x.xml ../cleaners/libreoffice.xml
+#: ../cleaners/seamonkey.xml ../cleaners/google_chrome.xml ../cleaners/mc.xml
+#: ../cleaners/tortoisesvn.xml ../cleaners/internet_explorer.xml
+#: ../cleaners/winrar.xml ../cleaners/microsoft_edge.xml ../cleaners/vim.xml
+#: ../cleaners/opera.xml ../cleaners/discord.xml ../cleaners/octave.xml
+msgid "History"
+msgstr "Ιστορικό"
+
+#: ../cleaners/realplayer.xml ../cleaners/easytag.xml ../cleaners/filezilla.xml
+#: ../cleaners/gnome.xml ../cleaners/windows_defender.xml
+#: ../cleaners/nautilus.xml ../cleaners/links2.xml ../cleaners/d4x.xml
+#: ../cleaners/libreoffice.xml ../cleaners/mc.xml ../cleaners/tortoisesvn.xml
+#: ../cleaners/internet_explorer.xml ../cleaners/winrar.xml
+#: ../cleaners/amule.xml ../bleachbit/Cleaner.py
+msgid "Delete the usage history"
+msgstr "Διαγραφή ιστορικού χρήσης"
+
+#: ../cleaners/realplayer.xml ../cleaners/miro.xml ../cleaners/audacious.xml
+#: ../cleaners/yahoo_messenger.xml ../cleaners/easytag.xml
+#: ../cleaners/warzone2100.xml ../cleaners/gpodder.xml ../cleaners/exaile.xml
+#: ../cleaners/windows_defender.xml ../cleaners/smartftp.xml
+#: ../cleaners/hippo_opensim_viewer.xml ../cleaners/zoom.xml
+#: ../cleaners/teamviewer.xml ../cleaners/internet_explorer.xml
+#: ../cleaners/screenlets.xml ../cleaners/gftp.xml ../cleaners/amule.xml
+#: ../cleaners/vuze.xml ../bleachbit/Cleaner.py
+msgid "Logs"
+msgstr "Αρχεία καταγραφής"
+
+#: ../cleaners/realplayer.xml ../cleaners/miro.xml ../cleaners/audacious.xml
+#: ../cleaners/yahoo_messenger.xml ../cleaners/warzone2100.xml
+#: ../cleaners/gpodder.xml ../cleaners/exaile.xml
+#: ../cleaners/windows_defender.xml ../cleaners/smartftp.xml
+#: ../cleaners/hippo_opensim_viewer.xml ../cleaners/zoom.xml
+#: ../cleaners/teamviewer.xml ../cleaners/internet_explorer.xml
+#: ../cleaners/screenlets.xml ../cleaners/gftp.xml ../cleaners/amule.xml
+#: ../cleaners/vuze.xml ../bleachbit/Cleaner.py
+msgid "Delete the logs"
+msgstr "Διαγραφή αρχείων καταγραφής"
+
+#: ../cleaners/xine.xml ../cleaners/miro.xml ../cleaners/silverlight.xml
+#: ../cleaners/flash.xml
+msgid "Multimedia viewer"
+msgstr "Προβολέας πολυμέσων"
+
+#: ../cleaners/xine.xml ../cleaners/miro.xml ../cleaners/amsn.xml
+#: ../cleaners/librewolf.xml ../cleaners/rhythmbox.xml ../cleaners/beagle.xml
+#: ../cleaners/windows_media_player.xml ../cleaners/audacious.xml
+#: ../cleaners/yahoo_messenger.xml ../cleaners/pidgin.xml
+#: ../cleaners/secondlife_viewer.xml ../cleaners/safari.xml
+#: ../cleaners/waterfox.xml ../cleaners/emesene.xml ../cleaners/nexuiz.xml
+#: ../cleaners/java.xml ../cleaners/epiphany.xml ../cleaners/gpodder.xml
+#: ../cleaners/geary.xml ../cleaners/zen.xml ../cleaners/thumbnails.xml
+#: ../cleaners/exaile.xml ../cleaners/chromium.xml ../cleaners/slack.xml
+#: ../cleaners/smartftp.xml ../cleaners/thunderbird.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml ../cleaners/liferea.xml
+#: ../cleaners/hippo_opensim_viewer.xml ../cleaners/adobe_reader.xml
+#: ../cleaners/brave.xml ../cleaners/zoom.xml ../cleaners/evolution.xml
+#: ../cleaners/seamonkey.xml ../cleaners/flash.xml
+#: ../cleaners/google_chrome.xml ../cleaners/tremulous.xml
+#: ../cleaners/internet_explorer.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/gftp.xml ../cleaners/kde.xml ../cleaners/vuze.xml
+#: ../cleaners/opera.xml ../cleaners/discord.xml ../bleachbit/Cleaner.py
+msgid "Cache"
+msgstr "Προσωρινή μνήμη"
+
+#: ../cleaners/xine.xml ../cleaners/dnf.xml ../cleaners/miro.xml
+#: ../cleaners/amsn.xml ../cleaners/librewolf.xml ../cleaners/rhythmbox.xml
+#: ../cleaners/beagle.xml ../cleaners/yum.xml
+#: ../cleaners/windows_media_player.xml ../cleaners/audacious.xml
+#: ../cleaners/yahoo_messenger.xml ../cleaners/pidgin.xml
+#: ../cleaners/secondlife_viewer.xml ../cleaners/pacman.xml
+#: ../cleaners/waterfox.xml ../cleaners/nexuiz.xml ../cleaners/java.xml
+#: ../cleaners/gpodder.xml ../cleaners/geary.xml ../cleaners/zen.xml
+#: ../cleaners/thumbnails.xml ../cleaners/exaile.xml
+#: ../cleaners/windows_explorer.xml ../cleaners/smartftp.xml
+#: ../cleaners/apt.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/liferea.xml ../cleaners/hippo_opensim_viewer.xml
+#: ../cleaners/adobe_reader.xml ../cleaners/zoom.xml ../cleaners/evolution.xml
+#: ../cleaners/flash.xml ../cleaners/internet_explorer.xml ../cleaners/gftp.xml
+#: ../cleaners/kde.xml ../cleaners/vuze.xml ../bleachbit/Cleaner.py
+msgid "Delete the cache"
+msgstr "Διαγραφή προσωρινής μνήμης"
+
+#: ../cleaners/paint.xml ../cleaners/microsoft_office.xml
+#: ../cleaners/windows_media_player.xml ../cleaners/wordpad.xml
+#: ../cleaners/audacious.xml ../cleaners/filezilla.xml
+#: ../cleaners/windows_explorer.xml ../cleaners/smartftp.xml
+#: ../cleaners/winamp.xml ../cleaners/adobe_reader.xml ../cleaners/winzip.xml
+#: ../cleaners/teamviewer.xml ../cleaners/vlc.xml ../bleachbit/Cleaner.py
+msgid "Most recently used"
+msgstr "Τα πιο πρόσφατα χρησιμοποιημένα"
+
+#: ../cleaners/paint.xml ../cleaners/microsoft_office.xml
+#: ../cleaners/windows_media_player.xml ../cleaners/wordpad.xml
+#: ../cleaners/windows_explorer.xml ../cleaners/smartftp.xml
+#: ../cleaners/winamp.xml ../cleaners/winzip.xml ../cleaners/teamviewer.xml
+#: ../cleaners/vlc.xml
+msgid "Delete the most recently used list"
+msgstr "Διαγραφή λίστας των πρόσφατα χρησιμοποιημένων αρχείων"
+
+#: ../cleaners/dnf.xml ../cleaners/yum.xml ../cleaners/pacman.xml
+#: ../cleaners/apt.xml ../cleaners/snap.xml
+msgid "Package manager"
+msgstr "Διαχειριστής πακέτων"
+
+#: ../cleaners/dnf.xml
+msgid "Remove packages that were formerly dependencies"
+msgstr "Απομάκρυνση πακέτων που ήταν παλαιότερα εξαρτήσεις"
+
+#: ../cleaners/dnf.xml
+msgid ""
+"Carefully review the list of packages that will be removed by running \"dnf "
+"list autoremove\"."
+msgstr ""
+"Εξετάστε προσεκτικά τη λίστα των πακέτων που θα απομακρυνθούν, εκτελώντας "
+"\"dnf list autoremove\"."
+
+#: ../cleaners/amsn.xml ../cleaners/yahoo_messenger.xml ../cleaners/pidgin.xml
+#: ../cleaners/emesene.xml ../cleaners/slack.xml ../cleaners/hexchat.xml
+#: ../cleaners/zoom.xml ../cleaners/skype.xml ../cleaners/discord.xml
+msgid "Chat client"
+msgstr "Εφαρμογή συνομιλίας (chat client)"
+
+#: ../cleaners/amsn.xml ../cleaners/yahoo_messenger.xml ../cleaners/pidgin.xml
+#: ../cleaners/emesene.xml ../cleaners/hexchat.xml ../cleaners/skype.xml
+#: ../cleaners/seamonkey.xml
+msgid "Chat logs"
+msgstr "Αρχεία καταγραφής συνομιλίας"
+
+#: ../cleaners/amsn.xml ../cleaners/yahoo_messenger.xml ../cleaners/pidgin.xml
+#: ../cleaners/emesene.xml ../cleaners/hexchat.xml ../cleaners/skype.xml
+#: ../cleaners/seamonkey.xml
+msgid "Delete the chat logs"
+msgstr "Διαγραφή αρχείων καταγραφής συνομιλιών"
+
+#: ../cleaners/librewolf.xml ../cleaners/elinks.xml ../cleaners/safari.xml
+#: ../cleaners/waterfox.xml ../cleaners/epiphany.xml ../cleaners/zen.xml
+#: ../cleaners/konqueror.xml ../cleaners/chromium.xml ../cleaners/palemoon.xml
+#: ../cleaners/firefox.xml ../cleaners/brave.xml ../cleaners/links2.xml
+#: ../cleaners/seamonkey.xml ../cleaners/google_chrome.xml
+#: ../cleaners/internet_explorer.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/opera.xml
+msgid "Web browser"
+msgstr "Περιηγητής διαδικτύου"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/windows_defender.xml ../cleaners/palemoon.xml
+#: ../cleaners/firefox.xml ../cleaners/deepscan.xml ../cleaners/amule.xml
+#: ../cleaners/vuze.xml
+msgid "Backup files"
+msgstr "Αντίγραφα ασφαλείας"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/windows_defender.xml ../cleaners/palemoon.xml
+#: ../cleaners/firefox.xml ../cleaners/deepscan.xml ../cleaners/amule.xml
+#: ../cleaners/vuze.xml
+msgid "Delete the backup files"
+msgstr "Διαγραφή των αντιγράφων ασφαλείας"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml
+msgid "Crash reports"
+msgstr "Αναφορές κατάρρευσης"
+
+#: ../cleaners/librewolf.xml ../cleaners/beagle.xml ../cleaners/waterfox.xml
+#: ../cleaners/geary.xml ../cleaners/zen.xml ../cleaners/windows_defender.xml
+#: ../cleaners/thunderbird.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/deepscan.xml ../cleaners/transmission.xml ../cleaners/vuze.xml
+msgid "Delete the files"
+msgstr "Διαγραφή των αρχείων"
+
+#. DOM=Document Object Model
+#. DOM=Document Object Model
+#. DOM=Document Object Model
+#. DOM=Document Object Model
+#. DOM=Document Object Model
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/epiphany.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/palemoon.xml
+#: ../cleaners/firefox.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "DOM Storage"
+msgstr "Αποθήκη δεδομένων DOM"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/epiphany.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/palemoon.xml
+#: ../cleaners/firefox.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "Delete HTML5 cookies"
+msgstr "Διαγραφή HTML5 cookies"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/chromium.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/internet_explorer.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/opera.xml
+msgid "Form history"
+msgstr "Ιστορικό Φορμών"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/internet_explorer.xml
+msgid "A history of forms entered in web sites and in the Search bar"
+msgstr ""
+"Ιστορικό φορμών που καταχωρήθηκαν σε ιστοσελίδες και στη μπάρα Αναζήτησης"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/epiphany.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/thunderbird.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml ../cleaners/brave.xml
+#: ../cleaners/google_chrome.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/opera.xml
+msgid "Passwords"
+msgstr "Κωδικοί πρόσβασης"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/epiphany.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/thunderbird.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml ../cleaners/brave.xml
+#: ../cleaners/google_chrome.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/opera.xml
+msgid ""
+"A database of usernames and passwords as well as a list of sites that should "
+"not store passwords"
+msgstr ""
+"Μια βάση δεδομένων με ονόματα χρηστών και κωδικών πρόσβασης όπως και μια "
+"λίστα με τις ιστοσελίδες που δεν θα έπρεπε να αποθηκεύουν κωδικούς"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/epiphany.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/thunderbird.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml ../cleaners/brave.xml
+#: ../cleaners/google_chrome.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/opera.xml
+msgid "This option will delete your saved passwords."
+msgstr "Αυτή η επιλογή θα διαγράψει τους αποθηκευμένους κωδικούς πρόσβασης."
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/thunderbird.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+msgid "Session restore"
+msgstr "Επαναφορά συνεδρίας"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/thunderbird.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+msgid "Loads the initial session after the browser closes or crashes"
+msgstr ""
+"Φορτώνει την αρχική συνεδρία μετά από κλείσιμο ή κόλλημα του προγράμματος "
+"περιήγησης"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/chromium.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "Site preferences"
+msgstr "Προτιμήσεις ιστοσελίδων"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/chromium.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "Settings for individual sites"
+msgstr "Ρυθμίσεις για μεμονωμένες ιστοσελίδες"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/konqueror.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+msgid "URL history"
+msgstr "Ιστορικό URL"
+
+#: ../cleaners/librewolf.xml ../cleaners/safari.xml ../cleaners/waterfox.xml
+#: ../cleaners/zen.xml ../cleaners/konqueror.xml ../cleaners/palemoon.xml
+#: ../cleaners/firefox.xml ../cleaners/internet_explorer.xml
+msgid "List of visited web pages"
+msgstr "Λίστα ανοιγμένων ιστοσελίδων"
+
+#. TRANSLATORS: Vacuum is a verb.  The term is jargon
+#. from the SQLite database.  Microsoft Access uses
+#. the term 'Compact Database' (which you may translate
+#. instead).  Another synonym is 'defragment.'
+#: ../cleaners/librewolf.xml ../cleaners/yum.xml ../cleaners/safari.xml
+#: ../cleaners/waterfox.xml ../cleaners/gpodder.xml ../cleaners/geary.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/slack.xml
+#: ../cleaners/thunderbird.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/liferea.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml ../cleaners/discord.xml
+#: ../bleachbit/Action.py
+msgid "Vacuum"
+msgstr "Καθαρισμός βάσης δεδομένων"
+
+#: ../cleaners/librewolf.xml ../cleaners/yum.xml ../cleaners/safari.xml
+#: ../cleaners/waterfox.xml ../cleaners/gpodder.xml ../cleaners/geary.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/slack.xml
+#: ../cleaners/thunderbird.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/liferea.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml ../cleaners/discord.xml
+msgid ""
+"Clean database fragmentation to reduce space and improve speed without "
+"removing any data"
+msgstr ""
+"Καθαρισμός κατακερματισμένων κομματιών βάσης δεδομένων για απελευθέρωση "
+"χώρου και βελτίωση ταχύτητας χωρίς την αφαίρεση δεδομένων"
+
+#: ../cleaners/rhythmbox.xml
+msgid "Database"
+msgstr "Βάση δεδομένων"
+
+#: ../cleaners/rhythmbox.xml
+msgid ""
+"Delete the database, which contains information such as play count and last "
+"played"
+msgstr ""
+"Διαγραφή της βάσης δεδομένων που περιέχει πληροφορίες, όπως αριθμό "
+"αναπαραγωγών και τελευταία αναπαραγωγή"
+
+#: ../cleaners/microsoft_office.xml ../cleaners/libreoffice.xml
+#: ../bleachbit/Cleaner.py
+msgid "Office suite"
+msgstr "Σουίτα γραφείου (Office)"
+
+#: ../cleaners/microsoft_office.xml ../cleaners/beagle.xml
+#: ../cleaners/secondlife_viewer.xml ../cleaners/x11.xml ../cleaners/gl-117.xml
+msgid "Debug logs"
+msgstr "Αρχεία καταγραφής αποσφαλματώσεων"
+
+#: ../cleaners/microsoft_office.xml ../cleaners/beagle.xml
+#: ../cleaners/secondlife_viewer.xml ../cleaners/easytag.xml
+#: ../cleaners/x11.xml ../cleaners/gl-117.xml
+msgid "Delete the debug logs"
+msgstr "Διαγραφή αρχείων καταγραφής αποσφαλματώσεων"
+
+#: ../cleaners/bash.xml
+msgid "Shell"
+msgstr "Κέλυφος"
+
+#: ../cleaners/bash.xml ../cleaners/sqlite3.xml ../cleaners/octave.xml
+msgid "Delete the command history"
+msgstr "Διαγραφή ιστορικού εντολών"
+
+#: ../cleaners/bash.xml ../cleaners/google_earth.xml ../cleaners/wine.xml
+#: ../cleaners/silverlight.xml ../cleaners/windows_defender.xml
+#: ../cleaners/winetricks.xml ../cleaners/gimp.xml ../cleaners/adobe_reader.xml
+#: ../cleaners/deepscan.xml ../cleaners/winrar.xml ../cleaners/amule.xml
+#: ../cleaners/kde.xml ../cleaners/vuze.xml ../bleachbit/Cleaner.py
+msgid "Temporary files"
+msgstr "Προσωρινά αρχεία"
+
+#: ../cleaners/bash.xml ../cleaners/google_earth.xml ../cleaners/wine.xml
+#: ../cleaners/silverlight.xml ../cleaners/windows_defender.xml
+#: ../cleaners/winetricks.xml ../cleaners/gimp.xml ../cleaners/adobe_reader.xml
+#: ../cleaners/deepscan.xml ../cleaners/winrar.xml ../cleaners/amule.xml
+#: ../cleaners/kde.xml ../cleaners/vuze.xml ../bleachbit/Cleaner.py
+msgid "Delete the temporary files"
+msgstr "Διαγραφή προσωρινών αρχείων"
+
+#: ../cleaners/beagle.xml ../cleaners/recoll.xml
+msgid "Search tool"
+msgstr "Εργαλείο αναζήτησης"
+
+#: ../cleaners/beagle.xml ../cleaners/thunderbird.xml ../cleaners/recoll.xml
+msgid "Index"
+msgstr "Ευρετήριο"
+
+#: ../cleaners/elinks.xml
+msgid "Delete the cookies, visited URLs, and search history"
+msgstr "Διαγραφή cookies, ήδη ανοιγμένων URLs και ιστορικού αναζήτησης"
+
+#: ../cleaners/wordpad.xml
+msgid "Word processor"
+msgstr "Eπεξεργαστής κειμένου"
+
+#: ../cleaners/audacious.xml ../cleaners/windows_explorer.xml
+#: ../cleaners/gwenview.xml ../cleaners/adobe_reader.xml ../cleaners/gedit.xml
+#: ../cleaners/kde.xml ../bleachbit/Cleaner.py
+msgid "Delete the list of recently used documents"
+msgstr "Διαγραφή λίστας των πρόσφατα χρησιμοποιημένων εγγράφων"
+
+#: ../cleaners/secondlife_viewer.xml ../cleaners/warzone2100.xml
+#: ../cleaners/nexuiz.xml ../cleaners/hippo_opensim_viewer.xml
+#: ../cleaners/gl-117.xml ../cleaners/tremulous.xml
+msgid "Game"
+msgstr "Παιχνίδι"
+
+#. This software edits metadata tags, such as title and artist, in audio files
+#: ../cleaners/easytag.xml
+msgid "Audio files tagger"
+msgstr "Εφαρμογή προσθήκης ετικετών σε μουσικά αρχεία"
+
+#: ../cleaners/safari.xml ../cleaners/epiphany.xml ../cleaners/chromium.xml
+#: ../cleaners/slack.xml ../cleaners/thunderbird.xml ../cleaners/brave.xml
+#: ../cleaners/seamonkey.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "Delete the web cache, which reduces time to display revisited pages"
+msgstr ""
+"Διαγραφή της προσωρινής μνήμης του ιστού, η οποία μειώνει τον χρόνο "
+"εμφάνισης ήδη προβεβλημένων σελίδων"
+
+#: ../cleaners/journald.xml
+msgid "System journals"
+msgstr "Αρχεία καταγραφής συστήματος"
+
+#: ../cleaners/journald.xml
+msgid "Clean old system journals"
+msgstr "Διαγραφή παλαιών αρχείων καταγραφής"
+
+#: ../cleaners/emesene.xml
+msgid "Delete the avatars and emoticons cache"
+msgstr "Διαγραφή της προσωρινής μνήμης για τα avatar και τα emoticon"
+
+#: ../cleaners/filezilla.xml ../cleaners/smartftp.xml
+#: ../cleaners/transmission.xml ../cleaners/gftp.xml ../cleaners/amule.xml
+#: ../cleaners/vuze.xml
+msgid "File transfer client"
+msgstr "Μεταφορα αρχείων χρήστη"
+
+#: ../cleaners/epiphany.xml
+msgid "Places"
+msgstr "Τοποθεσίες"
+
+#: ../cleaners/epiphany.xml
+msgid ""
+"A database of URLs including bookmarks, favicons, and a history of visited "
+"web sites"
+msgstr ""
+"Μια βάση δεδομένων των URLs που περιλαμβάνουν σελιδοδείκτες, αγαπημένα "
+"εικονίδια και το ιστορικό ήδη ανοιγμένων ιστοσελίδων"
+
+#: ../cleaners/epiphany.xml
+msgid "This option deletes all bookmarks."
+msgstr "Αυτή η επιλογή διαγράφει όλους τους σελιδοδείκτες."
+
+#: ../cleaners/gpodder.xml ../cleaners/exaile.xml
+msgid "Downloaded podcasts"
+msgstr "Κατεβασμένα αρχεία ψηφιακού ραδιοφώνου (podcast)"
+
+#: ../cleaners/gpodder.xml ../cleaners/exaile.xml
+msgid "Delete downloaded podcasts"
+msgstr "Διαγραφή κατεβασμένων αρχείων ψηφιακού ραδιοφώνου (podcast)"
+
+#: ../cleaners/geary.xml ../cleaners/thunderbird.xml ../cleaners/evolution.xml
+msgid "Email client"
+msgstr "Ηλεκτρονικό ταχυδρομείο"
+
+#: ../cleaners/geary.xml
+msgid "Attachments"
+msgstr "Συνημμένα"
+
+#: ../cleaners/geary.xml
+msgid "Sync conflict"
+msgstr "Διένεξη συγχρονισμού"
+
+#: ../cleaners/geary.xml ../cleaners/deepscan.xml
+msgid "This option is slow."
+msgstr "Αυτή η επιλογή είναι αργή."
+
+#: ../cleaners/wine.xml
+msgid "Compatibility layer for Windows software"
+msgstr "Στρώμα συμβατότητας για λογισμικό των Windows"
+
+#: ../cleaners/thumbnails.xml ../cleaners/windows_explorer.xml
+msgid "Thumbnails"
+msgstr "Εικόνες επισκόπησης"
+
+#: ../cleaners/thumbnails.xml
+msgid "Icons for files on the system"
+msgstr "Εικονίδια για αρχεία σχετικά με το σύστημα"
+
+#: ../cleaners/gnome.xml ../cleaners/kde.xml
+msgid "Desktop environment"
+msgstr "Περιβάλλον επιφάνειας εργασίας"
+
+#. In GNOME 'Run' is the dialog shown when typing ALT+F2'
+#. In Windows 'Run' is the dialog in the Start menu
+#: ../cleaners/gnome.xml ../cleaners/windows_explorer.xml
+msgid "Run"
+msgstr "Εκτέλεση"
+
+#: ../cleaners/gnome.xml ../cleaners/windows_explorer.xml
+#: ../cleaners/google_toolbar.xml
+msgid "Search history"
+msgstr "Ιστορικό αναζήτησης"
+
+#: ../cleaners/gnome.xml ../cleaners/windows_explorer.xml
+#: ../cleaners/google_toolbar.xml
+msgid "Delete the search history"
+msgstr "Διαγραφή ιστορικού αναζήτησης"
+
+#: ../cleaners/konqueror.xml
+msgid "Current session"
+msgstr "Τρέχουσα συνεδρία"
+
+#: ../cleaners/konqueror.xml
+msgid "Delete the current session"
+msgstr "Διαγραφή τρέχουσας συνεδρίας"
+
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "A history of forms entered in web sites"
+msgstr "Ιστορικό φορμών που καταχωρήθηκαν σε ιστοσελίδες"
+
+#: ../cleaners/chromium.xml ../cleaners/slack.xml ../cleaners/brave.xml
+#: ../cleaners/google_chrome.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/opera.xml ../cleaners/discord.xml
+msgid ""
+"Delete the history which includes visited sites, downloads, and thumbnails"
+msgstr ""
+"Διαγραφή του ιστορικού που περιλαμβάνει τις τοποθεσίες που επισκεφθήκατε, "
+"λήψεις και μικρογραφίες"
+
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml
+msgid "Search engines"
+msgstr "Μηχανές αναζήτησης"
+
+#. 'Factory' means a search engine that is installed by default 'from the factory,' but this is different than a 'default search engine' https://lists.launchpad.net/launchpad-translators/msg00283.html
+#. 'Factory' means a search engine that is installed by default 'from the factory,' but this is different than a 'default search engine' https://lists.launchpad.net/launchpad-translators/msg00283.html
+#. 'Factory' means a search engine that is installed by default 'from the factory,' but this is different than a 'default search engine' https://lists.launchpad.net/launchpad-translators/msg00283.html
+#. 'Factory' means a search engine that is installed by default 'from the factory,' but this is different than a 'default search engine' https://lists.launchpad.net/launchpad-translators/msg00283.html
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml
+msgid ""
+"Reset the search engine usage history and delete non-factory search engines, "
+"some of which are added automatically"
+msgstr ""
+"Επαναφορά ιστορικού χρήσης των μηχανών αναζήτησης και διαγραφή μη "
+"προεπιλεγμένων (non-factory) μηχανών αναζήτησης, κάποιες από τις οποίες "
+"προστίθενται αυτόματα"
+
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "Session"
+msgstr "Συνεδρία"
+
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "Delete the current and last sessions"
+msgstr "Διαγραφή της παρούσας και των τελευταίων συνεδριών"
+
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml
+msgid "Sync"
+msgstr "Συγχρονισμός"
+
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml
+msgid "Delete the sync data and sign out of the browser"
+msgstr "Διαγραφή δεδομένων συγχρονισμού και αποσύνδεση από τον φυλλομετρητή"
+
+#: ../cleaners/windows_explorer.xml ../cleaners/nautilus.xml ../cleaners/mc.xml
+msgid "File manager"
+msgstr "Διαχειριστής αρχείων"
+
+#: ../cleaners/windows_explorer.xml ../cleaners/gwenview.xml
+#: ../cleaners/gedit.xml ../cleaners/kde.xml ../bleachbit/Cleaner.py
+msgid "Recent documents list"
+msgstr "Λίστα πρόσφατων εγγράφων"
+
+#: ../cleaners/windows_explorer.xml
+msgid ""
+"This option will reset pinned locations in Quick Access to their defaults."
+msgstr ""
+"Αυτή η επιλογή θα επαναφέρει τις προκαθορισμένες τοποθεσίες στη Γρήγορη "
+"Πρόσβαση."
+
+#: ../cleaners/windows_explorer.xml
+msgid "Shellbags"
+msgstr "Δεδομένα φακέλων"
+
+#: ../cleaners/windows_explorer.xml
+msgid "Delete the usage date, window position, and other data for folders"
+msgstr ""
+"Διαγραφή ημερομηνίας χρήσης, θέσης παραθύρου και άλλων δεδομένων για φακέλους"
+
+#: ../cleaners/windows_explorer.xml
+msgid "This will reset the position of desktop icons."
+msgstr "Αυτό θα επαναφέρει τις θέσεις των εικονιδίων στην επιφάνειας εργασίας."
+
+#: ../cleaners/windows_explorer.xml
+msgid "This will restart Windows Explorer."
+msgstr "Αυτο θα επανεκκινήσει τον εξερευνητή των Windows."
+
+#: ../cleaners/windows_defender.xml
+msgid "Anti-virus"
+msgstr "Αντιικό"
+
+#: ../cleaners/windows_defender.xml
+msgid "Quarantine"
+msgstr "Καραντίνα"
+
+#: ../cleaners/thunderbird.xml
+msgid ""
+"Deleting the index will reset the configuration of columns in the message "
+"list."
+msgstr ""
+"Η διαγραφή του ευρετηρίου θα επαναφέρει στην αρχική της μορφή, τη διαμόρφωση "
+"των στηλών στη λίστα μηνυμάτων."
+
+#: ../cleaners/apt.xml
+msgid "Delete obsolete files"
+msgstr "Διαγραφή παλαιών αρχείων"
+
+#: ../cleaners/apt.xml
+msgid "Package lists"
+msgstr "Λίστες πακέτων"
+
+#: ../cleaners/x11.xml
+msgid "Windowing system"
+msgstr "Σύστημα παραθύρων"
+
+#: ../cleaners/gimp.xml
+msgid "Graphics editor"
+msgstr "Επεξεργαστής γραφικών"
+
+#: ../cleaners/snap.xml
+msgid "Disabled"
+msgstr "Απενεργοποιημένο"
+
+#: ../cleaners/snap.xml
+msgid "Remove disabled packages"
+msgstr "Αφαίρεση απενεργοποιημένων πακέτων"
+
+#: ../cleaners/adobe_reader.xml
+msgid "Document viewer"
+msgstr "Προβολέας εγγράφων"
+
+#: ../cleaners/nautilus.xml
+msgid "Custom folders will be reset."
+msgstr "Οι τροποποιημένοι φάκελοι θα επαναφερθούν στην αρχική τους μορφή."
+
+#: ../cleaners/deepscan.xml
+msgid "Deep scan"
+msgstr "Βαθιά σάρωση"
+
+#: ../cleaners/deepscan.xml
+msgid "Clean files widely scattered across the disk"
+msgstr "Διαγραφή αρχείων που βρίσκονται διάσπαρτα στο δίσκο"
+
+#: ../cleaners/deepscan.xml
+msgid "Inspect the preview for any files you want to keep."
+msgstr "Ελέγξτε την προεπισκόπηση για τυχόν αρχεία που θέλετε να κρατήσετε."
+
+#: ../cleaners/deepscan.xml
+msgid "VIM swap files under user profile"
+msgstr "Αρχεία VIM swap στο προφίλ χρήστη"
+
+#: ../cleaners/deepscan.xml
+msgid "VIM swap files across system"
+msgstr "Αρχεία VIM swap στο σύστημα"
+
+#: ../cleaners/gedit.xml ../cleaners/vim.xml
+msgid "Editor"
+msgstr "Επεξεργαστής"
+
+#: ../cleaners/zoom.xml
+msgid "Recordings"
+msgstr "Εγγραφές"
+
+#: ../cleaners/zoom.xml
+msgid "Delete the audio and video recordings"
+msgstr "Διαγραφή εγγραφών ήχου και εικόνας"
+
+#: ../cleaners/recoll.xml
+msgid "Delete the search index, a database of words and the files they contain"
+msgstr ""
+"Διαγραφή ευρετηρίου αναζήτησης, μιας βάσης δεδομένων λέξεων και των αρχείων "
+"που περιέχουν"
+
+#: ../cleaners/skype.xml
+msgid "Installers"
+msgstr "Εγκαταστάτες"
+
+#: ../cleaners/skype.xml
+msgid "Delete cached patches and installers"
+msgstr "Διαγραφή προσωρινών ενημερώσεων και εγκαταστατών"
+
+#: ../cleaners/seamonkey.xml ../cleaners/internet_explorer.xml
+msgid "Download history"
+msgstr "Ιστορικό λήψεων"
+
+#: ../cleaners/seamonkey.xml
+msgid "List of files downloaded"
+msgstr "Λίστα ληφθέντων αρχείων"
+
+#: ../cleaners/seamonkey.xml
+msgid "Delete the list of visited web pages"
+msgstr "Διαγραφής λίστας ανοιγμένων ιστοσελίδων"
+
+#. Torrent software can block a list of IP addresses, such as those that may belong to malware or anti-piracy organizations
+#: ../cleaners/transmission.xml
+msgid "Blocklists"
+msgstr "Λίστα μπλοκαρισμένων"
+
+#: ../cleaners/transmission.xml
+msgid "Blocklists will need update to work."
+msgstr "Η λίστα μπλοκαρισμένων θα χρειαστεί αναβάθμιση για να λειτουργήσει."
+
+#: ../cleaners/transmission.xml
+msgid "Torrents"
+msgstr "αρχεία Torrents"
+
+#: ../cleaners/transmission.xml
+msgid "Delete the torrents (just the metadata but not the files described)"
+msgstr ""
+"Διαγράψτε τα torrents (μόνο τα μεταδεδομένα, αλλά όχι τα αρχεία που "
+"περιγράφονται)"
+
+#: ../cleaners/transmission.xml ../cleaners/vuze.xml
+msgid "Statistics"
+msgstr "Στατιστικά"
+
+#: ../cleaners/transmission.xml ../cleaners/vlc.xml ../bleachbit/Cleaner.py
+msgid "Delete the file"
+msgstr "Διαγράψτε το αρχείο"
+
+#: ../cleaners/tremulous.xml
+msgid "Delete the list of game servers"
+msgstr "Διαγραφή της λίστας εξυπηρετητών των παιχνιδιών"
+
+#: ../cleaners/teamviewer.xml
+msgid "Remote control software"
+msgstr "Λογισμικό απομακρυσμένου ελέγχου"
+
+#: ../cleaners/vlc.xml ../bleachbit/Cleaner.py
+msgid "Memory dump"
+msgstr "Αποτύπωση μνήμης"
+
+#: ../cleaners/screenlets.xml
+msgid "Desktop widgets"
+msgstr "Εργαλεία επιφάνειας εργασίας"
+
+#: ../cleaners/winrar.xml
+msgid "File archiver"
+msgstr "Aρχειοθήκη"
+
+#: ../cleaners/amule.xml
+msgid "Known files history"
+msgstr "Ιστορικό γνωστών αρχείων"
+
+#. http://wiki.amule.org/wiki/Friend
+#: ../cleaners/amule.xml
+msgid "Known clients and friends"
+msgstr "Γνωστοί πελάτες και φίλοι"
+
+#: ../cleaners/vim.xml
+msgid ""
+"Delete ~/.viminfo which includes file history, command history, and buffers"
+msgstr ""
+"Διαγραφή ~/.viminfo που περιλαμβάνει ιστορικό αρχείων, ιστορικό εντολών, και "
+"buffers"
+
+#: ../cleaners/discord.xml
+msgid ""
+"Delete the web cache, which reduces time to display revisited pages. This "
+"also clears favorited GIFs."
+msgstr ""
+"Διαγραφή της προσωρινής δυκτιακής μνήμης , η οποία μειώνει τον χρόνο "
+"εμφάνισης επαναπροβεβλημένων σελίδων. Επίσης καθαρίζει τα αγαπημένα σας GIF."
+
+#: ../org.bleachbit.BleachBit.desktop
+msgid "Unnecessary file cleaner"
+msgstr "Καθαριστής περιττών αρχείων"
+
+#: ../org.bleachbit.BleachBit.desktop ../org.bleachbit.BleachBit.metainfo.xml
+msgid "Free space and maintain privacy"
+msgstr "Ελευθερώστε χώρο και διατηρήστε το ιδιωτικό σας απόρρητο"
+
+#. TRANSLATORS: Name of the developers
+#: ../org.bleachbit.BleachBit.metainfo.xml
+msgid "Andrew Ziem and contributors"
+msgstr "Andrew Ziem και συνεργάτες"
+
+#: ../org.bleachbit.BleachBit.metainfo.xml
+msgid ""
+"Scour frees disk space and maintains privacy by quickly removing "
+"unnecessary files such as cache, cookies, browser history, temporary files, "
+"and system logs. It can also shred files and clean free disk space to "
+"prevent data recovery."
+msgstr ""
+"Το Scour ελευθερώνει χώρο στο δίσκο και διατηρεί το απόρρητο, αφαιρώντας "
+"γρήγορα περιττά αρχεία, όπως προσωρινή μνήμη, cookies, ιστορικό προγράμματος "
+"περιήγησης, προσωρινά αρχεία και αρχεία καταγραφής συστήματος. Μπορεί επίσης "
+"να καταστρέψει αρχεία και να καθαρίσει τον ελεύθερο χώρο στο δίσκο για να "
+"αποτρέψει την ανάκτηση δεδομένων."
+
+#. TRANSLATORS: Caption for screenshot
+#: ../org.bleachbit.BleachBit.metainfo.xml
+msgid "Default dark mode, showing found junk files"
+msgstr ""
+"Προεπιλεγμένη σκοτεινή λειτουργία, εμφάνιση ανεπιθύμητων αρχείων που βρέθηκαν"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:ALREADY_INSTALLED"
+msgid ""
+"${prodname} is already installed.\n"
+"Click 'OK' to uninstall the old version before upgrading, or click 'Cancel' "
+"to abort the upgrade."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:BLEACHBIT_MUI_FINISHPAGE_LINK"
+msgid "Visit the ${prodname} website"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:INSTALLER_CAPTION"
+msgid "${prodname} ${VERSION} Setup"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIPRINT1"
+msgid ""
+"The next step is building the font cache, during which a black console "
+"window may appear."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIPRINT2"
+msgid ""
+"It usually finishes in one minute, but sometimes it takes up to ten minutes."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_ADMIN_ACCOUNT_LOGIN_REQUIRED"
+msgid ""
+"You need to log in with an account that is a member of the administrators "
+"group to continue."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_ADMIN_CREDENTIALS_REQUIRED"
+msgid "Administrator credentials required."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgctxt "nsis:MULTIUSER_ADMIN_UNINSTALL_CREDENTIALS_REQUIRED"
+#| msgid "Administrator credentials required for uninstall."
+msgctxt "nsis:MULTIUSER_ADMIN_UNINSTALL_CREDENTIALS_REQUIRED"
+msgid "Administrator credentials required to uninstall."
+msgstr "Απαιτούνται δικαιώματα διαχειριστή για την αποκατάσταση."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_ALL_USERS"
+msgid "For &anyone who uses this computer (all users)"
+msgstr "Για όσους χρησιμοποιούν αυτόν τον υπολογιστή (όλοι οι χρήστες)"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_ALL_USERS_UMUI"
+msgid "For anyone who uses this computer (all users)"
+msgstr "Για όσους χρησιμοποιούν αυτόν τον υπολογιστή (όλοι οι χρήστες)"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_CURRENT_USER"
+msgid "For &me ({USER})"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_CURRENT_USER_UMUI"
+msgid "For me ({USER})"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_ELEVATION_ERROR"
+msgid "Unable to elevate, error {ERROR}."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_ELEVATION_NOT_SUPPORTED"
+msgid "The operating system doesn't support elevation."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_INSTALLATION_FOR_CURRENT_USER_NOT_SUPPORTED"
+msgid "The operating system doesn't support current user installations."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_INSTALLED_ALL_USERS"
+msgid "Version {VERSION} is installed for all users in \"{FOLDER}\"."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_INSTALLED_CURRENT_USER"
+msgid "Version {VERSION} is installed for the current user in \"{FOLDER}\"."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_INSTALL_HEADER"
+msgid ""
+"Select whether to install $(^NameDA) for all users or for the current user."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_INSTALL_PAGE_SUBTITLE"
+msgid "Choose for which users to install $(^NameDA)."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_INVALID_PARAMS"
+msgid "Invalid combination of parameters."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_LOGON_SERVICE_NOT_RUNNING"
+msgid "Unable to elevate, Secondary Logon service not running."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_NEW_INSTALLATION_ALL_USERS"
+msgid "Fresh installation for all users."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_NEW_INSTALLATION_CURRENT_USER"
+msgid "Fresh installation for the current user."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_NOT_INSTALLED"
+msgid "There is no installation of $(^NameDA)."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgid "Choose a folder"
+msgctxt "nsis:MULTIUSER_PAGE_TITLE"
+msgid "Choose Users"
+msgstr "Επιλογή φακέλου"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_REINSTALL_DIFF_VERSION_ALL_USERS"
+msgid ""
+"Uninstall version {OLD_VERSION} and install version {VERSION} for all users."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_REINSTALL_DIFF_VERSION_CURRENT_USER"
+msgid ""
+"Uninstall version {OLD_VERSION} and install version {VERSION} for the "
+"current user."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_REINSTALL_SAME_VERSION_ALL_USERS"
+msgid "Reinstall version {VERSION} for all users."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_REINSTALL_SAME_VERSION_CURRENT_USER"
+msgid "Reinstall version {VERSION} for the current user."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_RUN_AS_ADMIN"
+msgid "You need to run this program as an administrator."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_UNINSTALL_HEADER"
+msgid ""
+"$(^NameDA) is installed both for all users and for the current user.\n"
+"Select which installation to remove."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_UNINSTALL_PAGE_SUBTITLE"
+msgid "Choose for which users to remove $(^NameDA)."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_CORE_DESCRIPTION"
+msgid ""
+"These are the basic files needed for ${prodname} to function (required)."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgid "Choose files to shred"
+msgctxt "nsis:SECTION_CORE_NAME"
+msgid "Core files (required)"
+msgstr "Επιλογή αρχείων για τεμαχισμό"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgid "Widgets for the desktop"
+msgctxt "nsis:SECTION_DESKTOP_DESCRIPTION"
+msgid "Create a shortcut on the desktop."
+msgstr "Widgets για την επιφάνεια εργασίας"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgid "Desktop widgets"
+msgctxt "nsis:SECTION_DESKTOP_NAME"
+msgid "Desktop"
+msgstr "Εργαλεία επιφάνειας εργασίας"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_INTEGRATE_SHRED_DESCRIPTION"
+msgid ""
+"Add an option to delete files from the file context menu in Windows Explorer."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_INTEGRATE_SHRED_NAME"
+msgid "Integrate Shred"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_QUICK_LAUNCH_DESCRIPTION"
+msgid "Create a shortcut on the Quick Launch bar."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_QUICK_LAUNCH_NAME"
+msgid "Quick Launch"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_SHORTCUTS_DESCRIPTION"
+msgid "Create shortcuts to ${prodname}"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_SHORTCUTS_NAME"
+msgid "Shortcuts"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_START_MENU_DESCRIPTION"
+msgid "Create a shortcut in the Start menu."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_START_MENU_NAME"
+msgid "Start menu"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_TRANSLATIONS_DESCRIPTION"
+msgid ""
+"Install language files to use ${prodname} in your preferred local language."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgid "Localizations"
+msgctxt "nsis:SECTION_TRANSLATIONS_NAME"
+msgid "Translations"
+msgstr "Αρχεία γλωσσικής υποστήριξης (localizations)"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_UNINSTALL_DESCRIPTION"
+msgid "Add an uninstall program."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgid "Update uninstallers"
+msgctxt "nsis:SECTION_UNINSTALL_NAME"
+msgid "Uninstall"
+msgstr "Εφαρμογές απεγκατάστασης ενημερώσεων"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SHORTCUT_DEBUGGING_TERMINAL"
+msgid "${prodname} Debugging Terminal"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SHORTCUT_NO_UAC"
+msgid "${prodname} (No UAC)."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SHRED_SHELL_MENU"
+msgid "Shred with ${prodname}"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:UNINSTALL_TEXT"
+msgid ""
+"${prodname} will be uninstalled from the following folder.\n"
+"Click Uninstall to start the uninstallation.\n"
+"WARNING: The uninstaller completely removes the installation directory, "
+"including any files (such as custom cleaners) that you may have added or "
+"changed."
+msgstr ""
+
+#. TRANSLATORS: Multi-value variables are explained
+#. in the online documentation. Basically, they are like
+#. an environment variable, but each multi-value variable
+#. can have multiple values. They're a way to make CleanerML
+#. files more concise.
+#: ../bleachbit/Action.py
+msgid "Deep scan does not support multi-value variable."
+msgstr "Η βαθιά σάρωση δεν υποστηρίζει μεταβλητή πολλαπλών τιμών."
+
+#. TRANSLATORS: This is a lint-style warning that there seems to be a
+#. mild mistake in the CleanerML file because walk.all is expected to
+#. be used with directories instead of with files. Do not translate
+#. search="walk.all" and path="%s"
+#: ../bleachbit/Action.py
+#, python-format
+msgid "search=\"walk.all\" used with regular file path=\"%s\""
+msgstr "search=\"walk.all\" με το συνιθισμένο μονοπάτι αρχείου path=\"%s\""
+
+#. TRANSLATORS: This is a lint-style warning that the CleanerML file
+#. specified a search for glob, but the path specified didn't have any
+#. wildcard patterns. Therefore, maybe the developer either missed
+#. the wildcard or should search using path="file" which does not
+#. expect or support wildcards in the path.
+#: ../bleachbit/Action.py
+#, python-format
+msgid "path=\"%s\" is not a glob pattern"
+msgstr "path=«%s» δεν είναι μοτίβο glob"
+
+#. TRANSLATORS: Parts of this file will be deleted
+#: ../bleachbit/Action.py ../bleachbit/Command.py
+msgid "Clean file"
+msgstr "Καθαρισμός αρχείου"
+
+#: ../bleachbit/Action.py
+msgid "Clean cookies"
+msgstr "Καθαρισμός cookies"
+
+#. TRANSLATORS: this is the context menu
+#. TRANSLATORS: This is the clean button on the main window.
+#. It makes permanent changes: usually deleting files, sometimes
+#. altering them.
+#: ../bleachbit/Action.py ../bleachbit/GUI.py
+msgid "Clean"
+msgstr "Εκκαθάριση"
+
+#: ../bleachbit/Action.py
+#, python-format
+msgid "Run external command: %s"
+msgstr "Εκτελέστε εξωτερική εντολή: %s"
+
+#: ../bleachbit/Action.py
+msgid "Refresh Windows shell"
+msgstr "Ανανέωση κελύφους των Windows"
+
+#: ../bleachbit/CleanerML.py
+#, python-brace-format
+msgid ""
+"Error in handle_cleaner_option() for cleaner id = {cleaner_id}, option "
+"XML={option_xml}"
+msgstr ""
+"Σφάλμα στο handle_cleaner_option() για cleaner id = {cleaner_id}, option "
+"XML={option_xml}"
+
+#: ../bleachbit/CleanerML.py
+#, python-format
+msgid "Ignoring cleaner because it is world writable: %s"
+msgstr "Αγνοώντας τον καθαριστή επειδή είναι παγκοσμίως εγγράψιμος:%s"
+
+#: ../bleachbit/CleanerML.py
+#, python-format
+msgid "Error reading cleaner: %s"
+msgstr "Σφάλμα ανάγνωσης εκκαθαριστή: %s"
+
+#. TRANSLATORS: desktop entries are .desktop files in Linux that
+#. make up the application menu (the menu that shows Scour,
+#. Firefox, and others.  The .desktop files also associate file
+#. types, so clicking on an .html file in Nautilus brings up
+#. Firefox.
+#. More information:
+#. http://standards.freedesktop.org/menu-spec/latest/index.html#introduction
+#: ../bleachbit/Cleaner.py
+msgid "Broken desktop files"
+msgstr "Κατεστραμμένα αρχεία επιφάνειας εργασίας"
+
+#: ../bleachbit/Cleaner.py
+msgid "Delete broken application menu entries and file associations"
+msgstr ""
+"Διαγραφή κατεστραμένων καταχωρήσεων μενού εφαρμογών και συσχετίσεων αρχείων"
+
+#. TRANSLATORS: Localizations are files supporting specific
+#. languages, so applications appear in Spanish, etc.
+#: ../bleachbit/Cleaner.py
+msgid "Localizations"
+msgstr "Αρχεία γλωσσικής υποστήριξης (localizations)"
+
+#: ../bleachbit/Cleaner.py
+msgid "Delete files for unwanted languages"
+msgstr "Διαγραφή αρχείων για ανεπιθύμητες γλώσσες"
+
+#: ../bleachbit/Cleaner.py
+msgid "Configure this option in the preferences."
+msgstr "Επεξεργαστείτε αυτή την επιλογή στις προτιμήσεις."
+
+#: ../bleachbit/Cleaner.py
+msgid "Rotated logs"
+msgstr "Παλαιά αρχεία καταγραφής"
+
+#: ../bleachbit/Cleaner.py
+msgid "Delete old system logs"
+msgstr "Διαγραφή παλαιών αρχείων καταγραφής συστήματος"
+
+#: ../bleachbit/Cleaner.py
+msgid "Trash"
+msgstr "Κάδος απορριμάτων"
+
+#: ../bleachbit/Cleaner.py
+msgid "Empty the trash"
+msgstr "Άδειασμα κάδου απορριμάτων"
+
+#: ../bleachbit/Cleaner.py ../bleachbit/Worker.py
+msgid "Memory"
+msgstr "Μνήμη"
+
+#. TRANSLATORS: 'free' means 'unallocated'
+#: ../bleachbit/Cleaner.py
+msgid "Wipe the swap and free memory"
+msgstr "Καθαρισμός swap και απελευθέρωση μνήμης"
+
+#: ../bleachbit/Cleaner.py
+msgid "This option is experimental and may cause system problems."
+msgstr ""
+"Αυτή η επιλογή είναι πειραματική και μπορεί να δημιουργήσει προβλήματα στο "
+"σύστημα."
+
+#. TRANSLATORS: Prefetch is Microsoft Windows jargon.
+#: ../bleachbit/Cleaner.py
+msgid "Prefetch"
+msgstr "Προανάκτηση"
+
+#: ../bleachbit/Cleaner.py
+msgid "Recycle bin"
+msgstr "Κάδος ανακύκλωσης"
+
+#: ../bleachbit/Cleaner.py
+msgid "Empty the recycle bin"
+msgstr "Άδειασμα του κάδου ανακύκλωσης"
+
+#. TRANSLATORS: 'Update' is a noun, and 'Update uninstallers' is an option to delete
+#. the uninstallers for software updates.
+#: ../bleachbit/Cleaner.py
+msgid "Update uninstallers"
+msgstr "Εφαρμογές απεγκατάστασης ενημερώσεων"
+
+#: ../bleachbit/Cleaner.py
+msgid ""
+"Delete uninstallers for Microsoft updates including hotfixes, service packs, "
+"and Internet Explorer updates"
+msgstr ""
+"Διαγραφή των εφαρμογών απεγκατάστασης για ενημερώσεις της Microsoft που "
+"περιλαμβάνουν αναγκαίες επιδιορθώσεις, service packs και ενημερώσεις του "
+"Internet Explorer"
+
+#: ../bleachbit/Cleaner.py
+msgid "This option may prevent uninstalling some updates."
+msgstr ""
+
+#: ../bleachbit/Cleaner.py
+msgid "Clipboard"
+msgstr "Πρόχειρο"
+
+#: ../bleachbit/Cleaner.py
+msgid "The desktop environment's clipboard used for copy and paste operations"
+msgstr ""
+"Το πρόχειρο της επιφάνειας εργασίας που χρησιμοποιείται για ενέργειες "
+"αντιγραφής και επικόλλησης"
+
+#. TRANSLATORS: "Custom" is an option allowing the user to specify which
+#. files and folders will be erased.
+#: ../bleachbit/Cleaner.py ../bleachbit/GuiPreferences.py
+msgid "Custom"
+msgstr "Προσαρμοσμένο"
+
+#: ../bleachbit/Cleaner.py
+msgid "Delete user-specified files and folders"
+msgstr "Διαγραφή αρχείων και φακέλων που έχουν καθοριστεί από τον χρήστη"
+
+#. TRANSLATORS: 'empty' means 'unallocated'
+#: ../bleachbit/Cleaner.py
+msgid "Empty space"
+msgstr ""
+
+#. TRANSLATORS: 'empty' means 'unallocated'
+#: ../bleachbit/Cleaner.py
+msgid "Wipe empty space to hide deleted files"
+msgstr "Διαγραφή ελεύθερου χώρου για απόκρυψη διαγραμμένων αρχείων"
+
+#: ../bleachbit/Cleaner.py ../bleachbit/GuiPreferences.py
+#: ../bleachbit/Worker.py
+msgid ""
+"Wiping empty space removes traces of files that were deleted without "
+"shredding, but it will not free additional disk space. The process can take "
+"a very long time and may temporarily slow your computer. It is not necessary "
+"if your drive is protected with full-disk encryption. The method works best "
+"on traditional hard drives. On solid-state drives, it is less reliable, and "
+"frequent use contributes to wear."
+msgstr ""
+
+#: ../bleachbit/Cleaner.py
+msgid "The system in general"
+msgstr "Το σύστημα γενικά"
+
+#: ../bleachbit/Cleaner.py
+msgid "System"
+msgstr "Σύστημα"
+
+#. TRANSLATORS: 'Empty' means 'unallocated.'
+#. %s expands to a path such as C:\ or /tmp/
+#: ../bleachbit/Cleaner.py ../bleachbit/CLI.py
+#, python-format
+msgid "Wipe empty space in %s"
+msgstr ""
+
+#: ../bleachbit/Cleaner.py
+msgid "Loading native cleaners."
+msgstr "Φόρτωση τοπικών εκκαθαριστών."
+
+#: ../bleachbit/Cleaner.py
+msgid "Importing cleaners from Winapp2.ini."
+msgstr "Εισαγωγή εκκαθαριστών από το Winapp2.ini."
+
+#: ../bleachbit/Cleaner.py
+#, python-format
+msgid "Wipe empty space %s"
+msgstr "Εκκαθάριση ελεύθερου χώρου %s"
+
+#: ../bleachbit/CLI.py
+#, python-format
+msgid "not a valid cleaner: %s"
+msgstr "μη έγκυρος καθαριστής: %s"
+
+#: ../bleachbit/CLI.py
+#, python-format
+msgid "Wildcard characters are not allowed in --except: %s"
+msgstr ""
+
+#. TRANSLATORS: This is the command line usage.  Don't translate
+#. %prog, but do translate options, cleaner, and option.
+#. Don't translate and add "usage:" - it gets added by Python.
+#. More information about the command line is here
+#. https://www.bleachbit.org/documentation/command-line
+#: ../bleachbit/CLI.py
+#, fuzzy
+#| msgid "usage: %prog [options] cleaner.option1 cleaner.option2"
+msgid "usage: %prog [options] cleaner.option1 [cleaner.option2 ...]"
+msgstr "χρήση: %prog [επιλογές] καθαριστής.επιλογή1 καθαριστής.επιλογή2"
+
+#: ../bleachbit/CLI.py
+msgid "list cleaners"
+msgstr "Εμφάνιση καθαριστών"
+
+#: ../bleachbit/CLI.py
+msgid "preview files to be deleted and other changes"
+msgstr "προεπισκόπηση αρχείων που θα διαγραφούν και άλλων αλλαγών"
+
+#. TRANSLATORS: predefined cleaners are for applications, such as Firefox and Flash.
+#. This is different than cleaning an arbitrary file, such as a
+#. spreadsheet on the desktop.
+#: ../bleachbit/CLI.py
+msgid "run cleaners to delete files and make other permanent changes"
+msgstr ""
+"εκτέλεση των καθαριστών για διαγραφή αρχείων και πραγματοποίηση άλλων "
+"μόνιμων αλλαγών"
+
+#: ../bleachbit/CLI.py
+msgid "shred specific files or folders"
+msgstr "τεμαχισμός συγκεκριμένων αρχείων ή φακέλων"
+
+#: ../bleachbit/CLI.py
+#, fuzzy
+#| msgid "wipe free space in the given paths"
+msgid "wipe empty space in the given paths"
+msgstr "εκκαθάριση ελεύθερου χώρου στις δεδομένες διαδρομές"
+
+#: ../bleachbit/CLI.py
+msgid "overwrite files to hide contents"
+msgstr "αντικατάσταση αρχείων για απόκρυψη των περιεχομένων τους"
+
+#: ../bleachbit/CLI.py
+msgid "launch the graphical interface"
+msgstr "εκτέλεση του γραφικού περιβάλλοντος"
+
+#: ../bleachbit/CLI.py
+msgid "use options set in the graphical interface"
+msgstr "χρήση των επιλογών που ρυθμίστηκαν από το γραφικό περιβάλλον"
+
+#: ../bleachbit/CLI.py
+msgid "enable all options that do not have a warning"
+msgstr "ενεργοποίηση όλων των επιλογών που δεν έχουν προειδοποιήσεις"
+
+#: ../bleachbit/CLI.py
+msgid "exclude cleaner options (can be repeated, comma-separated)"
+msgstr ""
+
+#: ../bleachbit/CLI.py
+msgid "set log level to verbose"
+msgstr "ορισμός του επιπέδου καταγραφής σε λεπτομερές"
+
+#: ../bleachbit/CLI.py
+msgid "log debug messages to file"
+msgstr "καταγραφή των μηνυμάτων καταγραφής σφαλμάτων σε αρχείο"
+
+#: ../bleachbit/CLI.py
+msgid "show system information"
+msgstr "εμφάνιση πληροφοριών συστήματος"
+
+#: ../bleachbit/CLI.py
+msgid "output version information and exit"
+msgstr "προβολή πληροφοριών έκδοσης και έξοδος"
+
+#: ../bleachbit/CLI.py
+msgid "do not prompt for administrator privileges"
+msgstr "να μη γίνεται ερώτηση για δικαιώματα διαχειριστή"
+
+#: ../bleachbit/CLI.py
+msgid "update winapp2.ini, if a new version is available"
+msgstr "ενημέρωση του winapp2.ini, αν υπάρχει νέα έκδοση διαθέσιμη"
+
+#: ../bleachbit/CLI.py
+#, fuzzy
+#| msgid ""
+#| "Specify only one of these commands: --list-cleaners, --wipe-free-space, --"
+#| "preview, --clean"
+msgid ""
+"Specify only one of these commands: --list-cleaners, --wipe-empty-space, --"
+"preview, --clean, --shred"
+msgstr ""
+"Καθορίστε μόνο μια από αυτές τις εντολές: --list-cleaners, --wipe-free-"
+"space, --preview, --clean"
+
+#: ../bleachbit/CLI.py
+msgid "Checking online for updates to winapp2.ini"
+msgstr "Έλεγχος για αναβαθμίσεις του winapp2.ini"
+
+#: ../bleachbit/CLI.py
+#, fuzzy
+#| msgid "No directories given for --wipe-free-space"
+msgid "No directories given for --wipe-empty-space"
+msgstr "Δε ορίστηκαν κατάλογοι για την --wipe-free-space"
+
+#: ../bleachbit/CLI.py
+#, fuzzy
+#| msgid "Wiping free space can take a long time."
+msgid "Wiping empty space can take a long time."
+msgstr "Η εκκαθάριση του ελεύθερου χώρου μπορεί να πάρει πολύ χρόνο."
+
+#: ../bleachbit/CLI.py
+msgid "No work to do. Specify options."
+msgstr "Δεν εκκρεμεί εργασία. Καθορίστε επιλογές."
+
+#: ../bleachbit/CLI.py
+msgid "--overwrite is intended only for use with --clean"
+msgstr "Η --overwrite προορίζεται μόνο για χρήση με την --clean"
+
+#. TRANSLATORS: This is the label in the log indicating was
+#. skipped because it matches the whitelist
+#: ../bleachbit/Command.py
+msgid "Skip"
+msgstr "Παράκαμψη"
+
+#. TRANSLATORS: This is the label in the log indicating will be
+#. deleted (for previews) or was actually deleted
+#: ../bleachbit/Command.py
+msgid "Delete"
+msgstr "Διαγραφή"
+
+#: ../bleachbit/Command.py
+msgid ""
+"At least one file was locked by another process, so its contents could not "
+"be overwritten. It will be marked for deletion upon system reboot."
+msgstr ""
+"Επειδή κάποιο αρχείο ήταν κλειδωμένο από άλλη διεργασία, το περιεχόμενό του "
+"δεν κατέστη δυνατό να αναγραφεί. Θα σημειωθεί για διαγραφή με την "
+"επανεκκίνηση του συστήματος."
+
+#. TRANSLATORS: The file will be deleted when the
+#. system reboots
+#: ../bleachbit/Command.py
+msgid "Mark for deletion"
+msgstr "Μαρκάρισμα για διαγραφή"
+
+#. TRANSLATORS: The file will be truncated to 0 bytes in length
+#: ../bleachbit/Command.py
+msgid "Truncate"
+msgstr "Εκκαθάριση περιεχομένου"
+
+#: ../bleachbit/Command.py
+msgid "Delete registry key"
+msgstr "Διαγραφή κλειδιού μητρώου (registry key)"
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid "Directory is not empty: %s"
+msgstr "Ο φάκελος δεν είναι κενός: %s"
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid "Skipping mount point: %s"
+msgstr "Παράλειψη σημείου προσάρτησης: %s"
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid "Device or resource is busy: %s"
+msgstr "Η συσκευή ή ο πόρος είναι απασχολημένα: %s"
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid "Special file type cannot be deleted: %s"
+msgstr "Δεν μπορεί να διαγραφεί ειδικός τύπος αρχείου: %s"
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid ""
+"The environment variable TMP refers to a directory that does not exist: %s"
+msgstr ""
+"Η μεταβλητή περιβάλλοντος TMP αναφέρεται σε έναν κατάλογο που δεν υπάρχει: %s"
+
+#: ../bleachbit/FileUtilities.py
+msgid ""
+"There was at least one file on a file system that does not support advanced "
+"overwriting."
+msgstr ""
+"Υπήρχε τουλάχιστον ένα αρχείο σε ένα σύστημα αρχείων που δεν υποστηρίζει "
+"προχωρημένη αντικατάσταση."
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid "Path to wipe must be an existing directory: %s"
+msgstr "Η διαδρομή προς εκκαθάριση πρέπει να είναι ένας υπαρκτός κατάλογος: %s"
+
+#: ../bleachbit/FileUtilities.py
+msgid "Creating new, temporary file for wiping free space."
+msgstr "Δημιουργία νέου, προσωρινού αρχείου, για την εκκαθάριση κενού χώρου."
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid "Error #%d when flushing the file buffer."
+msgstr "Λάθος #%d καθώς άδειαζε η προσωρινή μνήμη."
+
+#: ../bleachbit/FileUtilities.py
+msgid ""
+"Wrote {files:,} files and {bytes:,} bytes in {seconds:,} seconds at "
+"{rate:.2f} MB/s"
+msgstr ""
+"Εγγράφηκαν {files:,} αρχεία και {bytes:,} bytes σε {seconds:,} δευτερόλεπτα, "
+"σε {rate:.2f} MB/s"
+
+#: ../bleachbit/FileUtilities.py
+msgid "{bytes:,} bytes and {inodes:,} inodes available to non-super-user"
+msgstr "{bytes:,} bytes και {inodes:,} inodes διαθέσιμα σε μη super χρήστη"
+
+#: ../bleachbit/FileUtilities.py
+msgid "{bytes:,} bytes and {inodes:,} inodes available to super-user"
+msgstr "{bytes:,} bytes και {inodes:,} inodes διαθέσιμα σε super χρήστη"
+
+#: ../bleachbit/FileUtilities.py
+msgid "Handled unknown error #0 while truncating file."
+msgstr "Χειρισμός αγνώστου σφάλματος #0 κατά την περικοπή αρχείου."
+
+#: ../bleachbit/GuiBasic.py ../bleachbit/GuiCookie.py
+msgid "_Cancel"
+msgstr "_Ακύρωση"
+
+#: ../bleachbit/GuiBasic.py
+msgid "_Open"
+msgstr "Ά_νοιγμα"
+
+#: ../bleachbit/GuiBasic.py ../bleachbit/GUI.py
+msgid "_Delete"
+msgstr "_Διαγραφή"
+
+#: ../bleachbit/GuiBasic.py
+msgid "Delete confirmation"
+msgstr "Επιβεβαίωση διαγραφής"
+
+#: ../bleachbit/GuiBasic.py
+msgid ""
+"This function deletes all Scour settings and then quits the application. "
+"Use this to hide your use of Scour or to reset its settings. The next "
+"time you start Scour, the settings will initialize to default values."
+msgstr ""
+"Η λειτουργία αυτή διαγράφει όλες τις ρυθμίσεις του Scour και μετά "
+"κλείνει την εφαρμογή. Χρησιμοποιήστε την για να αποκρύψετε τη χρήση της "
+"εφαρμογής ή να επαναφέρετε τις ρυθμίσεις της. Την επόμενη φορά που θα "
+"ανοίξετε την εφαρμογή, οι ρυθμίσεις θα επανέλθουν στις προεπιλεγμένες."
+
+#: ../bleachbit/GuiBasic.py
+msgid ""
+"Are you sure you want to permanently delete files according to the selected "
+"operations?  The actual files that will be deleted may have changed since "
+"you ran the preview."
+msgstr ""
+"Είστε βέβαιοι ότι θέλετε να διαγράψετε οριστικά τα αρχεία σύμφωνα με τις "
+"επιλεγμένες ενέργειες; Τα συγκεκριμένα αρχεία μπορεί να έχουν τροποποιηθεί "
+"από την τελευταία φορά που εκτελέσατε την προεπισκόπηση."
+
+#: ../bleachbit/GuiBasic.py
+msgid "Are you sure you want to permanently delete these files?"
+msgstr "Είστε βέβαιοι ότι θέλετε να διαγράψετε οριστικά αυτά τα αρχεία;"
+
+#: ../bleachbit/GuiBasic.py ../bleachbit/GuiPreferences.py
+msgid "Confirm before delete"
+msgstr "Επιβεβαίωση πριν τη διαγραφή"
+
+#: ../bleachbit/GuiBasic.py
+#, python-format
+msgid "Enable %(option)s"
+msgstr ""
+
+#: ../bleachbit/GuiBasic.py
+#, python-format
+msgid "Remember my choice for %(option)s"
+msgstr ""
+
+#: ../bleachbit/GuiBasic.py
+msgid "_Enable anyway"
+msgstr ""
+
+#: ../bleachbit/GuiBasic.py
+#, python-format
+msgid ""
+"Because you are running as root, please manually open this link in a web "
+"browser:\n"
+"%s"
+msgstr ""
+"Επειδή η εκτέλεση γίνεται με δικαιώματα υπερχρήστη (root), παρακαλούμε "
+"ανοίξτε χειροκίνητα τον ακόλουθο σύνδεσμο σε έναν περιηγητή ιστού:\n"
+"%s"
+
+#. TRANSLATORS: %s expands to www.bleachbit.org or similar
+#: ../bleachbit/GuiBasic.py
+#, python-format
+msgid "Open web browser to %s?"
+msgstr "Άνοιγμα περιηγητή ιστού στο %s;"
+
+#: ../bleachbit/GuiBasic.py ../bleachbit/GUI.py
+msgid "Confirm"
+msgstr "Επιβεβαίωση"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Deleting files"
+msgstr "Διαγραφή αρχείων"
+
+#. TRANSLATORS: Scour creates digital chaff like that is like the
+#. physical chaff airplanes use to protect themselves from radar-guided
+#. missiles. For more explanation, see the online documentation.
+#: ../bleachbit/GuiChaff.py
+msgid "Make chaff"
+msgstr "Δημιούργησε ψηφιακό παραπλανητικό υλικό"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Make randomly-generated messages inspired by documents."
+msgstr "Δημιουργία τυχαίων μηνυμάτων εμπνευσμένων από έγγραφα."
+
+#. TRANSLATORS: Inspiration is a choice of documents from which random
+#. text will be generated.
+#: ../bleachbit/GuiChaff.py
+msgid "Inspiration"
+msgstr "Έμπνευση"
+
+#: ../bleachbit/GuiChaff.py
+msgid "2600 Magazine"
+msgstr "Περιοδικό 2600"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Hillary Clinton's emails"
+msgstr "Ηλεκτρονικό ταχυδρομείο της Χίλαρι Κλίντον"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Number of files"
+msgstr "Αριθμός αρχείων"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Select destination folder"
+msgstr "Επιλογή φακέλου προορισμού"
+
+#: ../bleachbit/GuiChaff.py
+msgid "When finished"
+msgstr "Όταν ολοκληρωθεί"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Delete without shredding"
+msgstr "Μη ασφαλής διαγραφή"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Do not delete"
+msgstr "Να μη γίνει διαγραφή"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Make files"
+msgstr "Δημιουργία αρχείων"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Download data needed for chaff generator?"
+msgstr "Λήψη αναγκαίων δεδομένων για τη δημιουργία αρχείων;"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Generating files"
+msgstr "Δημιουργία αρχείων"
+
+#: ../bleachbit/GuiCookie.py
+msgid "Manage cookies to keep"
+msgstr ""
+
+#: ../bleachbit/GuiCookie.py
+msgid "Select the cookies to keep when cleaning cookies across browsers."
+msgstr ""
+
+#: ../bleachbit/GuiCookie.py
+#, fuzzy
+#| msgid "Search tool"
+msgid "Search:"
+msgstr "Εργαλείο αναζήτησης"
+
+#: ../bleachbit/GuiCookie.py
+msgid "Filter cookies..."
+msgstr ""
+
+#: ../bleachbit/GuiCookie.py
+msgid "Show Selected"
+msgstr ""
+
+#: ../bleachbit/GuiCookie.py
+msgid "Only show cookies that are currently selected"
+msgstr ""
+
+#: ../bleachbit/GuiCookie.py
+msgid "Host"
+msgstr ""
+
+#: ../bleachbit/GuiCookie.py
+msgid "Select All"
+msgstr ""
+
+#: ../bleachbit/GuiCookie.py
+msgid "Deselect All"
+msgstr ""
+
+#: ../bleachbit/GuiCookie.py
+msgid "Keep Selected"
+msgstr ""
+
+#: ../bleachbit/GuiPreferences.py ../share/app-menu.ui
+msgid "Preferences"
+msgstr "Προτιμήσεις"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "General"
+msgstr "Γενικά"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Drives"
+msgstr "Δίσκοι"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Languages"
+msgstr "Γλώσσες"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Keep list"
+msgstr ""
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Warning confirmations reset."
+msgstr ""
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Check periodically for software updates via the Internet"
+msgstr "Περιοδικός έλεγχος στο διαδίκτυο για ενημερώσεις λογισμικού"
+
+#: ../bleachbit/GuiPreferences.py
+msgid ""
+"If an update is found, you will be given the option to view information "
+"about it.  Then, you may manually download and install the update."
+msgstr ""
+"Αν βρεθεί κάποια ενημέρωση, θα σας δωθεί η επιλογή να δείτε περαιτέρω "
+"πληροφορίες γι' αυτήν. Έπειτα, μπορείτε χειροκίνητα να την κατεβάσετε και "
+"εγκαταστήσετε."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Check for new beta releases"
+msgstr "Έλεγχος για νέες δοκιμαστικές κυκλοφορίες"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Download and update cleaners from community (winapp2.ini)"
+msgstr ""
+"Κατεβάστε και ενημερώστε τους καθαριστές από την κοινότητα (winapp2.ini)"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Auto-detect language"
+msgstr "Αυτόματη ανίχνευση γλώσσας"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Automatically detect the system language"
+msgstr "Αυτόματη ανίχνευση γλώσσας συστήματος"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Language:"
+msgstr "Γλώσσα:"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Restart Scour for full effect."
+msgstr ""
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Hide irrelevant cleaners"
+msgstr "Απόκρυψη μη χρηστικών καθαριστών"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Overwrite contents of files to prevent recovery"
+msgstr "Αναγραφή περιεχομένων των αρχείων για αποτροπή επαναφοράς"
+
+#: ../bleachbit/GuiPreferences.py
+msgid ""
+"Overwriting is ineffective on some file systems and with certain Scour "
+"operations.  Overwriting is significantly slower."
+msgstr ""
+"Η αντικατάσταση είναι ανούσια σε μερικά συστήματα αρχείων και με "
+"συγκεκριμένες ενέργειες του BleachBit. Είναι επίσης ιδιαίτερα χρονοβόρα "
+"διαδικασία."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Exit after cleaning"
+msgstr "Έξοδος μετά τον καθαρισμό"
+
+#: ../bleachbit/GuiPreferences.py
+#, fuzzy
+#| msgid "Delete confirmation"
+msgid "Reset warning confirmations"
+msgstr "Επιβεβαίωση διαγραφής"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Use IEC sizes (1 KiB = 1024 bytes) instead of SI (1 kB = 1000 bytes)"
+msgstr ""
+"Χρησιμοποιήστε τα μεγέθη IEC (1 KiB = 1024 bytes) αντί της SI (1 kB = 1000 "
+"bytes)"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Remember window geometry"
+msgstr "Απομνημόνευση γεωμετρίας παραθύρου"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Show debug messages"
+msgstr "Εμφάνιση μηνυμάτων αποσφαλμάτωσης"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Add the shred context menu to KDE Plasma"
+msgstr "Προσθέστε το μενού περιβάλλοντος shred στο KDE Plasma"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Dark mode"
+msgstr "Σκοτεινό θέμα"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Windows 10 theme"
+msgstr "Θέμα Windows 10"
+
+#: ../bleachbit/GuiPreferences.py ../bleachbit/GUI.py
+msgid "Choose a folder"
+msgstr "Επιλογή φακέλου"
+
+#: ../bleachbit/GuiPreferences.py
+#, fuzzy
+#| msgid ""
+#| "Choose a writable folder for each drive for which to overwrite free space."
+msgid "Choose a writable folder for each drive for which to wipe empty space."
+msgstr ""
+"Επιλέξτε έναν εγγράψιμο φάκελο για κάθε δίσκο ώστε να αντικαταστήσετε τον "
+"ελεύθερο χώρο."
+
+#. TRANSLATORS: In the preferences dialog, this button adds a path to
+#. the list of paths
+#: ../bleachbit/GuiPreferences.py
+msgctxt "button"
+msgid "Add"
+msgstr "Προσθήκη"
+
+#. TRANSLATORS: In the preferences dialog, this button removes a path
+#. from the list of paths
+#: ../bleachbit/GuiPreferences.py
+msgctxt "button"
+msgid "Remove"
+msgstr "Αφαίρεση"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "All languages will be deleted except those checked."
+msgstr "Όλες οι γλώσσες θα διαγραφούν εκτός από αυτές που έχουν επιλεγεί."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Preserve"
+msgstr "Διατήρηση"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Code"
+msgstr "Κώδικας"
+
+#: ../bleachbit/GuiPreferences.py ../bleachbit/GUI.py
+msgid "Name"
+msgstr "Όνομα"
+
+#: ../bleachbit/GuiPreferences.py
+#, fuzzy
+#| msgid "This path already exists in the whitelist."
+msgid "This path already exists in the keep list."
+msgstr "Αυτή η διαδρομή υπάρχει ήδη στη λίστα επιτρεπόμενων."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "This path already exists in the custom list."
+msgstr "Αυτή η διαδρομή υπάρχει ήδη στην προσαρμοσμένη λίστα."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Protected Path"
+msgstr ""
+
+#: ../bleachbit/GuiPreferences.py
+msgid "File"
+msgstr "Αρχείο"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Folder"
+msgstr "Φάκελος"
+
+#. TRANSLATORS: %s is a file or folder path that was just added
+#: ../bleachbit/GuiPreferences.py
+#, fuzzy, python-format
+#| msgid "Access denied: %s"
+msgid "Added: %s"
+msgstr "Δεν επιτρέπεται η πρόσβαση: %s"
+
+#. TRANSLATORS: %s is a file or folder path that was just removed
+#: ../bleachbit/GuiPreferences.py
+#, fuzzy, python-format
+#| msgctxt "button"
+#| msgid "Remove"
+msgid "Removed: %s"
+msgstr "Αφαίρεση"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Manage cookies to keep..."
+msgstr ""
+
+#. TRANSLATORS: "Paths" is used generically to refer to both files
+#. and folders
+#: ../bleachbit/GuiPreferences.py
+msgid "These paths will not be deleted or modified."
+msgstr "Αυτές οι τοποθεσίες δε θα διαγραφούν ούτε θα τροποποιηθούν."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "These locations can be selected for deletion."
+msgstr "Αυτές οι τοποθεσίες μπορούν να επιλεγούν για διαγραφή."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Type"
+msgstr "Τύπος"
+
+#. TRANSLATORS: In the tree view "Path" is used generically to refer to a
+#. file, a folder, or a pattern describing either
+#: ../bleachbit/GuiPreferences.py
+msgid "Path"
+msgstr "Τοποθεσία"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Choose a file"
+msgstr "Επιλογή αρχείου"
+
+#: ../bleachbit/GuiPreferences.py
+msgctxt "button"
+msgid "Add file"
+msgstr "Προσθήκη αρχείου"
+
+#: ../bleachbit/GuiPreferences.py
+msgctxt "button"
+msgid "Add folder"
+msgstr "Προσθήκη φακέλου"
+
+#: ../bleachbit/GUI.py
+msgid "Choose files to shred"
+msgstr "Επιλογή αρχείων για τεμαχισμό"
+
+#: ../bleachbit/GUI.py
+msgid "Choose folder to shred"
+msgstr "Επιλογή φακέλου για τεμαχισμό"
+
+#: ../bleachbit/GUI.py
+msgid "No paths found in clipboard."
+msgstr "Δε βρέθηκαν διαδρομές στο πρόχειρο."
+
+#: ../bleachbit/GUI.py
+msgid "_OK"
+msgstr "_Εντάξει"
+
+#: ../bleachbit/GUI.py
+msgid "Program to clean unnecessary files"
+msgstr "Πρόγραμμα που καθαρίζει τα άχρηστα αρχεία"
+
+#: ../bleachbit/GUI.py
+msgid ""
+"GNU General Public License version 3 or later.\n"
+"See https://www.gnu.org/licenses/gpl-3.0.txt"
+msgstr ""
+"Γενική Άδεια Δημόσιας Χρήσης GNU έκδοση 3 ή μεταγενέστερη\n"
+"https://www.gnu.org/licenses/gpl-3.0.txt"
+
+#. TRANSLATORS: Maintain the names of translators here.
+#. Launchpad does this automatically for translations
+#. typed in Launchpad. This is a special string shown
+#. in the 'About' box.
+#: ../bleachbit/GUI.py
+msgid "translator-credits"
+msgstr ""
+"Launchpad Contributions:\n"
+"Dimitris Mytilinaios https://launchpad.net/~webdev-hotmail\n"
+"DimitrisT https://launchpad.net/~dimitris.t\n"
+"Matsek Ratkievits https://launchpad.net/~matsaki95\n"
+"Nikos P. https://launchpad.net/~pougounias\n"
+"Stefanos Kariotidis https://launchpad.net/~iccode\n"
+"Valantis Kamayiannis https://launchpad.net/~kamayiannis\n"
+"Vasilis Kosmidis https://launchpad.net/~vasiliskos\n"
+"mara sdr https://launchpad.net/~paren8esis\n"
+"nask00s https://launchpad.net/~nask00s\n"
+"sarantis https://launchpad.net/~ubu-roi\n"
+"tzem https://launchpad.net/~athmakrigiannis\n"
+"Χρήστος https://launchpad.net/~maguss"
+
+#: ../bleachbit/GUI.py
+msgid "System information"
+msgstr "Πληροφορίες συστήματος"
+
+#: ../bleachbit/GUI.py
+msgid "Active"
+msgstr "Ενεργό"
+
+#. TRANSLATORS: Size is the label for the column that shows how
+#. much space an option would clean or did clean
+#: ../bleachbit/GUI.py
+msgid "Size"
+msgstr "Μέγεθος"
+
+#. TRANSLATORS: %(cleaner) may be Firefox, System, etc.
+#. %(option) may be cache, logs, cookies, etc.
+#: ../bleachbit/GUI.py
+#, fuzzy, python-format
+#| msgid ""
+#| "Warning regarding %(cleaner)s - %(option)s:\n"
+#| "\n"
+#| "%(warning)s"
+msgid "%(cleaner)s - %(option)s"
+msgstr ""
+"Προειδοποίηση σχετικά με %(cleaner)s - %(option)s:\n"
+"\n"
+"%(warning)s"
+
+#: ../bleachbit/GUI.py
+#, python-format
+msgid "Resetting the configuration file because it is corrupt: %s"
+msgstr "Επαναφορά του αρχείου διαμόρφωσης γιατί είναι φθαρμένο: %s"
+
+#: ../bleachbit/GUI.py
+msgid "You must select an operation"
+msgstr "Πρέπει να επιλέξετε μια ενέργεια"
+
+#: ../bleachbit/GUI.py
+msgid "Done."
+msgstr "Ολοκληρώθηκε."
+
+#: ../bleachbit/GUI.py
+msgid ""
+"Access the application menu by clicking the hamburger icon on the title bar."
+msgstr ""
+"Πρόσβαση στο μενού της εφαρμογής πατώντας το κουμπί \"χάμπουργκερ\" στη "
+"γραμμή τίτλου."
+
+#: ../bleachbit/GUI.py
+msgid "Access the application menu by clicking the logo on the title bar."
+msgstr ""
+"Πρόσβαση στο μενού της εφαρμογής πατώντας το λογότυπο στη γραμμή τίτλου."
+
+#: ../bleachbit/GUI.py
+msgid ""
+"You are running Scour with administrative privileges for cleaning shared "
+"parts of the system, and references to the user profile folder will clean "
+"only the root account."
+msgstr ""
+"Αυτή τη στιγμή εκτελείτε το Scour με δικαιώματα διαχειριστή για την "
+"εκκαθάριση διαμοιραζόμενων τμημάτων του συστήματος, άρα οι αναφορές σε "
+"φάκελο του προφίλ χρήστη θα καθαρίσουν μόνο το λογαριασμό υπερχρήστη (root)."
+
+#: ../bleachbit/GUI.py
+msgid ""
+"Run Scour with administrator privileges to improve the accuracy of "
+"overwriting the contents of files."
+msgstr ""
+"Τρέξτε το Scour με δικαιώματα διαχειριστή για βελτίωση της ακρίβειας "
+"αντικατάστασης των περιεχομένων των αρχείων."
+
+#: ../bleachbit/GUI.py
+msgid ""
+"You elevated privileges using a different account to clean shared parts of "
+"the system. User-specific paths will refer to the administrator account, so "
+"to clean your profile, run Scour again as a standard user."
+msgstr ""
+
+#: ../bleachbit/GUI.py
+msgid ""
+"There is no official version of Scour on the Microsoft Store. Get the "
+"genuine version at https://www.bleachbit.org where it is always free of "
+"charge."
+msgstr ""
+"Δεν υπάρχει επίσημη έκδοση του Scour στο Microsoft Store. Βρες την "
+"αυθεντική έκδοση στη διεύθυνση https://www.bleachbit.org που είναι πάντα "
+"δωρεάν."
+
+#. TRANSLATORS: this is the context menu
+#. TRANSLATORS: This is the preview button on the main window.  It
+#. previews changes.
+#: ../bleachbit/GUI.py
+msgid "Preview"
+msgstr "Προεπισκόπηση"
+
+#. TRANSLATORS: this is the context menu
+#: ../bleachbit/GUI.py
+#, fuzzy
+#| msgid "Cookies"
+msgid "Manage Cookies"
+msgstr "Cookies"
+
+#: ../bleachbit/GUI.py
+msgid "Preview files in the selected operations (without deleting any files)"
+msgstr ""
+"Προεπισκόπηση αρχείων στις επιλεγμένες ενέργειες (χωρίς τη διαγραφή τους)"
+
+#: ../bleachbit/GUI.py
+msgid "Clean files in the selected operations"
+msgstr "Εκκαθάριση αρχείων στις επιλεγμένες ενέργειες"
+
+#: ../bleachbit/GUI.py
+msgid "Abort"
+msgstr "Ακύρωση"
+
+#: ../bleachbit/GUI.py
+msgid "Abort the preview or cleaning process"
+msgstr "Ματαίωση της προεπισκόπησης ή της εκκαθάρισης"
+
+#. TRANSLATORS: Button in headerbar to update the application
+#: ../bleachbit/GUI.py
+msgid "Update"
+msgstr "Ενημέρωση"
+
+#: ../bleachbit/GUI.py
+msgid "Update Scour to the latest version"
+msgstr "Ενημέρωση του Scour στην πιο πρόσφατη έκδοση"
+
+#: ../bleachbit/GUI.py
+msgid "Press F11 to exit fullscreen mode."
+msgstr "Πατήστε F11 για έξοδο από τη λειτουργία πλήρους οθόνης."
+
+#. TRANSLATORS: This message is shown when orphaned temporary files
+#. from an interrupted disk wipe operation are detected.
+#: ../bleachbit/GUI.py
+msgid ""
+"Scour detected leftover files from an interrupted disk wipe operation. "
+"Would you like to preview them with an option to delete them?"
+msgstr ""
+
+#: ../bleachbit/GUI.py
+msgid "Error when checking for updates: "
+msgstr "Σφάλμα κατά τον έλεγχο ενημερώσεων: "
+
+#: ../bleachbit/Memory.py
+msgid ""
+"The command 'swapoff -s' failed, so falling back to /proc/swaps for swap "
+"information."
+msgstr ""
+"Η εντολή 'swapoff -s' απέτυχε. Επιστροφή στο /proc/swaps για πληροφορίες "
+"swap."
+
+#: ../bleachbit/Memory.py
+msgid "Disabling swap."
+msgstr "Απενεργοποίηση του swap."
+
+#: ../bleachbit/Memory.py
+msgid "Re-enabling swap."
+msgstr "Επανενεργοποίηση του swap."
+
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Setting nice value %d for this process."
+msgstr "Ορισμός καλής τιμής %d για αυτή τη διεργασία."
+
+#: ../bleachbit/Memory.py
+#, python-brace-format
+msgid "Dropping privileges of process ID {pid} to user ID {uid}."
+msgstr "Απόρριψη προνομίων του process ID {pid} σε user ID {uid}."
+
+#. TRANSLATORS: The variable is a quantity like 5kB
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Allocating and wiping %s of memory."
+msgstr "Κατανομή και εκκαθάριση %s της μνήμης."
+
+#. TRANSLATORS: The variable is a quantity like 5kB
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Freeing %s of memory."
+msgstr "Απελευθέρωση %s της μνήμης."
+
+#: ../bleachbit/Memory.py
+#, python-brace-format
+msgid "Found UUID for swap file {device} is {uuid}."
+msgstr "Η ευρεθείσα UUID για το αρχείο swap {device} είναι {uuid}."
+
+#. TRANSLATORS: The variable is a quantity like 5kB
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Physical free memory is %s."
+msgstr "Η φυσική ελεύθερη μνήμη είναι %s."
+
+#. TRANSLATORS: The variable is a device like /dev/sda2
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Wiping the swap device %s."
+msgstr "Εκκαθάριση της συσκευής swap %s."
+
+#. TRANSLATORS: The variable is a device like /dev/sda2
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Reinitializing the swap device %s."
+msgstr "Επαναρχικοποίηση της συσκευής swap %s."
+
+#. TRANSLATORS: The variable is a device like /dev/sda2
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Detected these swap devices: %s"
+msgstr "Εντοπίστηκαν αυτές οι συσκευές swap: %s"
+
+#. TRANSLATORS: This is a debugging message that the parent process is waiting for the child process.
+#: ../bleachbit/Memory.py
+#, python-brace-format
+msgid ""
+"The function wipe_memory() with process ID {pid} is waiting for child "
+"process ID {cid}."
+msgstr ""
+"Η λειτουργεία wipe_memory() με ταυτότητα διαδικασίας {pid} περιμένει τη "
+"θυγατρική ταυτότητα διαδικασίας {cid}."
+
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "The child memory-wiping process returned code %d."
+msgstr "Η θυγατρική διαδικασία καθαρισμού μνήμης επέστρεψε κωδικό %d."
+
+#: ../bleachbit/Network.py
+#, python-format
+msgid "Downloading URL failed: %s"
+msgstr "Αποτυχία λήψης URL: %s"
+
+#: ../bleachbit/Options.py
+#, python-format
+msgid "Disk was full when writing configuration to file: %s"
+msgstr "Ο δίσκος γέμισε κατά την εγγραφή της διαμόρφωσης στο αρχείο: %s"
+
+#: ../bleachbit/Options.py
+#, python-format
+msgid "Permission denied when writing configuration to file: %s"
+msgstr ""
+"Απαγορεύτηκε η πρόσβαση κατά την εγγραφή της διαμόρφωσης στο αρχείο: %s"
+
+#: ../bleachbit/Options.py
+#, python-format
+msgid "Error checking whether path exists: %s"
+msgstr "Σφάλμα εξέτασης ύπαρξης της διαδρομής: %s"
+
+#: ../bleachbit/Options.py
+#, python-format
+msgid "Automatically preserving language %s."
+msgstr "Αυτόματη διατήρηση της γλώσσας %s."
+
+#: ../bleachbit/Options.py
+msgid "Error when setting the default drives to shred."
+msgstr "Σφάλμα κατά τον ορισμό των προεπιλεγμένων οδηγών προς ασφαλή διαγραφή."
+
+#. TRANSLATORS: Warning shown when user tries to add a protected path.
+#. %(path)s is the path, %(files)d is number of files, %(size)s is human-readable size
+#: ../bleachbit/ProtectedPath.py
+#, python-format
+msgid ""
+"Warning: '%(path)s' may contain important files.\n"
+"\n"
+"Impact: %(files)d file(s), %(size)s\n"
+"\n"
+"Are you sure you want to add this path?"
+msgstr ""
+
+#. TRANSLATORS: Warning shown when user tries to add a protected path (no files found)
+#: ../bleachbit/ProtectedPath.py
+#, python-format
+msgid ""
+"Warning: '%(path)s' may contain important files.\n"
+"\n"
+"Are you sure you want to add this path?"
+msgstr ""
+
+#: ../bleachbit/RecognizeCleanerML.py
+msgid "Security warning"
+msgstr "Προειδοποίηση ασφαλείας"
+
+#: ../bleachbit/RecognizeCleanerML.py
+msgid ""
+"These cleaner definitions are new or have changed. Malicious definitions can "
+"damage your system. If you do not trust these changes, delete the files or "
+"quit."
+msgstr ""
+"Αυτοί οι ορισμοί για τους καθαριστές είναι καινούριοι ή έχουν τροποποιηθεί. "
+"Λάθος ορισμοί μπορούν να βλάψουν το σύστημά σας. Αν δεν εμπιστεύεστε αυτές "
+"τις αλλαγές, διαγράψτε τα αρχεία ή κλείστε το πρόγραμμα."
+
+#: ../bleachbit/RecognizeCleanerML.py
+msgctxt "column_label"
+msgid "Delete"
+msgstr "Διαγραφή"
+
+#: ../bleachbit/RecognizeCleanerML.py
+msgctxt "column_label"
+msgid "Filename"
+msgstr "Όνομα αρχείου"
+
+#: ../bleachbit/Unix.py
+#, python-format
+msgid "Executable not found: %s"
+msgstr "Το εκτελέσιμο δεν βρέθηκε: %s"
+
+#. TRANSLATORS: %s expands to a name such as 'Firefox' or 'System'.
+#: ../bleachbit/Unix.py ../bleachbit/Worker.py
+#, python-format
+msgid ""
+"%s cannot be cleaned because it is currently running.  Close it, and try "
+"again."
+msgstr ""
+"Το %s δεν μπόρεσε να καθαριστεί διότι ήδη τρέχει. Κλείστε το και δοκιμάστε "
+"ξανά."
+
+#: ../bleachbit/Update.py
+msgid "New winapp2.ini was downloaded."
+msgstr "Κατέβηκε νέο winapp2.ini."
+
+#: ../bleachbit/Update.py
+msgid "Update BleachBit"
+msgstr "Ενημέρωση του BleachBit"
+
+#: ../bleachbit/Update.py
+msgid "A new version is available."
+msgstr "Μια νέα έκδοση είναι διαθέσιμη."
+
+#. TRANSLATORS: %s expands to version such as '4.6.0'
+#: ../bleachbit/Update.py
+#, python-format
+msgid "Update to version %s"
+msgstr "Αναβάθμιση στην έκδοση %s"
+
+#: ../bleachbit/Update.py
+msgid ""
+"Error when opening a network connection to check for updates. Please verify "
+"the network is working and that a firewall is not blocking this application. "
+"Error message: {}"
+msgstr ""
+"Σφάλμα κατά το άνοιγμα σύνδεσης δικτύου για έλεγχο αναβαθμίσεων. Ελέγξτε ότι "
+"το δίκτυο λειτουργεί και ότι δεν εμποδίζει την εφαρμογή κάποιο τείχος "
+"προστασίας. Μήνυμα σφάλματος: {}"
+
+#. TRANSLATORS: This is cleaner name for cleaners imported from winapp2.ini
+#: ../bleachbit/Winapp.py
+msgid "Applications"
+msgstr "Εφαρμογές"
+
+#. TRANSLATORS: This is cleaner name for cleaners imported from winapp2.ini
+#: ../bleachbit/Winapp.py
+msgid "Internet"
+msgstr "Διαδίκτυο"
+
+#. TRANSLATORS: This is cleaner name for cleaners imported from winapp2.ini
+#: ../bleachbit/Winapp.py
+msgid "Multimedia"
+msgstr "Πολυμέσα"
+
+#. TRANSLATORS: This is cleaner name for cleaners imported from winapp2.ini
+#: ../bleachbit/Winapp.py
+msgid "Utilities"
+msgstr "Εργαλεία"
+
+#: ../bleachbit/Winapp.py
+msgid "Games"
+msgstr "Παιχνίδια"
+
+#: ../bleachbit/Winapp.py
+msgid "Imported from winapp2.ini"
+msgstr "Εισήχθει από το winapp2.ini"
+
+#: ../bleachbit/Windows.py
+msgid "Administrator privileges are required to clean Windows Updates"
+msgstr ""
+"Απαιτούνται δικαιώματα διαχειριστή για τον καθαρισμό των ενημερώσεων των "
+"Windows"
+
+#: ../bleachbit/Windows.py
+msgid "Scour is starting...\n"
+msgstr "Το Scour ξεκινάει...\n"
+
+#. TRANSLATORS: This indicates an error.  The special keyword
+#. %(operation)s will be replaced by 'firefox' or 'opera' or
+#. some other cleaner ID.  The special keyword %(msg)s will be
+#. replaced by a message such as 'Permission denied.'
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Exception while running operation '%(operation)s': '%(msg)s'"
+msgstr "Σφάλμα κατά την εκτέλεση της ενέργειας '%(operation)s': '%(msg)s'"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "File not found: %s"
+msgstr "Το αρχείο δεν βρέθηκε: %s"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Access denied when flagging file for later delete: %s"
+msgstr ""
+"Δεν επετράπη η πρόσβαση κατά την επισήμανση του αρχείου για μεταγενέστερη "
+"διαγραφή: %s"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Access denied when deleting registry value: %s"
+msgstr "Δεν επετράπηι η πρόσβαση κατά τη διαγραφή της τιμής μητρώου: %s"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Access denied when deleting registry key: %s"
+msgstr "Δεν επετράπηι η πρόσβαση κατά τη διαγραφή του κλειδιού μητρώου: %s"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Access denied: %s"
+msgstr "Δεν επιτρέπεται η πρόσβαση: %s"
+
+#: ../bleachbit/Worker.py
+#, python-brace-format
+msgid "Error: {operation_option}: {command}"
+msgstr "Σφάλμα: {operation_option}: {command}"
+
+#. TRANSLATORS: 'empty' means 'unallocated'
+#: ../bleachbit/Worker.py
+#, fuzzy
+#| msgid "Please wait.  Wiping free disk space."
+msgid "Please wait. Wiping empty space."
+msgstr "Παρακαλώ περιμένετε. Καθαρισμός ελεύθερου χώρου στο δίσκο."
+
+#: ../bleachbit/Worker.py
+msgid "To stop this process, press the abort button on the toolbar and wait."
+msgstr ""
+
+#: ../bleachbit/Worker.py
+msgid ""
+"If the application is force closed before the process is complete, large "
+"files may remain on the disk, and they may use all available space. To "
+"remove them, start Scour again."
+msgstr ""
+
+#. TRANSLATORS: %s is replaced with Firefox, System, etc.
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Please wait.  Cleaning %s."
+msgstr "Παρακαλώ περιμένετε. Γίνεται καθαρισμός από %s."
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "About %d minute remaining."
+msgid_plural "About %d minutes remaining."
+msgstr[0] "Απομένει περίπου %d λεπτό."
+msgstr[1] "Απομένουν περίπου %d λεπτά."
+
+#. TRANSLATORS: This refers to disk space that was
+#. really recovered (in other words, not a preview)
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Disk space recovered: %s"
+msgstr "Χώρος που ανακτήθηκε στο δίσκο: %s"
+
+#. TRANSLATORS: This refers to a preview (no real
+#. changes were made yet)
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Disk space to be recovered: %s"
+msgstr "Χώρος στο δίσκο που θα ανακτηθεί: %s"
+
+#. TRANSLATORS: This refers to the number of files really
+#. deleted (in other words, not a preview).
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Files deleted: %d"
+msgstr "Αρχεία που διαγράφηκαν: %d"
+
+#. TRANSLATORS: This refers to the number of files that
+#. would be deleted (in other words, simply a preview).
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Files to be deleted: %d"
+msgstr "Αρχεία που θα διαγραφούν: %d"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Special operations: %d"
+msgstr "Ειδικές ενέργειες: %d"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Errors: %d"
+msgstr "Σφάλματα: %d"
+
+#. TRANSLATORS: The "deep scan" feature searches over broad
+#. areas of the file system such as the user's whole home directory
+#. or all the system executables.
+#: ../bleachbit/Worker.py
+msgid "Please wait.  Running deep scan."
+msgstr "Παρακαλώ περιμένετε. Εκτελείται βαθιά σάρωση."
+
+#. TRANSLATORS: %s is replaced with Firefox, System, etc.
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Please wait.  Previewing %s."
+msgstr "Παρακαλώ περιμένετε. Προεπισκόπηση %s."
+
+#: ../share/app-menu.ui
+msgid "_Shred Files"
+msgstr "_Τεμαχισμός αρχείων"
+
+#: ../share/app-menu.ui
+msgid "Sh_red Folders"
+msgstr "Τε_μαχισμός φακέλων"
+
+#: ../share/app-menu.ui
+msgid "Shred Paths from Clipboard"
+msgstr "Εκκαθάριση διαδρομών από το πρόχειρο"
+
+#: ../share/app-menu.ui
+#, fuzzy
+#| msgid "_Wipe Free Space"
+msgid "_Wipe Empty Space"
+msgstr "Ε_κκαθάριση ελεύθερου χώρου"
+
+#: ../share/app-menu.ui
+msgid "_Make Chaff"
+msgstr "Παραγωγή _σκουπιδιών"
+
+#: ../share/app-menu.ui
+msgid "S_hred Settings and Quit"
+msgstr "Επιλογές τεμα_χισμού και Έξοδος"
+
+#: ../share/app-menu.ui
+msgid "S_ystem Information"
+msgstr "Πληροφορίες συστήματος"
+
+#: ../share/app-menu.ui
+msgid "_Help"
+msgstr "_Βοήθεια"
+
+#: ../share/app-menu.ui
+msgid "_About Scour"
+msgstr "_Περί του BleachBit"
+
+#, fuzzy, python-format
+#~| msgid "not a valid cleaner: %s"
+#~ msgid "not a valid cleaner: -%s"
+#~ msgstr "μη έγκυρος καθαριστής: %s"
+
+#~ msgid "Free disk space"
+#~ msgstr "Ελεύθερος χώρος δίσκου"
+
+#~ msgid "This option is very slow."
+#~ msgstr "Αυτή η επιλογή είναι πολύ αργή."
+
+#, python-format
+#~ msgid "Overwrite free disk space %s"
+#~ msgstr "Διαγραφή ελεύθερου χώρου στο %s"
+
+#~ msgid "Whitelist"
+#~ msgstr "Λίστα ασφαλών τοποθεσιών (Whitelist)"
+
+#~ msgid "Error"
+#~ msgstr "Σφάλμα"
+
+#~ msgid "Quit"
+#~ msgstr "Κλείσιμο"
+
+#~ msgid ""
+#~ "Wiping free disk space erases remnants of files that were deleted without "
+#~ "shredding. It does not free up space."
+#~ msgstr ""
+#~ "Η εκκαθάριση του ελεύθερου χώρου του δίσκου διαγράφει τα απομεινάρια των "
+#~ "αρχείων που διαγράφηκαν χωρίς ασφαλή διαγραφή. Δεν εξοικονομεί χώρο."
+
+#~ msgid "Audio player"
+#~ msgstr "Αναπαραγωγέας ήχου"
+
+#, python-format
+#~ msgid "Cleaner is not usable on this OS because it has no actions: %s"
+#~ msgstr ""
+#~ "Ο εκκαθαριστής δεν είναι χρησιμοποιήσιμος σε αυτό το λειτουργικό, γιατί "
+#~ "δεν έχει ενέργειες: %s"
+
+#, python-brace-format
+#~ msgid "Wiping path {pathname} with file system type {fstype}"
+#~ msgstr "Διαγραφή διαδρομές {pathname} με τύπο αρχείου συστήματος {fstype}"
+
+#~ msgid "IRC client formerly known as XChat"
+#~ msgstr "Πελάτης IRC, παλαιότερα γνωστός ως XChat"
+
+#, python-format
+#~ msgid "Wiping path: %s"
+#~ msgstr "Διαγραφή διαδρομής: %s"
+
+#~ msgid ""
+#~ "Error loading the SQLite module: the antivirus software may be blocking "
+#~ "it."
+#~ msgstr ""
+#~ "Σφάλμα κατά τη φόρτωση του SQLite module: το αντιικό πρόγραμμα "
+#~ "(antivirus) μπορεί να το μπλοκάρει."
+
+#, fuzzy
+#~ msgid ""
+#~ "The file python3.dll was found in c:\\ or c:\\dlls, which indicates a "
+#~ "possible attempt at DLL search-order hijacking."
+#~ msgstr ""
+#~ "Το αρχείο python3.dll βρέθηκε στο c:\\ ή sto c:\\dlls, που ίσως δείχνει "
+#~ "προσπάθεια παραβίασης της σειράς αναζήτησης DLL."
+
+#~ msgid "Warning"
+#~ msgstr "Προσοχή"
+
+#~ msgid "_Diagnostics"
+#~ msgstr "_Διαγνωστικά"

@@ -1,0 +1,2708 @@
+# Russian translation for bleachbit
+# Copyright (c) 2009 Rosetta Contributors and Canonical Ltd 2009
+# This file is distributed under the same license as the Scour package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2009.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: bleachbit\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-27 08:54-0700\n"
+"PO-Revision-Date: 2026-01-24 09:01+0000\n"
+"Last-Translator: Сергей <asvmail.as@gmail.com>\n"
+"Language-Team: Russian <https://hosted.weblate.org/projects/bleachbit/main/"
+"ru/>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Weblate 5.16-dev\n"
+"X-Launchpad-Export-Date: 2021-10-29 20:32+0000\n"
+
+#: ../cleaners/realplayer.xml ../cleaners/windows_media_player.xml
+#: ../cleaners/audacious.xml ../cleaners/exaile.xml ../cleaners/winamp.xml
+#: ../cleaners/vlc.xml
+msgid "Media player"
+msgstr "Медиаплеер"
+
+#: ../cleaners/realplayer.xml ../cleaners/librewolf.xml ../cleaners/safari.xml
+#: ../cleaners/waterfox.xml ../cleaners/epiphany.xml ../cleaners/zen.xml
+#: ../cleaners/konqueror.xml ../cleaners/silverlight.xml
+#: ../cleaners/chromium.xml ../cleaners/slack.xml ../cleaners/thunderbird.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml ../cleaners/liferea.xml
+#: ../cleaners/brave.xml ../cleaners/seamonkey.xml ../cleaners/flash.xml
+#: ../cleaners/google_chrome.xml ../cleaners/internet_explorer.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml ../cleaners/discord.xml
+msgid "Cookies"
+msgstr "Cookies"
+
+#: ../cleaners/realplayer.xml ../cleaners/librewolf.xml ../cleaners/safari.xml
+#: ../cleaners/waterfox.xml ../cleaners/epiphany.xml ../cleaners/zen.xml
+#: ../cleaners/konqueror.xml ../cleaners/silverlight.xml
+#: ../cleaners/chromium.xml ../cleaners/slack.xml ../cleaners/thunderbird.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml ../cleaners/liferea.xml
+#: ../cleaners/brave.xml ../cleaners/seamonkey.xml ../cleaners/flash.xml
+#: ../cleaners/google_chrome.xml ../cleaners/internet_explorer.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml ../cleaners/discord.xml
+msgid ""
+"Delete cookies, which contain information such as web site preferences, "
+"authentication, and tracking identification"
+msgstr ""
+"Удалить cookies, содержащие информацию о настройках веб-сайта, "
+"аутентификации и отслеживании"
+
+#: ../cleaners/realplayer.xml ../cleaners/bash.xml ../cleaners/elinks.xml
+#: ../cleaners/easytag.xml ../cleaners/safari.xml ../cleaners/chromium.xml
+#: ../cleaners/sqlite3.xml ../cleaners/windows_defender.xml
+#: ../cleaners/slack.xml ../cleaners/brave.xml ../cleaners/nautilus.xml
+#: ../cleaners/links2.xml ../cleaners/d4x.xml ../cleaners/libreoffice.xml
+#: ../cleaners/seamonkey.xml ../cleaners/google_chrome.xml ../cleaners/mc.xml
+#: ../cleaners/tortoisesvn.xml ../cleaners/internet_explorer.xml
+#: ../cleaners/winrar.xml ../cleaners/microsoft_edge.xml ../cleaners/vim.xml
+#: ../cleaners/opera.xml ../cleaners/discord.xml ../cleaners/octave.xml
+msgid "History"
+msgstr "Журнал"
+
+#: ../cleaners/realplayer.xml ../cleaners/easytag.xml ../cleaners/filezilla.xml
+#: ../cleaners/gnome.xml ../cleaners/windows_defender.xml
+#: ../cleaners/nautilus.xml ../cleaners/links2.xml ../cleaners/d4x.xml
+#: ../cleaners/libreoffice.xml ../cleaners/mc.xml ../cleaners/tortoisesvn.xml
+#: ../cleaners/internet_explorer.xml ../cleaners/winrar.xml
+#: ../cleaners/amule.xml ../bleachbit/Cleaner.py
+msgid "Delete the usage history"
+msgstr "Удалить журнал использования"
+
+#: ../cleaners/realplayer.xml ../cleaners/miro.xml ../cleaners/audacious.xml
+#: ../cleaners/yahoo_messenger.xml ../cleaners/easytag.xml
+#: ../cleaners/warzone2100.xml ../cleaners/gpodder.xml ../cleaners/exaile.xml
+#: ../cleaners/windows_defender.xml ../cleaners/smartftp.xml
+#: ../cleaners/hippo_opensim_viewer.xml ../cleaners/zoom.xml
+#: ../cleaners/teamviewer.xml ../cleaners/internet_explorer.xml
+#: ../cleaners/screenlets.xml ../cleaners/gftp.xml ../cleaners/amule.xml
+#: ../cleaners/vuze.xml ../bleachbit/Cleaner.py
+msgid "Logs"
+msgstr "Журналы событий"
+
+#: ../cleaners/realplayer.xml ../cleaners/miro.xml ../cleaners/audacious.xml
+#: ../cleaners/yahoo_messenger.xml ../cleaners/warzone2100.xml
+#: ../cleaners/gpodder.xml ../cleaners/exaile.xml
+#: ../cleaners/windows_defender.xml ../cleaners/smartftp.xml
+#: ../cleaners/hippo_opensim_viewer.xml ../cleaners/zoom.xml
+#: ../cleaners/teamviewer.xml ../cleaners/internet_explorer.xml
+#: ../cleaners/screenlets.xml ../cleaners/gftp.xml ../cleaners/amule.xml
+#: ../cleaners/vuze.xml ../bleachbit/Cleaner.py
+msgid "Delete the logs"
+msgstr "Удалить журналы"
+
+#: ../cleaners/xine.xml ../cleaners/miro.xml ../cleaners/silverlight.xml
+#: ../cleaners/flash.xml
+msgid "Multimedia viewer"
+msgstr "Мультимедийный обозреватель"
+
+#: ../cleaners/xine.xml ../cleaners/miro.xml ../cleaners/amsn.xml
+#: ../cleaners/librewolf.xml ../cleaners/rhythmbox.xml ../cleaners/beagle.xml
+#: ../cleaners/windows_media_player.xml ../cleaners/audacious.xml
+#: ../cleaners/yahoo_messenger.xml ../cleaners/pidgin.xml
+#: ../cleaners/secondlife_viewer.xml ../cleaners/safari.xml
+#: ../cleaners/waterfox.xml ../cleaners/emesene.xml ../cleaners/nexuiz.xml
+#: ../cleaners/java.xml ../cleaners/epiphany.xml ../cleaners/gpodder.xml
+#: ../cleaners/geary.xml ../cleaners/zen.xml ../cleaners/thumbnails.xml
+#: ../cleaners/exaile.xml ../cleaners/chromium.xml ../cleaners/slack.xml
+#: ../cleaners/smartftp.xml ../cleaners/thunderbird.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml ../cleaners/liferea.xml
+#: ../cleaners/hippo_opensim_viewer.xml ../cleaners/adobe_reader.xml
+#: ../cleaners/brave.xml ../cleaners/zoom.xml ../cleaners/evolution.xml
+#: ../cleaners/seamonkey.xml ../cleaners/flash.xml
+#: ../cleaners/google_chrome.xml ../cleaners/tremulous.xml
+#: ../cleaners/internet_explorer.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/gftp.xml ../cleaners/kde.xml ../cleaners/vuze.xml
+#: ../cleaners/opera.xml ../cleaners/discord.xml ../bleachbit/Cleaner.py
+msgid "Cache"
+msgstr "Кэш"
+
+#: ../cleaners/xine.xml ../cleaners/dnf.xml ../cleaners/miro.xml
+#: ../cleaners/amsn.xml ../cleaners/librewolf.xml ../cleaners/rhythmbox.xml
+#: ../cleaners/beagle.xml ../cleaners/yum.xml
+#: ../cleaners/windows_media_player.xml ../cleaners/audacious.xml
+#: ../cleaners/yahoo_messenger.xml ../cleaners/pidgin.xml
+#: ../cleaners/secondlife_viewer.xml ../cleaners/pacman.xml
+#: ../cleaners/waterfox.xml ../cleaners/nexuiz.xml ../cleaners/java.xml
+#: ../cleaners/gpodder.xml ../cleaners/geary.xml ../cleaners/zen.xml
+#: ../cleaners/thumbnails.xml ../cleaners/exaile.xml
+#: ../cleaners/windows_explorer.xml ../cleaners/smartftp.xml
+#: ../cleaners/apt.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/liferea.xml ../cleaners/hippo_opensim_viewer.xml
+#: ../cleaners/adobe_reader.xml ../cleaners/zoom.xml ../cleaners/evolution.xml
+#: ../cleaners/flash.xml ../cleaners/internet_explorer.xml ../cleaners/gftp.xml
+#: ../cleaners/kde.xml ../cleaners/vuze.xml ../bleachbit/Cleaner.py
+msgid "Delete the cache"
+msgstr "Удалить кэш"
+
+#: ../cleaners/paint.xml ../cleaners/microsoft_office.xml
+#: ../cleaners/windows_media_player.xml ../cleaners/wordpad.xml
+#: ../cleaners/audacious.xml ../cleaners/filezilla.xml
+#: ../cleaners/windows_explorer.xml ../cleaners/smartftp.xml
+#: ../cleaners/winamp.xml ../cleaners/adobe_reader.xml ../cleaners/winzip.xml
+#: ../cleaners/teamviewer.xml ../cleaners/vlc.xml ../bleachbit/Cleaner.py
+msgid "Most recently used"
+msgstr "Недавние"
+
+#: ../cleaners/paint.xml ../cleaners/microsoft_office.xml
+#: ../cleaners/windows_media_player.xml ../cleaners/wordpad.xml
+#: ../cleaners/windows_explorer.xml ../cleaners/smartftp.xml
+#: ../cleaners/winamp.xml ../cleaners/winzip.xml ../cleaners/teamviewer.xml
+#: ../cleaners/vlc.xml
+msgid "Delete the most recently used list"
+msgstr "Удалить список недавно использовавшихся"
+
+#: ../cleaners/dnf.xml ../cleaners/yum.xml ../cleaners/pacman.xml
+#: ../cleaners/apt.xml ../cleaners/snap.xml
+msgid "Package manager"
+msgstr "Менеджер пакетов"
+
+#: ../cleaners/dnf.xml
+msgid "Remove packages that were formerly dependencies"
+msgstr "Удалить пакеты, являющиеся устаревшими зависимостями"
+
+#: ../cleaners/dnf.xml
+msgid ""
+"Carefully review the list of packages that will be removed by running \"dnf "
+"list autoremove\"."
+msgstr ""
+"Внимательно проверьте список пакетов, которые будут удалены с помощью "
+"команды \"dnf list autoremove\"."
+
+#: ../cleaners/amsn.xml ../cleaners/yahoo_messenger.xml ../cleaners/pidgin.xml
+#: ../cleaners/emesene.xml ../cleaners/slack.xml ../cleaners/hexchat.xml
+#: ../cleaners/zoom.xml ../cleaners/skype.xml ../cleaners/discord.xml
+msgid "Chat client"
+msgstr "Клиент для общения"
+
+#: ../cleaners/amsn.xml ../cleaners/yahoo_messenger.xml ../cleaners/pidgin.xml
+#: ../cleaners/emesene.xml ../cleaners/hexchat.xml ../cleaners/skype.xml
+#: ../cleaners/seamonkey.xml
+msgid "Chat logs"
+msgstr "Журналы разговоров"
+
+#: ../cleaners/amsn.xml ../cleaners/yahoo_messenger.xml ../cleaners/pidgin.xml
+#: ../cleaners/emesene.xml ../cleaners/hexchat.xml ../cleaners/skype.xml
+#: ../cleaners/seamonkey.xml
+msgid "Delete the chat logs"
+msgstr "Удалить журналы разговоров"
+
+#: ../cleaners/librewolf.xml ../cleaners/elinks.xml ../cleaners/safari.xml
+#: ../cleaners/waterfox.xml ../cleaners/epiphany.xml ../cleaners/zen.xml
+#: ../cleaners/konqueror.xml ../cleaners/chromium.xml ../cleaners/palemoon.xml
+#: ../cleaners/firefox.xml ../cleaners/brave.xml ../cleaners/links2.xml
+#: ../cleaners/seamonkey.xml ../cleaners/google_chrome.xml
+#: ../cleaners/internet_explorer.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/opera.xml
+msgid "Web browser"
+msgstr "Веб-браузер"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/windows_defender.xml ../cleaners/palemoon.xml
+#: ../cleaners/firefox.xml ../cleaners/deepscan.xml ../cleaners/amule.xml
+#: ../cleaners/vuze.xml
+msgid "Backup files"
+msgstr "Файлы резервных копий"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/windows_defender.xml ../cleaners/palemoon.xml
+#: ../cleaners/firefox.xml ../cleaners/deepscan.xml ../cleaners/amule.xml
+#: ../cleaners/vuze.xml
+msgid "Delete the backup files"
+msgstr "Удалить файлы резервных копий"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml
+msgid "Crash reports"
+msgstr "Отчёты об ошибках"
+
+#: ../cleaners/librewolf.xml ../cleaners/beagle.xml ../cleaners/waterfox.xml
+#: ../cleaners/geary.xml ../cleaners/zen.xml ../cleaners/windows_defender.xml
+#: ../cleaners/thunderbird.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/deepscan.xml ../cleaners/transmission.xml ../cleaners/vuze.xml
+msgid "Delete the files"
+msgstr "Удалить эти файлы"
+
+#. DOM=Document Object Model
+#. DOM=Document Object Model
+#. DOM=Document Object Model
+#. DOM=Document Object Model
+#. DOM=Document Object Model
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/epiphany.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/palemoon.xml
+#: ../cleaners/firefox.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "DOM Storage"
+msgstr "Хранилище DOM"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/epiphany.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/palemoon.xml
+#: ../cleaners/firefox.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "Delete HTML5 cookies"
+msgstr "Удалить cookie HTML5"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/chromium.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/internet_explorer.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/opera.xml
+msgid "Form history"
+msgstr "Журнал форм ввода"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/internet_explorer.xml
+msgid "A history of forms entered in web sites and in the Search bar"
+msgstr "Журнал форм, заполненных на веб-сайтах и в поисковой панели"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/epiphany.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/thunderbird.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml ../cleaners/brave.xml
+#: ../cleaners/google_chrome.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/opera.xml
+msgid "Passwords"
+msgstr "Пароли"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/epiphany.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/thunderbird.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml ../cleaners/brave.xml
+#: ../cleaners/google_chrome.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/opera.xml
+msgid ""
+"A database of usernames and passwords as well as a list of sites that should "
+"not store passwords"
+msgstr ""
+"База данных имён пользователей и паролей, а также список сайтов, для которых "
+"не нужно сохранять пароли"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/epiphany.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/thunderbird.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml ../cleaners/brave.xml
+#: ../cleaners/google_chrome.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/opera.xml
+msgid "This option will delete your saved passwords."
+msgstr "Этот параметр удалит все сохранённые пароли."
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/thunderbird.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+msgid "Session restore"
+msgstr "Восстановление сеанса"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/thunderbird.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+msgid "Loads the initial session after the browser closes or crashes"
+msgstr "Загружает исходный сеанс после закрытия или сбоя браузера"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/chromium.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "Site preferences"
+msgstr "Параметры сайта"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/chromium.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "Settings for individual sites"
+msgstr "Параметры для отдельных сайтов"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/konqueror.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+msgid "URL history"
+msgstr "Журнал веб-ссылок"
+
+#: ../cleaners/librewolf.xml ../cleaners/safari.xml ../cleaners/waterfox.xml
+#: ../cleaners/zen.xml ../cleaners/konqueror.xml ../cleaners/palemoon.xml
+#: ../cleaners/firefox.xml ../cleaners/internet_explorer.xml
+msgid "List of visited web pages"
+msgstr "Список посещённых веб-страниц"
+
+#. TRANSLATORS: Vacuum is a verb.  The term is jargon
+#. from the SQLite database.  Microsoft Access uses
+#. the term 'Compact Database' (which you may translate
+#. instead).  Another synonym is 'defragment.'
+#: ../cleaners/librewolf.xml ../cleaners/yum.xml ../cleaners/safari.xml
+#: ../cleaners/waterfox.xml ../cleaners/gpodder.xml ../cleaners/geary.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/slack.xml
+#: ../cleaners/thunderbird.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/liferea.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml ../cleaners/discord.xml
+#: ../bleachbit/Action.py
+msgid "Vacuum"
+msgstr "Сжать базу данных"
+
+#: ../cleaners/librewolf.xml ../cleaners/yum.xml ../cleaners/safari.xml
+#: ../cleaners/waterfox.xml ../cleaners/gpodder.xml ../cleaners/geary.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/slack.xml
+#: ../cleaners/thunderbird.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/liferea.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml ../cleaners/discord.xml
+msgid ""
+"Clean database fragmentation to reduce space and improve speed without "
+"removing any data"
+msgstr ""
+"Дефрагментировать базу данных для высвобождения места и увеличения скорости, "
+"без удаления данных"
+
+#: ../cleaners/rhythmbox.xml
+msgid "Database"
+msgstr "База данных"
+
+#: ../cleaners/rhythmbox.xml
+msgid ""
+"Delete the database, which contains information such as play count and last "
+"played"
+msgstr ""
+"Удалить базу данных, содержащую такую информацию, как число воспроизведений "
+"и последний воспроизведённый файл"
+
+#: ../cleaners/microsoft_office.xml ../cleaners/libreoffice.xml
+#: ../bleachbit/Cleaner.py
+msgid "Office suite"
+msgstr "Офисный пакет"
+
+#: ../cleaners/microsoft_office.xml ../cleaners/beagle.xml
+#: ../cleaners/secondlife_viewer.xml ../cleaners/x11.xml ../cleaners/gl-117.xml
+msgid "Debug logs"
+msgstr "Журналы отладки"
+
+#: ../cleaners/microsoft_office.xml ../cleaners/beagle.xml
+#: ../cleaners/secondlife_viewer.xml ../cleaners/easytag.xml
+#: ../cleaners/x11.xml ../cleaners/gl-117.xml
+msgid "Delete the debug logs"
+msgstr "Удалить журналы отладки"
+
+#: ../cleaners/bash.xml
+msgid "Shell"
+msgstr "Командный интерпретатор"
+
+#: ../cleaners/bash.xml ../cleaners/sqlite3.xml ../cleaners/octave.xml
+msgid "Delete the command history"
+msgstr "Удалить журнал команд"
+
+#: ../cleaners/bash.xml ../cleaners/google_earth.xml ../cleaners/wine.xml
+#: ../cleaners/silverlight.xml ../cleaners/windows_defender.xml
+#: ../cleaners/winetricks.xml ../cleaners/gimp.xml ../cleaners/adobe_reader.xml
+#: ../cleaners/deepscan.xml ../cleaners/winrar.xml ../cleaners/amule.xml
+#: ../cleaners/kde.xml ../cleaners/vuze.xml ../bleachbit/Cleaner.py
+msgid "Temporary files"
+msgstr "Временные файлы"
+
+#: ../cleaners/bash.xml ../cleaners/google_earth.xml ../cleaners/wine.xml
+#: ../cleaners/silverlight.xml ../cleaners/windows_defender.xml
+#: ../cleaners/winetricks.xml ../cleaners/gimp.xml ../cleaners/adobe_reader.xml
+#: ../cleaners/deepscan.xml ../cleaners/winrar.xml ../cleaners/amule.xml
+#: ../cleaners/kde.xml ../cleaners/vuze.xml ../bleachbit/Cleaner.py
+msgid "Delete the temporary files"
+msgstr "Удалить временные файлы"
+
+#: ../cleaners/beagle.xml ../cleaners/recoll.xml
+msgid "Search tool"
+msgstr "Инструмент поиска"
+
+#: ../cleaners/beagle.xml ../cleaners/thunderbird.xml ../cleaners/recoll.xml
+msgid "Index"
+msgstr "Индекс"
+
+#: ../cleaners/elinks.xml
+msgid "Delete the cookies, visited URLs, and search history"
+msgstr "Удалить cookie, посещённые веб-ссылки и журнал поиска"
+
+#: ../cleaners/wordpad.xml
+msgid "Word processor"
+msgstr "Текстовый редактор"
+
+#: ../cleaners/audacious.xml ../cleaners/windows_explorer.xml
+#: ../cleaners/gwenview.xml ../cleaners/adobe_reader.xml ../cleaners/gedit.xml
+#: ../cleaners/kde.xml ../bleachbit/Cleaner.py
+msgid "Delete the list of recently used documents"
+msgstr "Удалить список недавно использованных документов"
+
+#: ../cleaners/secondlife_viewer.xml ../cleaners/warzone2100.xml
+#: ../cleaners/nexuiz.xml ../cleaners/hippo_opensim_viewer.xml
+#: ../cleaners/gl-117.xml ../cleaners/tremulous.xml
+msgid "Game"
+msgstr "Игра"
+
+#. This software edits metadata tags, such as title and artist, in audio files
+#: ../cleaners/easytag.xml
+msgid "Audio files tagger"
+msgstr "Маркировщик аудиофайлов"
+
+#: ../cleaners/safari.xml ../cleaners/epiphany.xml ../cleaners/chromium.xml
+#: ../cleaners/slack.xml ../cleaners/thunderbird.xml ../cleaners/brave.xml
+#: ../cleaners/seamonkey.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "Delete the web cache, which reduces time to display revisited pages"
+msgstr ""
+"Удалить временные файлы интернета, которые ускоряют загрузку ранее "
+"посещённых страниц"
+
+#: ../cleaners/journald.xml
+msgid "System journals"
+msgstr "Системные журналы"
+
+#: ../cleaners/journald.xml
+msgid "Clean old system journals"
+msgstr "Очистить старые системные журналы"
+
+#: ../cleaners/emesene.xml
+msgid "Delete the avatars and emoticons cache"
+msgstr "Удалить временные файлы аватаров и смайликов"
+
+#: ../cleaners/filezilla.xml ../cleaners/smartftp.xml
+#: ../cleaners/transmission.xml ../cleaners/gftp.xml ../cleaners/amule.xml
+#: ../cleaners/vuze.xml
+msgid "File transfer client"
+msgstr "Клиент для передачи файлов"
+
+#: ../cleaners/epiphany.xml
+msgid "Places"
+msgstr "Места"
+
+#: ../cleaners/epiphany.xml
+msgid ""
+"A database of URLs including bookmarks, favicons, and a history of visited "
+"web sites"
+msgstr ""
+"База данных веб-ссылок, включая закладки, значки и журнал посещения веб-"
+"сайтов"
+
+#: ../cleaners/epiphany.xml
+msgid "This option deletes all bookmarks."
+msgstr "Этот параметр удаляет все закладки."
+
+#: ../cleaners/gpodder.xml ../cleaners/exaile.xml
+msgid "Downloaded podcasts"
+msgstr "Загруженные подкасты"
+
+#: ../cleaners/gpodder.xml ../cleaners/exaile.xml
+msgid "Delete downloaded podcasts"
+msgstr "Удалить загруженные подкасты"
+
+#: ../cleaners/geary.xml ../cleaners/thunderbird.xml ../cleaners/evolution.xml
+msgid "Email client"
+msgstr "Почтовый клиент"
+
+#: ../cleaners/geary.xml
+msgid "Attachments"
+msgstr "Вложения"
+
+#: ../cleaners/geary.xml
+msgid "Sync conflict"
+msgstr "Конфликт синхронизации"
+
+#: ../cleaners/geary.xml ../cleaners/deepscan.xml
+msgid "This option is slow."
+msgstr "Скорость работы этого параметра медленная."
+
+#: ../cleaners/wine.xml
+msgid "Compatibility layer for Windows software"
+msgstr "Уровень совместимости для ПО Windows"
+
+#: ../cleaners/thumbnails.xml ../cleaners/windows_explorer.xml
+msgid "Thumbnails"
+msgstr "Миниатюры"
+
+#: ../cleaners/thumbnails.xml
+msgid "Icons for files on the system"
+msgstr "Значки для файлов в системе"
+
+#: ../cleaners/gnome.xml ../cleaners/kde.xml
+msgid "Desktop environment"
+msgstr "Среда рабочего стола"
+
+#. In GNOME 'Run' is the dialog shown when typing ALT+F2'
+#. In Windows 'Run' is the dialog in the Start menu
+#: ../cleaners/gnome.xml ../cleaners/windows_explorer.xml
+msgid "Run"
+msgstr "Выполнить (Alt+F2)"
+
+#: ../cleaners/gnome.xml ../cleaners/windows_explorer.xml
+#: ../cleaners/google_toolbar.xml
+msgid "Search history"
+msgstr "Журнал поиска"
+
+#: ../cleaners/gnome.xml ../cleaners/windows_explorer.xml
+#: ../cleaners/google_toolbar.xml
+msgid "Delete the search history"
+msgstr "Удалить журнал поиска"
+
+#: ../cleaners/konqueror.xml
+msgid "Current session"
+msgstr "Текущий сеанс"
+
+#: ../cleaners/konqueror.xml
+msgid "Delete the current session"
+msgstr "Удалить текущий сеанс"
+
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "A history of forms entered in web sites"
+msgstr "Журнал форм ввода на веб-сайтах"
+
+#: ../cleaners/chromium.xml ../cleaners/slack.xml ../cleaners/brave.xml
+#: ../cleaners/google_chrome.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/opera.xml ../cleaners/discord.xml
+msgid ""
+"Delete the history which includes visited sites, downloads, and thumbnails"
+msgstr "Удалить журнал, включая посещённые веб-сайты, загрузки и миниатюры"
+
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml
+msgid "Search engines"
+msgstr "Поисковые системы"
+
+#. 'Factory' means a search engine that is installed by default 'from the factory,' but this is different than a 'default search engine' https://lists.launchpad.net/launchpad-translators/msg00283.html
+#. 'Factory' means a search engine that is installed by default 'from the factory,' but this is different than a 'default search engine' https://lists.launchpad.net/launchpad-translators/msg00283.html
+#. 'Factory' means a search engine that is installed by default 'from the factory,' but this is different than a 'default search engine' https://lists.launchpad.net/launchpad-translators/msg00283.html
+#. 'Factory' means a search engine that is installed by default 'from the factory,' but this is different than a 'default search engine' https://lists.launchpad.net/launchpad-translators/msg00283.html
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml
+msgid ""
+"Reset the search engine usage history and delete non-factory search engines, "
+"some of which are added automatically"
+msgstr ""
+"Очистить журнал использования поисковых систем и удалить не заводские "
+"поисковые системы, которые могли добавиться автоматически"
+
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "Session"
+msgstr "Сеанс"
+
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "Delete the current and last sessions"
+msgstr "Удалить текущий и последние сеансы"
+
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml
+msgid "Sync"
+msgstr "Синхронизация"
+
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml
+msgid "Delete the sync data and sign out of the browser"
+msgstr "Удалить данные синхронизации и выйти из учётной записи браузера"
+
+#: ../cleaners/windows_explorer.xml ../cleaners/nautilus.xml ../cleaners/mc.xml
+msgid "File manager"
+msgstr "Менеджер файлов"
+
+#: ../cleaners/windows_explorer.xml ../cleaners/gwenview.xml
+#: ../cleaners/gedit.xml ../cleaners/kde.xml ../bleachbit/Cleaner.py
+msgid "Recent documents list"
+msgstr "Список недавно использованных документов"
+
+#: ../cleaners/windows_explorer.xml
+msgid ""
+"This option will reset pinned locations in Quick Access to their defaults."
+msgstr ""
+"Эта опция сбросит прикреплённые элементы в панели \"Быстрый доступ\" к "
+"значениям по умолчанию."
+
+#: ../cleaners/windows_explorer.xml
+msgid "Shellbags"
+msgstr "Shellbag-записи реестра"
+
+#: ../cleaners/windows_explorer.xml
+msgid "Delete the usage date, window position, and other data for folders"
+msgstr "Удалить дату использования, позицию окна и прочие данные для папок"
+
+#: ../cleaners/windows_explorer.xml
+msgid "This will reset the position of desktop icons."
+msgstr "Это действие сбросит позиции значков рабочего стола."
+
+#: ../cleaners/windows_explorer.xml
+msgid "This will restart Windows Explorer."
+msgstr "Это приведёт к перезапуску Проводника Windows."
+
+#: ../cleaners/windows_defender.xml
+msgid "Anti-virus"
+msgstr "Антивирус"
+
+#: ../cleaners/windows_defender.xml
+msgid "Quarantine"
+msgstr "Карантин"
+
+#: ../cleaners/thunderbird.xml
+msgid ""
+"Deleting the index will reset the configuration of columns in the message "
+"list."
+msgstr "Удаление индекса сбросит настройки столбцов в списке сообщений."
+
+#: ../cleaners/apt.xml
+msgid "Delete obsolete files"
+msgstr "Удалить устаревшие файлы"
+
+#: ../cleaners/apt.xml
+msgid "Package lists"
+msgstr "Списки пакетов"
+
+#: ../cleaners/x11.xml
+msgid "Windowing system"
+msgstr "Система управления окнами"
+
+#: ../cleaners/gimp.xml
+msgid "Graphics editor"
+msgstr "Графический редактор"
+
+#: ../cleaners/snap.xml
+msgid "Disabled"
+msgstr "Отключено"
+
+#: ../cleaners/snap.xml
+msgid "Remove disabled packages"
+msgstr "Удалить отключённые пакеты"
+
+#: ../cleaners/adobe_reader.xml
+msgid "Document viewer"
+msgstr "Просмотрщик документов"
+
+#: ../cleaners/nautilus.xml
+msgid "Custom folders will be reset."
+msgstr "Выбранные папки будут сброшены."
+
+#: ../cleaners/deepscan.xml
+msgid "Deep scan"
+msgstr "Глубокий анализ"
+
+#: ../cleaners/deepscan.xml
+msgid "Clean files widely scattered across the disk"
+msgstr "Очистить файлы, разбросанные по диску"
+
+#: ../cleaners/deepscan.xml
+msgid "Inspect the preview for any files you want to keep."
+msgstr ""
+"Проверить предпросмотр на файлы, которые вы, возможно, хотите сохранить."
+
+#: ../cleaners/deepscan.xml
+msgid "VIM swap files under user profile"
+msgstr "Файлы подкачки VIM в профиле пользователя"
+
+#: ../cleaners/deepscan.xml
+msgid "VIM swap files across system"
+msgstr "Файлы подкачки VIM в системе"
+
+#: ../cleaners/gedit.xml ../cleaners/vim.xml
+msgid "Editor"
+msgstr "Редактор"
+
+#: ../cleaners/zoom.xml
+msgid "Recordings"
+msgstr "Записи"
+
+#: ../cleaners/zoom.xml
+msgid "Delete the audio and video recordings"
+msgstr "Удалить аудио- и видеозаписи"
+
+#: ../cleaners/recoll.xml
+msgid "Delete the search index, a database of words and the files they contain"
+msgstr ""
+"Удалить поисковый индекс, базу данных слов и файлы, которые они содержат"
+
+#: ../cleaners/skype.xml
+msgid "Installers"
+msgstr "Установщики"
+
+#: ../cleaners/skype.xml
+msgid "Delete cached patches and installers"
+msgstr "Удалить кэшированные обновления и установщики"
+
+#: ../cleaners/seamonkey.xml ../cleaners/internet_explorer.xml
+msgid "Download history"
+msgstr "Журнал загрузок"
+
+#: ../cleaners/seamonkey.xml
+msgid "List of files downloaded"
+msgstr "Список загруженных файлов"
+
+#: ../cleaners/seamonkey.xml
+msgid "Delete the list of visited web pages"
+msgstr "Удалить список посещённых веб-страниц"
+
+#. Torrent software can block a list of IP addresses, such as those that may belong to malware or anti-piracy organizations
+#: ../cleaners/transmission.xml
+msgid "Blocklists"
+msgstr "Списки блокировки"
+
+#: ../cleaners/transmission.xml
+msgid "Blocklists will need update to work."
+msgstr "Для работы необходимо обновление списков блокировки."
+
+#: ../cleaners/transmission.xml
+msgid "Torrents"
+msgstr "Торренты"
+
+#: ../cleaners/transmission.xml
+msgid "Delete the torrents (just the metadata but not the files described)"
+msgstr "Удалить торренты (только метаданные, не файлы)"
+
+#: ../cleaners/transmission.xml ../cleaners/vuze.xml
+msgid "Statistics"
+msgstr "Статистика"
+
+#: ../cleaners/transmission.xml ../cleaners/vlc.xml ../bleachbit/Cleaner.py
+msgid "Delete the file"
+msgstr "Удалить файл"
+
+#: ../cleaners/tremulous.xml
+msgid "Delete the list of game servers"
+msgstr "Удалить список игровых серверов"
+
+#: ../cleaners/teamviewer.xml
+msgid "Remote control software"
+msgstr "Программа удалённого управления"
+
+#: ../cleaners/vlc.xml ../bleachbit/Cleaner.py
+msgid "Memory dump"
+msgstr "Дамп памяти"
+
+#: ../cleaners/screenlets.xml
+msgid "Desktop widgets"
+msgstr "Виджеты рабочего стола"
+
+#: ../cleaners/winrar.xml
+msgid "File archiver"
+msgstr "Архиватор файлов"
+
+#: ../cleaners/amule.xml
+msgid "Known files history"
+msgstr "Журнал файлов"
+
+#. http://wiki.amule.org/wiki/Friend
+#: ../cleaners/amule.xml
+msgid "Known clients and friends"
+msgstr "Клиенты и друзья"
+
+#: ../cleaners/vim.xml
+msgid ""
+"Delete ~/.viminfo which includes file history, command history, and buffers"
+msgstr ""
+"Удалить файл ~/.viminfo, содержащий журнал использования файлов, команд и "
+"буферов"
+
+#: ../cleaners/discord.xml
+msgid ""
+"Delete the web cache, which reduces time to display revisited pages. This "
+"also clears favorited GIFs."
+msgstr ""
+"Удалить кэш посещенных веб-страниц, который сокращает время, необходимое для "
+"отображения повторно посещаемых страниц. Это действие также удаляет "
+"избранные GIF-изображения."
+
+#: ../org.bleachbit.BleachBit.desktop
+msgid "Unnecessary file cleaner"
+msgstr "Очистка от ненужных файлов"
+
+#: ../org.bleachbit.BleachBit.desktop ../org.bleachbit.BleachBit.metainfo.xml
+msgid "Free space and maintain privacy"
+msgstr "Освобождение дискового пространства и поддержание конфиденциальности"
+
+#. TRANSLATORS: Name of the developers
+#: ../org.bleachbit.BleachBit.metainfo.xml
+msgid "Andrew Ziem and contributors"
+msgstr "Andrew Ziem и соавторы"
+
+#: ../org.bleachbit.BleachBit.metainfo.xml
+msgid ""
+"Scour frees disk space and maintains privacy by quickly removing "
+"unnecessary files such as cache, cookies, browser history, temporary files, "
+"and system logs. It can also shred files and clean free disk space to "
+"prevent data recovery."
+msgstr ""
+"Scour освобождает место на диске и обеспечивает приватность путём "
+"быстрого удаления ненужных файлов, таких как кэш, куки-файлы, история "
+"браузера, временные файлы, и системные логи. Он также может уничтожать файлы "
+"и очищать место на диске, чтобы предотвратить восстановление данных."
+
+#. TRANSLATORS: Caption for screenshot
+#: ../org.bleachbit.BleachBit.metainfo.xml
+msgid "Default dark mode, showing found junk files"
+msgstr "Тёмный режим по умолчанию, показывая обнаруженные ненужные файлы"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgctxt "nsis:ALREADY_INSTALLED"
+#| msgid ""
+#| "${prodname} is already installed.$\\r$\\nClick 'OK' to uninstall the old "
+#| "version before upgrading, or click 'Cancel' to abort the upgrade."
+msgctxt "nsis:ALREADY_INSTALLED"
+msgid ""
+"${prodname} is already installed.\n"
+"Click 'OK' to uninstall the old version before upgrading, or click 'Cancel' "
+"to abort the upgrade."
+msgstr ""
+"Приложение ${prodname} уже установлено.$\\r$\\nНажмите «ОК», чтобы удалить "
+"старую версию перед обновлением, или нажмите «Отменить», чтобы отменить "
+"обновление."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgctxt "nsis:BLEACHBIT_MUI_FINISHPAGE_LINK"
+#| msgid "Visit the ${prodname} web site"
+msgctxt "nsis:BLEACHBIT_MUI_FINISHPAGE_LINK"
+msgid "Visit the ${prodname} website"
+msgstr "Посетите ваб-сайт приложения ${prodname}"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:INSTALLER_CAPTION"
+msgid "${prodname} ${VERSION} Setup"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgctxt "nsis:MULTIPRINT1"
+#| msgid ""
+#| "The next step is building font cache, during which you may see a black "
+#| "window."
+msgctxt "nsis:MULTIPRINT1"
+msgid ""
+"The next step is building the font cache, during which a black console "
+"window may appear."
+msgstr ""
+"Следующим шагом является создание кэша шрифтов, во время которого вы можете "
+"увидеть черное окно."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgctxt "nsis:MULTIPRINT2"
+#| msgid ""
+#| "It usually finishes in one minute, but sometimes it takes ten minutes."
+msgctxt "nsis:MULTIPRINT2"
+msgid ""
+"It usually finishes in one minute, but sometimes it takes up to ten minutes."
+msgstr "Обычно это длится не более минуты, но иногда требуется больше времени."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgctxt "nsis:MULTIUSER_ADMIN_ACCOUNT_LOGIN_REQUIRED"
+#| msgid ""
+#| "You need to login with an account that is a member of the administrators "
+#| "group to continue."
+msgctxt "nsis:MULTIUSER_ADMIN_ACCOUNT_LOGIN_REQUIRED"
+msgid ""
+"You need to log in with an account that is a member of the administrators "
+"group to continue."
+msgstr ""
+"Для продолжения вам необходимо войти в систему под учётной записью, имеющей "
+"права администратора."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_ADMIN_CREDENTIALS_REQUIRED"
+msgid "Administrator credentials required."
+msgstr "Требуются права администратора."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgctxt "nsis:MULTIUSER_ADMIN_UNINSTALL_CREDENTIALS_REQUIRED"
+#| msgid "Administrator credentials required for uninstall."
+msgctxt "nsis:MULTIUSER_ADMIN_UNINSTALL_CREDENTIALS_REQUIRED"
+msgid "Administrator credentials required to uninstall."
+msgstr "Для удаления требуются права администратора."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_ALL_USERS"
+msgid "For &anyone who uses this computer (all users)"
+msgstr "Для &всех, кто пользуется этим компьютером (все пользователи)"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_ALL_USERS_UMUI"
+msgid "For anyone who uses this computer (all users)"
+msgstr "Для всех, кто пользуется этим компьютером (все пользователи)"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_CURRENT_USER"
+msgid "For &me ({USER})"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_CURRENT_USER_UMUI"
+msgid "For me ({USER})"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_ELEVATION_ERROR"
+msgid "Unable to elevate, error {ERROR}."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_ELEVATION_NOT_SUPPORTED"
+msgid "The operating system doesn't support elevation."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_INSTALLATION_FOR_CURRENT_USER_NOT_SUPPORTED"
+msgid "The operating system doesn't support current user installations."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_INSTALLED_ALL_USERS"
+msgid "Version {VERSION} is installed for all users in \"{FOLDER}\"."
+msgstr "Установлена версия {VERSION} для всех пользователей в «{FOLDER}»."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgctxt "nsis:MULTIUSER_INSTALLED_CURRENT_USER"
+#| msgid "Version {VERSION} is installed for current user in \"{FOLDER}\"."
+msgctxt "nsis:MULTIUSER_INSTALLED_CURRENT_USER"
+msgid "Version {VERSION} is installed for the current user in \"{FOLDER}\"."
+msgstr "Установлена версия {VERSION} для текущего пользователя в «{FOLDER}»."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgctxt "nsis:MULTIUSER_INSTALL_HEADER"
+#| msgid ""
+#| "Select whether to install $(^NameDA) for all users or for current user."
+msgctxt "nsis:MULTIUSER_INSTALL_HEADER"
+msgid ""
+"Select whether to install $(^NameDA) for all users or for the current user."
+msgstr ""
+"Выберите, следует ли устанавливать $(^NameDA) для всех пользователей или "
+"только для текущего."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_INSTALL_PAGE_SUBTITLE"
+msgid "Choose for which users to install $(^NameDA)."
+msgstr "Выберите, для каких пользователей установить $(^NameDA)."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgctxt "nsis:MULTIUSER_INVALID_PARAMS"
+#| msgid "Invalid combination of paramaters."
+msgctxt "nsis:MULTIUSER_INVALID_PARAMS"
+msgid "Invalid combination of parameters."
+msgstr "Недопустимая комбинация параметров."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_LOGON_SERVICE_NOT_RUNNING"
+msgid "Unable to elevate, Secondary Logon service not running."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgctxt "nsis:MULTIUSER_REINSTALL_SAME_VERSION_ALL_USERS"
+#| msgid "Reinstall version {VERSION} for all users."
+msgctxt "nsis:MULTIUSER_NEW_INSTALLATION_ALL_USERS"
+msgid "Fresh installation for all users."
+msgstr "Переустановить версию {VERSION} для всех пользователей."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgctxt "nsis:MULTIUSER_REINSTALL_SAME_VERSION_CURRENT_USER"
+#| msgid "Reinstall version {VERSION} for current user."
+msgctxt "nsis:MULTIUSER_NEW_INSTALLATION_CURRENT_USER"
+msgid "Fresh installation for the current user."
+msgstr "Переустановить версию {VERSION} для текущего пользователя."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_NOT_INSTALLED"
+msgid "There is no installation of $(^NameDA)."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgid "Choose a folder"
+msgctxt "nsis:MULTIUSER_PAGE_TITLE"
+msgid "Choose Users"
+msgstr "Выберите папку"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_REINSTALL_DIFF_VERSION_ALL_USERS"
+msgid ""
+"Uninstall version {OLD_VERSION} and install version {VERSION} for all users."
+msgstr ""
+"Деинсталлировать версию {OLD_VERSION} и установить версию {VERSION} для всех "
+"пользователей."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgctxt "nsis:MULTIUSER_REINSTALL_DIFF_VERSION_CURRENT_USER"
+#| msgid ""
+#| "Uninstall version {OLD_VERSION} and install version {VERSION} for current "
+#| "user."
+msgctxt "nsis:MULTIUSER_REINSTALL_DIFF_VERSION_CURRENT_USER"
+msgid ""
+"Uninstall version {OLD_VERSION} and install version {VERSION} for the "
+"current user."
+msgstr ""
+"Деинсталлировать версию {OLD_VERSION} и установить версию {VERSION} для "
+"текущего пользователя."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_REINSTALL_SAME_VERSION_ALL_USERS"
+msgid "Reinstall version {VERSION} for all users."
+msgstr "Переустановить версию {VERSION} для всех пользователей."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgctxt "nsis:MULTIUSER_REINSTALL_SAME_VERSION_CURRENT_USER"
+#| msgid "Reinstall version {VERSION} for current user."
+msgctxt "nsis:MULTIUSER_REINSTALL_SAME_VERSION_CURRENT_USER"
+msgid "Reinstall version {VERSION} for the current user."
+msgstr "Переустановить версию {VERSION} для текущего пользователя."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgctxt "nsis:MULTIUSER_RUN_AS_ADMIN"
+#| msgid "You need to run this program as administrator."
+msgctxt "nsis:MULTIUSER_RUN_AS_ADMIN"
+msgid "You need to run this program as an administrator."
+msgstr "Вам необходимо запустить эту программу от имени администратора."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_UNINSTALL_HEADER"
+msgid ""
+"$(^NameDA) is installed both for all users and for the current user.\n"
+"Select which installation to remove."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_UNINSTALL_PAGE_SUBTITLE"
+msgid "Choose for which users to remove $(^NameDA)."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_CORE_DESCRIPTION"
+msgid ""
+"These are the basic files needed for ${prodname} to function (required)."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgid "Choose files to shred"
+msgctxt "nsis:SECTION_CORE_NAME"
+msgid "Core files (required)"
+msgstr "Выберите файлы для удаления"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgid "Widgets for the desktop"
+msgctxt "nsis:SECTION_DESKTOP_DESCRIPTION"
+msgid "Create a shortcut on the desktop."
+msgstr "Виджеты для рабочего стола"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgid "Desktop widgets"
+msgctxt "nsis:SECTION_DESKTOP_NAME"
+msgid "Desktop"
+msgstr "Виджеты рабочего стола"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_INTEGRATE_SHRED_DESCRIPTION"
+msgid ""
+"Add an option to delete files from the file context menu in Windows Explorer."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_INTEGRATE_SHRED_NAME"
+msgid "Integrate Shred"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_QUICK_LAUNCH_DESCRIPTION"
+msgid "Create a shortcut on the Quick Launch bar."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_QUICK_LAUNCH_NAME"
+msgid "Quick Launch"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_SHORTCUTS_DESCRIPTION"
+msgid "Create shortcuts to ${prodname}"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_SHORTCUTS_NAME"
+msgid "Shortcuts"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_START_MENU_DESCRIPTION"
+msgid "Create a shortcut in the Start menu."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_START_MENU_NAME"
+msgid "Start menu"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_TRANSLATIONS_DESCRIPTION"
+msgid ""
+"Install language files to use ${prodname} in your preferred local language."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_TRANSLATIONS_NAME"
+msgid "Translations"
+msgstr "Переводы"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_UNINSTALL_DESCRIPTION"
+msgid "Add an uninstall program."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgid "Update uninstallers"
+msgctxt "nsis:SECTION_UNINSTALL_NAME"
+msgid "Uninstall"
+msgstr "Деинсталляторы обновлений"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SHORTCUT_DEBUGGING_TERMINAL"
+msgid "${prodname} Debugging Terminal"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SHORTCUT_NO_UAC"
+msgid "${prodname} (No UAC)."
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SHRED_SHELL_MENU"
+msgid "Shred with ${prodname}"
+msgstr ""
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:UNINSTALL_TEXT"
+msgid ""
+"${prodname} will be uninstalled from the following folder.\n"
+"Click Uninstall to start the uninstallation.\n"
+"WARNING: The uninstaller completely removes the installation directory, "
+"including any files (such as custom cleaners) that you may have added or "
+"changed."
+msgstr ""
+
+#. TRANSLATORS: Multi-value variables are explained
+#. in the online documentation. Basically, they are like
+#. an environment variable, but each multi-value variable
+#. can have multiple values. They're a way to make CleanerML
+#. files more concise.
+#: ../bleachbit/Action.py
+msgid "Deep scan does not support multi-value variable."
+msgstr "Глубокое сканирование не поддерживает многозначные переменные."
+
+#. TRANSLATORS: This is a lint-style warning that there seems to be a
+#. mild mistake in the CleanerML file because walk.all is expected to
+#. be used with directories instead of with files. Do not translate
+#. search="walk.all" and path="%s"
+#: ../bleachbit/Action.py
+#, python-format
+msgid "search=\"walk.all\" used with regular file path=\"%s\""
+msgstr "search=\"walk.all\" используется с регулярным файлом: path=\"%s\""
+
+#. TRANSLATORS: This is a lint-style warning that the CleanerML file
+#. specified a search for glob, but the path specified didn't have any
+#. wildcard patterns. Therefore, maybe the developer either missed
+#. the wildcard or should search using path="file" which does not
+#. expect or support wildcards in the path.
+#: ../bleachbit/Action.py
+#, python-format
+msgid "path=\"%s\" is not a glob pattern"
+msgstr "path=\"%s\" не является шаблоном подстановки"
+
+#. TRANSLATORS: Parts of this file will be deleted
+#: ../bleachbit/Action.py ../bleachbit/Command.py
+msgid "Clean file"
+msgstr "Очистить файл"
+
+#: ../bleachbit/Action.py
+msgid "Clean cookies"
+msgstr "Очистить Cookies"
+
+#. TRANSLATORS: this is the context menu
+#. TRANSLATORS: This is the clean button on the main window.
+#. It makes permanent changes: usually deleting files, sometimes
+#. altering them.
+#: ../bleachbit/Action.py ../bleachbit/GUI.py
+msgid "Clean"
+msgstr "Очистка"
+
+#: ../bleachbit/Action.py
+#, python-format
+msgid "Run external command: %s"
+msgstr "Выполнить внешнюю команду: %s"
+
+#: ../bleachbit/Action.py
+msgid "Refresh Windows shell"
+msgstr "Обновить оболочку Windows"
+
+#: ../bleachbit/CleanerML.py
+#, python-brace-format
+msgid ""
+"Error in handle_cleaner_option() for cleaner id = {cleaner_id}, option "
+"XML={option_xml}"
+msgstr ""
+"Ошибка в handle_cleaner_option() для уборщика с id = {cleaner_id}, option "
+"XML={option_xml}"
+
+#: ../bleachbit/CleanerML.py
+#, python-format
+msgid "Ignoring cleaner because it is world writable: %s"
+msgstr "Уборщик игнорируется из-за небезопасных прав доступа к файлу: %s"
+
+#: ../bleachbit/CleanerML.py
+#, python-format
+msgid "Error reading cleaner: %s"
+msgstr "Ошибка чтения уборщика: %s"
+
+#. TRANSLATORS: desktop entries are .desktop files in Linux that
+#. make up the application menu (the menu that shows Scour,
+#. Firefox, and others.  The .desktop files also associate file
+#. types, so clicking on an .html file in Nautilus brings up
+#. Firefox.
+#. More information:
+#. http://standards.freedesktop.org/menu-spec/latest/index.html#introduction
+#: ../bleachbit/Cleaner.py
+msgid "Broken desktop files"
+msgstr "Неисправные файлы .desktop"
+
+#: ../bleachbit/Cleaner.py
+msgid "Delete broken application menu entries and file associations"
+msgstr "Удалить неисправные элементы меню приложений и сопоставления файлов"
+
+#. TRANSLATORS: Localizations are files supporting specific
+#. languages, so applications appear in Spanish, etc.
+#: ../bleachbit/Cleaner.py
+msgid "Localizations"
+msgstr "Локализации"
+
+#: ../bleachbit/Cleaner.py
+msgid "Delete files for unwanted languages"
+msgstr "Удалить файлы для ненужных языков"
+
+#: ../bleachbit/Cleaner.py
+msgid "Configure this option in the preferences."
+msgstr "Настройте параметры этой операции в настройках программы."
+
+#: ../bleachbit/Cleaner.py
+msgid "Rotated logs"
+msgstr "Старые журналы"
+
+#: ../bleachbit/Cleaner.py
+msgid "Delete old system logs"
+msgstr "Удалить старые системные журналы"
+
+#: ../bleachbit/Cleaner.py
+msgid "Trash"
+msgstr "Корзина"
+
+#: ../bleachbit/Cleaner.py
+msgid "Empty the trash"
+msgstr "Очистить корзину"
+
+#: ../bleachbit/Cleaner.py ../bleachbit/Worker.py
+msgid "Memory"
+msgstr "Память"
+
+#. TRANSLATORS: 'free' means 'unallocated'
+#: ../bleachbit/Cleaner.py
+msgid "Wipe the swap and free memory"
+msgstr "Очистить файл подкачки и высвободить память"
+
+#: ../bleachbit/Cleaner.py
+msgid "This option is experimental and may cause system problems."
+msgstr "Это экспериментальный параметр и может вызвать неполадки в системе."
+
+#. TRANSLATORS: Prefetch is Microsoft Windows jargon.
+#: ../bleachbit/Cleaner.py
+msgid "Prefetch"
+msgstr "Упреждающая выборка из памяти (Prefetch)"
+
+#: ../bleachbit/Cleaner.py
+msgid "Recycle bin"
+msgstr "Корзина"
+
+#: ../bleachbit/Cleaner.py
+msgid "Empty the recycle bin"
+msgstr "Очистить корзину"
+
+#. TRANSLATORS: 'Update' is a noun, and 'Update uninstallers' is an option to delete
+#. the uninstallers for software updates.
+#: ../bleachbit/Cleaner.py
+msgid "Update uninstallers"
+msgstr "Деинсталляторы обновлений"
+
+#: ../bleachbit/Cleaner.py
+msgid ""
+"Delete uninstallers for Microsoft updates including hotfixes, service packs, "
+"and Internet Explorer updates"
+msgstr ""
+"Удалить деинсталляторы обновлений Microsoft, включая исправления, пакеты "
+"обновлений и обновления Internet Explorer"
+
+#: ../bleachbit/Cleaner.py
+msgid "This option may prevent uninstalling some updates."
+msgstr "Этот параметр может помешать удалению некоторых обновлений."
+
+#: ../bleachbit/Cleaner.py
+msgid "Clipboard"
+msgstr "Буфер обмена"
+
+#: ../bleachbit/Cleaner.py
+msgid "The desktop environment's clipboard used for copy and paste operations"
+msgstr ""
+"Буфер обмена окружения рабочего стола, используемый для операций копирования "
+"и вставки"
+
+#. TRANSLATORS: "Custom" is an option allowing the user to specify which
+#. files and folders will be erased.
+#: ../bleachbit/Cleaner.py ../bleachbit/GuiPreferences.py
+msgid "Custom"
+msgstr "По выбору"
+
+#: ../bleachbit/Cleaner.py
+msgid "Delete user-specified files and folders"
+msgstr "Удаление выбранных пользователем папок и файлов"
+
+#. TRANSLATORS: 'empty' means 'unallocated'
+#: ../bleachbit/Cleaner.py
+msgid "Empty space"
+msgstr "Свободное место на диске"
+
+#. TRANSLATORS: 'empty' means 'unallocated'
+#: ../bleachbit/Cleaner.py
+msgid "Wipe empty space to hide deleted files"
+msgstr ""
+"Очистить свободное место на диске, чтобы удалённые файлы невозможно было "
+"восстановить"
+
+#: ../bleachbit/Cleaner.py ../bleachbit/GuiPreferences.py
+#: ../bleachbit/Worker.py
+msgid ""
+"Wiping empty space removes traces of files that were deleted without "
+"shredding, but it will not free additional disk space. The process can take "
+"a very long time and may temporarily slow your computer. It is not necessary "
+"if your drive is protected with full-disk encryption. The method works best "
+"on traditional hard drives. On solid-state drives, it is less reliable, and "
+"frequent use contributes to wear."
+msgstr ""
+
+#: ../bleachbit/Cleaner.py
+msgid "The system in general"
+msgstr "Система в целом"
+
+#: ../bleachbit/Cleaner.py
+msgid "System"
+msgstr "Система"
+
+#. TRANSLATORS: 'Empty' means 'unallocated.'
+#. %s expands to a path such as C:\ or /tmp/
+#: ../bleachbit/Cleaner.py ../bleachbit/CLI.py
+#, python-format
+msgid "Wipe empty space in %s"
+msgstr "Очистить свободное место на %s"
+
+#: ../bleachbit/Cleaner.py
+msgid "Loading native cleaners."
+msgstr "Загрузка уборщиков, написанных на CleanerML."
+
+#: ../bleachbit/Cleaner.py
+msgid "Importing cleaners from Winapp2.ini."
+msgstr "Импорт уборщиков из Winapp2.ini."
+
+#: ../bleachbit/Cleaner.py
+#, python-format
+msgid "Wipe empty space %s"
+msgstr "Очистить свободное место %s"
+
+#: ../bleachbit/CLI.py
+#, python-format
+msgid "not a valid cleaner: %s"
+msgstr "неверный шаблон очистки: %s"
+
+#: ../bleachbit/CLI.py
+#, python-format
+msgid "Wildcard characters are not allowed in --except: %s"
+msgstr "Не допускается использование подстановочных символов в --except: %s"
+
+#. TRANSLATORS: This is the command line usage.  Don't translate
+#. %prog, but do translate options, cleaner, and option.
+#. Don't translate and add "usage:" - it gets added by Python.
+#. More information about the command line is here
+#. https://www.bleachbit.org/documentation/command-line
+#: ../bleachbit/CLI.py
+#, fuzzy
+#| msgid "usage: %prog [options] cleaner.option1 cleaner.option2"
+msgid "usage: %prog [options] cleaner.option1 [cleaner.option2 ...]"
+msgstr "использование: %prog [options] cleaner.option1 cleaner.option2"
+
+#: ../bleachbit/CLI.py
+msgid "list cleaners"
+msgstr "список шаблонов очистки"
+
+#: ../bleachbit/CLI.py
+msgid "preview files to be deleted and other changes"
+msgstr "просмотреть файлы на удаление и остальные изменения"
+
+#. TRANSLATORS: predefined cleaners are for applications, such as Firefox and Flash.
+#. This is different than cleaning an arbitrary file, such as a
+#. spreadsheet on the desktop.
+#: ../bleachbit/CLI.py
+msgid "run cleaners to delete files and make other permanent changes"
+msgstr "выполнение программы очистки файлов и внесение необратимых изменений"
+
+#: ../bleachbit/CLI.py
+msgid "shred specific files or folders"
+msgstr "удаление отдельных файлов или папок"
+
+#: ../bleachbit/CLI.py
+msgid "wipe empty space in the given paths"
+msgstr "очистить свободное место для заданных путей"
+
+#: ../bleachbit/CLI.py
+msgid "overwrite files to hide contents"
+msgstr "перезаписать файлы, чтобы скрыть содержимое"
+
+#: ../bleachbit/CLI.py
+msgid "launch the graphical interface"
+msgstr "запустить графический интерфейс"
+
+#: ../bleachbit/CLI.py
+msgid "use options set in the graphical interface"
+msgstr "использовать набор опций в графическом интерфейсе"
+
+#: ../bleachbit/CLI.py
+msgid "enable all options that do not have a warning"
+msgstr "включить все опции, которые не имеют предупреждение"
+
+#: ../bleachbit/CLI.py
+msgid "exclude cleaner options (can be repeated, comma-separated)"
+msgstr "исключить опции очистки (могут быть повторены через запятую)"
+
+#: ../bleachbit/CLI.py
+msgid "set log level to verbose"
+msgstr "задать подробный уровень журналирования"
+
+#: ../bleachbit/CLI.py
+msgid "log debug messages to file"
+msgstr "записывать отладочные сообщения в файл журнала"
+
+#: ../bleachbit/CLI.py
+msgid "show system information"
+msgstr "показать информацию о системе"
+
+#: ../bleachbit/CLI.py
+msgid "output version information and exit"
+msgstr "вывести информацию о версии и выйти"
+
+#: ../bleachbit/CLI.py
+msgid "do not prompt for administrator privileges"
+msgstr "не запрашивать привилегии администратора"
+
+#: ../bleachbit/CLI.py
+msgid "update winapp2.ini, if a new version is available"
+msgstr "обновить winapp2.ini, если доступна новая версия"
+
+#: ../bleachbit/CLI.py
+msgid ""
+"Specify only one of these commands: --list-cleaners, --wipe-empty-space, --"
+"preview, --clean, --shred"
+msgstr ""
+"Укажите только одну из этих команд: --list-cleaners, --wipe-empty-space, --"
+"preview, --clean, --shred"
+
+#: ../bleachbit/CLI.py
+msgid "Checking online for updates to winapp2.ini"
+msgstr "Проверка обновлений для winapp2.ini"
+
+#: ../bleachbit/CLI.py
+msgid "No directories given for --wipe-empty-space"
+msgstr "Не заданы каталоги для --wipe-empty-space"
+
+#: ../bleachbit/CLI.py
+msgid "Wiping empty space can take a long time."
+msgstr "Очистка свободного места может занять много времени."
+
+#: ../bleachbit/CLI.py
+msgid "No work to do. Specify options."
+msgstr "Нечего выполнять. Укажите опции."
+
+#: ../bleachbit/CLI.py
+msgid "--overwrite is intended only for use with --clean"
+msgstr "--overwrite предназначена только для использования с --clean"
+
+#. TRANSLATORS: This is the label in the log indicating was
+#. skipped because it matches the whitelist
+#: ../bleachbit/Command.py
+msgid "Skip"
+msgstr "Пропустить"
+
+#. TRANSLATORS: This is the label in the log indicating will be
+#. deleted (for previews) or was actually deleted
+#: ../bleachbit/Command.py
+msgid "Delete"
+msgstr "Удалить"
+
+#: ../bleachbit/Command.py
+msgid ""
+"At least one file was locked by another process, so its contents could not "
+"be overwritten. It will be marked for deletion upon system reboot."
+msgstr ""
+"Как минимум один файл заблокирован другим процессом, так что его содержимое "
+"не может быть перезаписано. Он будет помечен на удаление при перезагрузке "
+"системы."
+
+#. TRANSLATORS: The file will be deleted when the
+#. system reboots
+#: ../bleachbit/Command.py
+msgid "Mark for deletion"
+msgstr "Пометить для удаления после перезагрузки"
+
+#. TRANSLATORS: The file will be truncated to 0 bytes in length
+#: ../bleachbit/Command.py
+msgid "Truncate"
+msgstr "Усечь до нулевого размера"
+
+#: ../bleachbit/Command.py
+msgid "Delete registry key"
+msgstr "Удалить ключ реестра"
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid "Directory is not empty: %s"
+msgstr "Каталог не пуст: %s"
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid "Skipping mount point: %s"
+msgstr "Пропуск точки монтирования: %s"
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid "Device or resource is busy: %s"
+msgstr "Устройство или ресурс заняты: %s"
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid "Special file type cannot be deleted: %s"
+msgstr "Нельзя удалить специальный файл устройства: %s"
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid ""
+"The environment variable TMP refers to a directory that does not exist: %s"
+msgstr "Переменная окружения TMP ссылается на несуществующий каталог: %s"
+
+#: ../bleachbit/FileUtilities.py
+msgid ""
+"There was at least one file on a file system that does not support advanced "
+"overwriting."
+msgstr ""
+"Есть как минимум один файл в файловой системе, не поддерживающий расширенную "
+"перезапись."
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid "Path to wipe must be an existing directory: %s"
+msgstr "Путь для стирания должен быть существующим каталогом: %s"
+
+#: ../bleachbit/FileUtilities.py
+msgid "Creating new, temporary file for wiping free space."
+msgstr "Создание нового временного файла для очистки свободного пространства."
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid "Error #%d when flushing the file buffer."
+msgstr "Ошибка #%d при сбросе буфера файла."
+
+#: ../bleachbit/FileUtilities.py
+msgid ""
+"Wrote {files:,} files and {bytes:,} bytes in {seconds:,} seconds at "
+"{rate:.2f} MB/s"
+msgstr ""
+"Записано {files:,} файлов и {bytes:,} байтов за {seconds:,} секунд при "
+"{rate:.2f} МБ/с"
+
+#: ../bleachbit/FileUtilities.py
+msgid "{bytes:,} bytes and {inodes:,} inodes available to non-super-user"
+msgstr ""
+"{bytes:,} байтов и {inodes:,} inode доступно для непривилегированного "
+"пользователя"
+
+#: ../bleachbit/FileUtilities.py
+msgid "{bytes:,} bytes and {inodes:,} inodes available to super-user"
+msgstr "{bytes:,} байтов и {inodes:,} inode доступно для суперпользователя"
+
+#: ../bleachbit/FileUtilities.py
+msgid "Handled unknown error #0 while truncating file."
+msgstr "Обнаружена неизвестная ошибка #0 при усечении файла."
+
+#: ../bleachbit/GuiBasic.py ../bleachbit/GuiCookie.py
+msgid "_Cancel"
+msgstr "О_тменить"
+
+#: ../bleachbit/GuiBasic.py
+msgid "_Open"
+msgstr "_Открыть"
+
+#: ../bleachbit/GuiBasic.py ../bleachbit/GUI.py
+msgid "_Delete"
+msgstr "_Удалить"
+
+#: ../bleachbit/GuiBasic.py
+msgid "Delete confirmation"
+msgstr "Подтверждение удаления"
+
+#: ../bleachbit/GuiBasic.py
+msgid ""
+"This function deletes all Scour settings and then quits the application. "
+"Use this to hide your use of Scour or to reset its settings. The next "
+"time you start Scour, the settings will initialize to default values."
+msgstr ""
+"Эта функция удаляет все настройки Scour, а затем завершает работу "
+"приложения. Применяйте её, чтобы скрыть использование вами Scour или для "
+"сброса его настроек. При следующем запуске Scour настройкам будут "
+"присвоены значения по умолчанию."
+
+#: ../bleachbit/GuiBasic.py
+msgid ""
+"Are you sure you want to permanently delete files according to the selected "
+"operations?  The actual files that will be deleted may have changed since "
+"you ran the preview."
+msgstr ""
+"Вы уверены, что хотите навсегда удалить файлы, соответствующие выбранным "
+"операциям? Файлы, которые будут удалены, могли быть изменены после вашего "
+"последнего просмотра."
+
+#: ../bleachbit/GuiBasic.py
+msgid "Are you sure you want to permanently delete these files?"
+msgstr "Вы уверены, что хотите навсегда удалить эти файлы?"
+
+#: ../bleachbit/GuiBasic.py ../bleachbit/GuiPreferences.py
+msgid "Confirm before delete"
+msgstr "Подтвердить перед удалением"
+
+#: ../bleachbit/GuiBasic.py
+#, python-format
+msgid "Enable %(option)s"
+msgstr ""
+
+#: ../bleachbit/GuiBasic.py
+#, python-format
+msgid "Remember my choice for %(option)s"
+msgstr ""
+
+#: ../bleachbit/GuiBasic.py
+msgid "_Enable anyway"
+msgstr ""
+
+#: ../bleachbit/GuiBasic.py
+#, python-format
+msgid ""
+"Because you are running as root, please manually open this link in a web "
+"browser:\n"
+"%s"
+msgstr ""
+"Поскольку вы запустили программу от суперпользователя, пожалуйста, откройте "
+"эту ссылку в браузере вручную:\n"
+"%s"
+
+#. TRANSLATORS: %s expands to www.bleachbit.org or similar
+#: ../bleachbit/GuiBasic.py
+#, python-format
+msgid "Open web browser to %s?"
+msgstr "Открыть страницу %s в браузере?"
+
+#: ../bleachbit/GuiBasic.py ../bleachbit/GUI.py
+msgid "Confirm"
+msgstr "Подтвердить"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Deleting files"
+msgstr "Удаление файлов"
+
+#. TRANSLATORS: Scour creates digital chaff like that is like the
+#. physical chaff airplanes use to protect themselves from radar-guided
+#. missiles. For more explanation, see the online documentation.
+#: ../bleachbit/GuiChaff.py
+msgid "Make chaff"
+msgstr "Создать помехи"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Make randomly-generated messages inspired by documents."
+msgstr "Сгенерировать случайные сообщения на основе документов."
+
+#. TRANSLATORS: Inspiration is a choice of documents from which random
+#. text will be generated.
+#: ../bleachbit/GuiChaff.py
+msgid "Inspiration"
+msgstr "Основа"
+
+#: ../bleachbit/GuiChaff.py
+msgid "2600 Magazine"
+msgstr "Журнал 2600"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Hillary Clinton's emails"
+msgstr "Письма Хилари Клинтон"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Number of files"
+msgstr "Количество файлов"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Select destination folder"
+msgstr "Выберите папку сохранения"
+
+#: ../bleachbit/GuiChaff.py
+msgid "When finished"
+msgstr "После завершения"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Delete without shredding"
+msgstr "Удалить без перезаписи"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Do not delete"
+msgstr "Не удалять"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Make files"
+msgstr "Создать файлы"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Download data needed for chaff generator?"
+msgstr "Скачать данные, необходимые для генератора помех?"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Generating files"
+msgstr "Генерация файлов"
+
+#: ../bleachbit/GuiCookie.py
+msgid "Manage cookies to keep"
+msgstr ""
+
+#: ../bleachbit/GuiCookie.py
+msgid "Select the cookies to keep when cleaning cookies across browsers."
+msgstr ""
+
+#: ../bleachbit/GuiCookie.py
+#, fuzzy
+#| msgid "Search tool"
+msgid "Search:"
+msgstr "Инструмент поиска"
+
+#: ../bleachbit/GuiCookie.py
+msgid "Filter cookies..."
+msgstr ""
+
+#: ../bleachbit/GuiCookie.py
+msgid "Show Selected"
+msgstr ""
+
+#: ../bleachbit/GuiCookie.py
+msgid "Only show cookies that are currently selected"
+msgstr ""
+
+#: ../bleachbit/GuiCookie.py
+msgid "Host"
+msgstr ""
+
+#: ../bleachbit/GuiCookie.py
+msgid "Select All"
+msgstr ""
+
+#: ../bleachbit/GuiCookie.py
+msgid "Deselect All"
+msgstr ""
+
+#: ../bleachbit/GuiCookie.py
+msgid "Keep Selected"
+msgstr ""
+
+#: ../bleachbit/GuiPreferences.py ../share/app-menu.ui
+msgid "Preferences"
+msgstr "Настройки"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "General"
+msgstr "Основные"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Drives"
+msgstr "Диски"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Languages"
+msgstr "Языки"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Keep list"
+msgstr ""
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Warning confirmations reset."
+msgstr ""
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Check periodically for software updates via the Internet"
+msgstr "Периодически проверять наличие обновлений через Интернет"
+
+#: ../bleachbit/GuiPreferences.py
+msgid ""
+"If an update is found, you will be given the option to view information "
+"about it.  Then, you may manually download and install the update."
+msgstr ""
+"Когда будет обнаружено обновление, вы получите об этом уведомление. Затем вы "
+"сможете самостоятельно скачать его и установить."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Check for new beta releases"
+msgstr "Проверять наличие новых бета версий"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Download and update cleaners from community (winapp2.ini)"
+msgstr "Загружать и обновлять шаблоны очистки от сообщества (winapp2.ini)"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Auto-detect language"
+msgstr "Автоматически определять язык"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Automatically detect the system language"
+msgstr "Автоматически определять язык системы"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Language:"
+msgstr "Язык:"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Restart Scour for full effect."
+msgstr ""
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Hide irrelevant cleaners"
+msgstr "Скрыть неиспользуемые уборщики"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Overwrite contents of files to prevent recovery"
+msgstr "Перезаписать содержимое файлов для предотвращения восстановления"
+
+#: ../bleachbit/GuiPreferences.py
+msgid ""
+"Overwriting is ineffective on some file systems and with certain Scour "
+"operations.  Overwriting is significantly slower."
+msgstr ""
+"Перезапись неэффективна на некоторых файловых системах и для некоторых "
+"операций BleachBit. Перезапись значительно медленнее."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Exit after cleaning"
+msgstr "Выйти после очистки"
+
+#: ../bleachbit/GuiPreferences.py
+#, fuzzy
+#| msgid "Delete confirmation"
+msgid "Reset warning confirmations"
+msgstr "Подтверждение удаления"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Use IEC sizes (1 KiB = 1024 bytes) instead of SI (1 kB = 1000 bytes)"
+msgstr ""
+"Использовать ед. измерения МЭК (1 КиБ = 1024 байт) вместо СИ (1 кБ = 1000 "
+"байт)"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Remember window geometry"
+msgstr "Запомнить геометрию окна"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Show debug messages"
+msgstr "Показывать отладочные сообщения"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Add the shred context menu to KDE Plasma"
+msgstr "Добавить пункт контекстного меню об удалении для KDE Plasma"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Dark mode"
+msgstr "Тёмный режим"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Windows 10 theme"
+msgstr "Тема Windows 10"
+
+#: ../bleachbit/GuiPreferences.py ../bleachbit/GUI.py
+msgid "Choose a folder"
+msgstr "Выберите папку"
+
+#: ../bleachbit/GuiPreferences.py
+#, fuzzy
+#| msgid ""
+#| "Choose a writable folder for each drive for which to overwrite free space."
+msgid "Choose a writable folder for each drive for which to wipe empty space."
+msgstr "Выберите каталог на каждом диске для перезаписи свободного места."
+
+#. TRANSLATORS: In the preferences dialog, this button adds a path to
+#. the list of paths
+#: ../bleachbit/GuiPreferences.py
+msgctxt "button"
+msgid "Add"
+msgstr "Добавить"
+
+#. TRANSLATORS: In the preferences dialog, this button removes a path
+#. from the list of paths
+#: ../bleachbit/GuiPreferences.py
+msgctxt "button"
+msgid "Remove"
+msgstr "Удалить"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "All languages will be deleted except those checked."
+msgstr "Все языки, кроме отмеченных здесь, будут удалены."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Preserve"
+msgstr "Сохранить"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Code"
+msgstr "Код"
+
+#: ../bleachbit/GuiPreferences.py ../bleachbit/GUI.py
+msgid "Name"
+msgstr "Название"
+
+#: ../bleachbit/GuiPreferences.py
+#, fuzzy
+#| msgid "This path already exists in the whitelist."
+msgid "This path already exists in the keep list."
+msgstr "Этот путь уже существует в белом списке."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "This path already exists in the custom list."
+msgstr "Этот путь уже существует в пользовательском списке."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Protected Path"
+msgstr ""
+
+#: ../bleachbit/GuiPreferences.py
+msgid "File"
+msgstr "Файл"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Folder"
+msgstr "Каталог"
+
+#. TRANSLATORS: %s is a file or folder path that was just added
+#: ../bleachbit/GuiPreferences.py
+#, fuzzy, python-format
+#| msgid "Access denied: %s"
+msgid "Added: %s"
+msgstr "Отказано в доступе: %s"
+
+#. TRANSLATORS: %s is a file or folder path that was just removed
+#: ../bleachbit/GuiPreferences.py
+#, fuzzy, python-format
+#| msgctxt "button"
+#| msgid "Remove"
+msgid "Removed: %s"
+msgstr "Удалить"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Manage cookies to keep..."
+msgstr ""
+
+#. TRANSLATORS: "Paths" is used generically to refer to both files
+#. and folders
+#: ../bleachbit/GuiPreferences.py
+msgid "These paths will not be deleted or modified."
+msgstr "Указанные объекты не будут изменены или удалены."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "These locations can be selected for deletion."
+msgstr "Эти расположения могут быть выбраны для удаления."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Type"
+msgstr "Тип"
+
+#. TRANSLATORS: In the tree view "Path" is used generically to refer to a
+#. file, a folder, or a pattern describing either
+#: ../bleachbit/GuiPreferences.py
+msgid "Path"
+msgstr "Путь"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Choose a file"
+msgstr "Выберите файл"
+
+#: ../bleachbit/GuiPreferences.py
+msgctxt "button"
+msgid "Add file"
+msgstr "Добавить файл"
+
+#: ../bleachbit/GuiPreferences.py
+msgctxt "button"
+msgid "Add folder"
+msgstr "Добавить каталог"
+
+#: ../bleachbit/GUI.py
+msgid "Choose files to shred"
+msgstr "Выберите файлы для удаления"
+
+#: ../bleachbit/GUI.py
+msgid "Choose folder to shred"
+msgstr "Выберите папку для удаления"
+
+#: ../bleachbit/GUI.py
+msgid "No paths found in clipboard."
+msgstr "Не найдено путей в буфере обмена."
+
+#: ../bleachbit/GUI.py
+msgid "_OK"
+msgstr "_ОК"
+
+#: ../bleachbit/GUI.py
+msgid "Program to clean unnecessary files"
+msgstr "Программа для очистки ненужных файлов"
+
+#: ../bleachbit/GUI.py
+msgid ""
+"GNU General Public License version 3 or later.\n"
+"See https://www.gnu.org/licenses/gpl-3.0.txt"
+msgstr ""
+"GNU General Public License версии 3 или более поздней.\n"
+"Смотрите https://www.gnu.org/licenses/gpl-3.0.txt"
+
+#. TRANSLATORS: Maintain the names of translators here.
+#. Launchpad does this automatically for translations
+#. typed in Launchpad. This is a special string shown
+#. in the 'About' box.
+#: ../bleachbit/GUI.py
+msgid "translator-credits"
+msgstr ""
+"Launchpad Contributions:\n"
+"  Aleksey Kabanov https://launchpad.net/~ak099\n"
+"  Alexander 'FONTER' Zinin https://launchpad.net/~spore-09\n"
+"  Alexey Ivanov https://launchpad.net/~alexey-ivanov\n"
+"  Andrey Olykainen https://launchpad.net/~andrey.olykainen\n"
+"  Eugene Roskin https://launchpad.net/~lowrider\n"
+"  Hromin https://launchpad.net/~hromin\n"
+"  Ilia Lilov https://launchpad.net/~lilovil-gmail\n"
+"  Iryna Nikanchuk https://launchpad.net/~unetriste-deactivatedaccount\n"
+"  Mariia Shikunova https://launchpad.net/~injseon\n"
+"  Oleg Koptev https://launchpad.net/~koptev-oleg\n"
+"  Sergey Sedov https://launchpad.net/~serg-sedov\n"
+"  Sergiy Matrunchyk https://launchpad.net/~sergiy.matrunchyk\n"
+"  Vadim Peretokin https://launchpad.net/~vperetokin\n"
+"  ashed https://launchpad.net/~craysy\n"
+"  mwp https://launchpad.net/~mybuk-deactivatedaccount\n"
+"  skybon https://launchpad.net/~skybon-deactivatedaccount-"
+"deactivatedaccount\n"
+"  ☠Jay ZDLin☠ https://launchpad.net/~black-buddha666"
+
+#: ../bleachbit/GUI.py
+msgid "System information"
+msgstr "Информация о системе"
+
+#: ../bleachbit/GUI.py
+msgid "Active"
+msgstr "Активировать"
+
+#. TRANSLATORS: Size is the label for the column that shows how
+#. much space an option would clean or did clean
+#: ../bleachbit/GUI.py
+msgid "Size"
+msgstr "Размер"
+
+#. TRANSLATORS: %(cleaner) may be Firefox, System, etc.
+#. %(option) may be cache, logs, cookies, etc.
+#: ../bleachbit/GUI.py
+#, fuzzy, python-format
+#| msgid ""
+#| "Warning regarding %(cleaner)s - %(option)s:\n"
+#| "\n"
+#| "%(warning)s"
+msgid "%(cleaner)s - %(option)s"
+msgstr ""
+"Обратите внимание на %(cleaner)s - %(option)s:\n"
+"\n"
+"%(warning)s"
+
+#: ../bleachbit/GUI.py
+#, python-format
+msgid "Resetting the configuration file because it is corrupt: %s"
+msgstr "Сброс конфигурационного файла из за его повреждения: %s"
+
+#: ../bleachbit/GUI.py
+msgid "You must select an operation"
+msgstr "Вы должны выбрать операцию"
+
+#: ../bleachbit/GUI.py
+msgid "Done."
+msgstr "Выполнено."
+
+#: ../bleachbit/GUI.py
+msgid ""
+"Access the application menu by clicking the hamburger icon on the title bar."
+msgstr ""
+"Доступ к меню приложения по щелчку на значке гамбургера в заголовке окна."
+
+#: ../bleachbit/GUI.py
+msgid "Access the application menu by clicking the logo on the title bar."
+msgstr "Доступ к меню приложения по щелчку на логотипе в заголоке окна."
+
+#: ../bleachbit/GUI.py
+msgid ""
+"You are running Scour with administrative privileges for cleaning shared "
+"parts of the system, and references to the user profile folder will clean "
+"only the root account."
+msgstr ""
+"Вы запустили Scour с административными правами для очистки совместно "
+"используемых разделов системы. Ссылки, относящиеся к профилю пользователя, "
+"будут очищены только для учётной записи суперпользователя."
+
+#: ../bleachbit/GUI.py
+msgid ""
+"Run Scour with administrator privileges to improve the accuracy of "
+"overwriting the contents of files."
+msgstr ""
+"Запустите Scour с правами администратора для улучшения точности "
+"перезаписи содержимого файлов."
+
+#: ../bleachbit/GUI.py
+msgid ""
+"You elevated privileges using a different account to clean shared parts of "
+"the system. User-specific paths will refer to the administrator account, so "
+"to clean your profile, run Scour again as a standard user."
+msgstr ""
+
+#: ../bleachbit/GUI.py
+msgid ""
+"There is no official version of Scour on the Microsoft Store. Get the "
+"genuine version at https://www.bleachbit.org where it is always free of "
+"charge."
+msgstr ""
+"Официальной версии Scour в Microsoft Store не существует. Скачайте "
+"настоящую версию на https://www.bleachbit.org, где она всегда бесплатна."
+
+#. TRANSLATORS: this is the context menu
+#. TRANSLATORS: This is the preview button on the main window.  It
+#. previews changes.
+#: ../bleachbit/GUI.py
+msgid "Preview"
+msgstr "Предпросмотр"
+
+#. TRANSLATORS: this is the context menu
+#: ../bleachbit/GUI.py
+#, fuzzy
+#| msgid "Cookies"
+msgid "Manage Cookies"
+msgstr "Cookies"
+
+#: ../bleachbit/GUI.py
+msgid "Preview files in the selected operations (without deleting any files)"
+msgstr "Просмотреть файлы для выбранных операций (без удаления файлов)"
+
+#: ../bleachbit/GUI.py
+msgid "Clean files in the selected operations"
+msgstr "Очистить файлы для выбранных операций"
+
+#: ../bleachbit/GUI.py
+msgid "Abort"
+msgstr "Прервать"
+
+#: ../bleachbit/GUI.py
+msgid "Abort the preview or cleaning process"
+msgstr "Прервать процесс предпросмотра очистки"
+
+#. TRANSLATORS: Button in headerbar to update the application
+#: ../bleachbit/GUI.py
+msgid "Update"
+msgstr "Обновить"
+
+#: ../bleachbit/GUI.py
+msgid "Update Scour to the latest version"
+msgstr "Обновить Scour до последней версии"
+
+#: ../bleachbit/GUI.py
+msgid "Press F11 to exit fullscreen mode."
+msgstr "Нажмите F11, чтобы выйти из полноэкранного режима."
+
+#. TRANSLATORS: This message is shown when orphaned temporary files
+#. from an interrupted disk wipe operation are detected.
+#: ../bleachbit/GUI.py
+msgid ""
+"Scour detected leftover files from an interrupted disk wipe operation. "
+"Would you like to preview them with an option to delete them?"
+msgstr ""
+
+#: ../bleachbit/GUI.py
+msgid "Error when checking for updates: "
+msgstr "Ошибка при проверке обновлений: "
+
+#: ../bleachbit/Memory.py
+msgid ""
+"The command 'swapoff -s' failed, so falling back to /proc/swaps for swap "
+"information."
+msgstr ""
+"Ошибка команды 'swapoff -s', поэтому выполняется откат к /proc/swaps для "
+"информации о подкачке."
+
+#: ../bleachbit/Memory.py
+msgid "Disabling swap."
+msgstr "Отключение подкачки."
+
+#: ../bleachbit/Memory.py
+msgid "Re-enabling swap."
+msgstr "Повторное включение подкачки."
+
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Setting nice value %d for this process."
+msgstr "Устанавливается значение nice %d для этого процесса."
+
+#: ../bleachbit/Memory.py
+#, python-brace-format
+msgid "Dropping privileges of process ID {pid} to user ID {uid}."
+msgstr "Понижение прав процесса с PID {pid} до пользователя с UID {uid}."
+
+#. TRANSLATORS: The variable is a quantity like 5kB
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Allocating and wiping %s of memory."
+msgstr "Выделение и перезапись %s памяти."
+
+#. TRANSLATORS: The variable is a quantity like 5kB
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Freeing %s of memory."
+msgstr "Освобождение %s памяти."
+
+#: ../bleachbit/Memory.py
+#, python-brace-format
+msgid "Found UUID for swap file {device} is {uuid}."
+msgstr "Найден UUID для файла подкачки {device} — {uuid}."
+
+#. TRANSLATORS: The variable is a quantity like 5kB
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Physical free memory is %s."
+msgstr "Свободная физическая память - %s."
+
+#. TRANSLATORS: The variable is a device like /dev/sda2
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Wiping the swap device %s."
+msgstr "Стирание содержимого устройства подкачки %s."
+
+#. TRANSLATORS: The variable is a device like /dev/sda2
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Reinitializing the swap device %s."
+msgstr "Повторная инициализация устройства подкачки %s."
+
+#. TRANSLATORS: The variable is a device like /dev/sda2
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Detected these swap devices: %s"
+msgstr "Обнаружены следующие устройства подкачки: %s"
+
+#. TRANSLATORS: This is a debugging message that the parent process is waiting for the child process.
+#: ../bleachbit/Memory.py
+#, python-brace-format
+msgid ""
+"The function wipe_memory() with process ID {pid} is waiting for child "
+"process ID {cid}."
+msgstr ""
+"Функция wipe_memory() с PID {pid} ожидает завершения процесса-потомка с "
+"идентификатором {cid}."
+
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "The child memory-wiping process returned code %d."
+msgstr "Потомок процесса стирания памяти вернул код %d."
+
+#: ../bleachbit/Network.py
+#, python-format
+msgid "Downloading URL failed: %s"
+msgstr "Ошибка загрузки URL: %s"
+
+#: ../bleachbit/Options.py
+#, python-format
+msgid "Disk was full when writing configuration to file: %s"
+msgstr "Диск был полон при записи конфигурации в файл: %s"
+
+#: ../bleachbit/Options.py
+#, python-format
+msgid "Permission denied when writing configuration to file: %s"
+msgstr "Отказано в доступе при записи конфигурации в файл: %s"
+
+#: ../bleachbit/Options.py
+#, python-format
+msgid "Error checking whether path exists: %s"
+msgstr "Ошибка при проверке существования пути: %s"
+
+#: ../bleachbit/Options.py
+#, python-format
+msgid "Automatically preserving language %s."
+msgstr "Автоматически сохраняемый язык %s."
+
+#: ../bleachbit/Options.py
+msgid "Error when setting the default drives to shred."
+msgstr "Ошибка при задании дисков по умолчанию для перезаписи."
+
+#. TRANSLATORS: Warning shown when user tries to add a protected path.
+#. %(path)s is the path, %(files)d is number of files, %(size)s is human-readable size
+#: ../bleachbit/ProtectedPath.py
+#, python-format
+msgid ""
+"Warning: '%(path)s' may contain important files.\n"
+"\n"
+"Impact: %(files)d file(s), %(size)s\n"
+"\n"
+"Are you sure you want to add this path?"
+msgstr ""
+
+#. TRANSLATORS: Warning shown when user tries to add a protected path (no files found)
+#: ../bleachbit/ProtectedPath.py
+#, python-format
+msgid ""
+"Warning: '%(path)s' may contain important files.\n"
+"\n"
+"Are you sure you want to add this path?"
+msgstr ""
+
+#: ../bleachbit/RecognizeCleanerML.py
+msgid "Security warning"
+msgstr "Предупреждение безопасности"
+
+#: ../bleachbit/RecognizeCleanerML.py
+msgid ""
+"These cleaner definitions are new or have changed. Malicious definitions can "
+"damage your system. If you do not trust these changes, delete the files or "
+"quit."
+msgstr ""
+"Эти настройки уборщика новые или содержат изменения. Злонамеренные настройки "
+"могут повредить вашу систему. Если вы не доверяете этим изменениям, удалите "
+"файлы или выйдите."
+
+#: ../bleachbit/RecognizeCleanerML.py
+msgctxt "column_label"
+msgid "Delete"
+msgstr "Удалить"
+
+#: ../bleachbit/RecognizeCleanerML.py
+msgctxt "column_label"
+msgid "Filename"
+msgstr "Имя файла"
+
+#: ../bleachbit/Unix.py
+#, python-format
+msgid "Executable not found: %s"
+msgstr "Исполнимый файл не найден: %s"
+
+#. TRANSLATORS: %s expands to a name such as 'Firefox' or 'System'.
+#: ../bleachbit/Unix.py ../bleachbit/Worker.py
+#, python-format
+msgid ""
+"%s cannot be cleaned because it is currently running.  Close it, and try "
+"again."
+msgstr ""
+"%s нельзя очистить, так как он сейчас запущен. Закройте его и попробуйте "
+"снова."
+
+#: ../bleachbit/Update.py
+msgid "New winapp2.ini was downloaded."
+msgstr "Новый winapp2.ini был загружен."
+
+#: ../bleachbit/Update.py
+msgid "Update BleachBit"
+msgstr "Обновить BleachBit"
+
+#: ../bleachbit/Update.py
+msgid "A new version is available."
+msgstr "Доступна новая версия."
+
+#. TRANSLATORS: %s expands to version such as '4.6.0'
+#: ../bleachbit/Update.py
+#, python-format
+msgid "Update to version %s"
+msgstr "Обновить до версии %s"
+
+#: ../bleachbit/Update.py
+msgid ""
+"Error when opening a network connection to check for updates. Please verify "
+"the network is working and that a firewall is not blocking this application. "
+"Error message: {}"
+msgstr ""
+"Ошибка при установлении соединения с сетью для проверки обновлений. "
+"Проверьте, работает ли сеть, и не заблокировано ли это приложение межсетевым "
+"экраном. Сообщение об ошибке: {}"
+
+#. TRANSLATORS: This is cleaner name for cleaners imported from winapp2.ini
+#: ../bleachbit/Winapp.py
+msgid "Applications"
+msgstr "Приложения"
+
+#. TRANSLATORS: This is cleaner name for cleaners imported from winapp2.ini
+#: ../bleachbit/Winapp.py
+msgid "Internet"
+msgstr "Интернет"
+
+#. TRANSLATORS: This is cleaner name for cleaners imported from winapp2.ini
+#: ../bleachbit/Winapp.py
+msgid "Multimedia"
+msgstr "Мультимедиа"
+
+#. TRANSLATORS: This is cleaner name for cleaners imported from winapp2.ini
+#: ../bleachbit/Winapp.py
+msgid "Utilities"
+msgstr "Утилиты"
+
+#: ../bleachbit/Winapp.py
+msgid "Games"
+msgstr "Игры"
+
+#: ../bleachbit/Winapp.py
+msgid "Imported from winapp2.ini"
+msgstr "Импортировано из winapp2.ini"
+
+#: ../bleachbit/Windows.py
+msgid "Administrator privileges are required to clean Windows Updates"
+msgstr "Привелегии администратора необходимы для очистки Обновлений Windows"
+
+#: ../bleachbit/Windows.py
+msgid "Scour is starting...\n"
+msgstr "Scour запускается...\n"
+
+#. TRANSLATORS: This indicates an error.  The special keyword
+#. %(operation)s will be replaced by 'firefox' or 'opera' or
+#. some other cleaner ID.  The special keyword %(msg)s will be
+#. replaced by a message such as 'Permission denied.'
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Exception while running operation '%(operation)s': '%(msg)s'"
+msgstr "Ошибка во время выполнения операции '%(operation)s': '%(msg)s'"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "File not found: %s"
+msgstr "Файл не найден: %s"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Access denied when flagging file for later delete: %s"
+msgstr "Отказано в доступе при пометке файла для последующего удаления: %s"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Access denied when deleting registry value: %s"
+msgstr "Отказано в доступе при удалении значения реестра: %s"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Access denied when deleting registry key: %s"
+msgstr "Отказано в доступе при удалении ключа реестра: %s"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Access denied: %s"
+msgstr "Отказано в доступе: %s"
+
+#: ../bleachbit/Worker.py
+#, python-brace-format
+msgid "Error: {operation_option}: {command}"
+msgstr "Ошибка: {operation_option}: {command}"
+
+#. TRANSLATORS: 'empty' means 'unallocated'
+#: ../bleachbit/Worker.py
+#, fuzzy
+#| msgid "Please wait.  Wiping free disk space."
+msgid "Please wait. Wiping empty space."
+msgstr "Подождите. Выполняется очистка свободного дискового пространства."
+
+#: ../bleachbit/Worker.py
+msgid "To stop this process, press the abort button on the toolbar and wait."
+msgstr ""
+
+#: ../bleachbit/Worker.py
+msgid ""
+"If the application is force closed before the process is complete, large "
+"files may remain on the disk, and they may use all available space. To "
+"remove them, start Scour again."
+msgstr ""
+
+#. TRANSLATORS: %s is replaced with Firefox, System, etc.
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Please wait.  Cleaning %s."
+msgstr "Пожалуйста, подождите. Очистка %s."
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "About %d minute remaining."
+msgid_plural "About %d minutes remaining."
+msgstr[0] "До окончания осталась %d минута."
+msgstr[1] "До окончания осталось %d минуты."
+msgstr[2] "До окончания осталось %d минут."
+
+#. TRANSLATORS: This refers to disk space that was
+#. really recovered (in other words, not a preview)
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Disk space recovered: %s"
+msgstr "Освобожденное дисковое пространство: %s"
+
+#. TRANSLATORS: This refers to a preview (no real
+#. changes were made yet)
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Disk space to be recovered: %s"
+msgstr "Дисковое пространство для освобождения: %s"
+
+#. TRANSLATORS: This refers to the number of files really
+#. deleted (in other words, not a preview).
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Files deleted: %d"
+msgstr "Удалено файлов: %d"
+
+#. TRANSLATORS: This refers to the number of files that
+#. would be deleted (in other words, simply a preview).
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Files to be deleted: %d"
+msgstr "Файлов для удаления: %d"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Special operations: %d"
+msgstr "Специальных операций: %d"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Errors: %d"
+msgstr "Ошибок: %d"
+
+#. TRANSLATORS: The "deep scan" feature searches over broad
+#. areas of the file system such as the user's whole home directory
+#. or all the system executables.
+#: ../bleachbit/Worker.py
+msgid "Please wait.  Running deep scan."
+msgstr "Пожалуйста, подождите. Идёт глубокое сканирование."
+
+#. TRANSLATORS: %s is replaced with Firefox, System, etc.
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Please wait.  Previewing %s."
+msgstr "Пожалуйста, подождите. Предпросмотр %s."
+
+#: ../share/app-menu.ui
+msgid "_Shred Files"
+msgstr "_Удаление файлов (безвозвратно)"
+
+#: ../share/app-menu.ui
+msgid "Sh_red Folders"
+msgstr "У_даление каталогов (безвозвратно)"
+
+#: ../share/app-menu.ui
+msgid "Shred Paths from Clipboard"
+msgstr "Стереть пути из буфера обмена"
+
+#: ../share/app-menu.ui
+#, fuzzy
+#| msgid "_Wipe Free Space"
+msgid "_Wipe Empty Space"
+msgstr "_Очистить свободное место"
+
+#: ../share/app-menu.ui
+msgid "_Make Chaff"
+msgstr "Со_здать помеху"
+
+#: ../share/app-menu.ui
+msgid "S_hred Settings and Quit"
+msgstr "О_бнулить настройки и выйти"
+
+#: ../share/app-menu.ui
+msgid "S_ystem Information"
+msgstr "И_нформация о системе"
+
+#: ../share/app-menu.ui
+msgid "_Help"
+msgstr "_Справка"
+
+#: ../share/app-menu.ui
+msgid "_About Scour"
+msgstr "_О программе BleachBit"
+
+#, fuzzy, python-format
+#~| msgid "not a valid cleaner: %s"
+#~ msgid "not a valid cleaner: -%s"
+#~ msgstr "неверный шаблон очистки: %s"
+
+#~ msgid "Free disk space"
+#~ msgstr "Свободное место на диске"
+
+#~ msgid "This option is very slow."
+#~ msgstr "Эта операция очень медленная."
+
+#, python-format
+#~ msgid "Overwrite free disk space %s"
+#~ msgstr "Перезаписать свободное дисковое пространство в %s"
+
+#~ msgid "Whitelist"
+#~ msgstr "Белый список"
+
+#~ msgid "Error"
+#~ msgstr "Ошибка"
+
+#~ msgid "Quit"
+#~ msgstr "Выйти"
+
+#~ msgid ""
+#~ "Wiping free disk space erases remnants of files that were deleted without "
+#~ "shredding. It does not free up space."
+#~ msgstr ""
+#~ "Перезапись свободного дискового пространства уничтожает остатки файлов, "
+#~ "которые были удалены без стирания. Она не освобождает дополнительное "
+#~ "пространство на диске."
+
+#~ msgid "Audio player"
+#~ msgstr "Аудиоплеер"
+
+#, python-format
+#~ msgid "Cleaner is not usable on this OS because it has no actions: %s"
+#~ msgstr "Уборщик непригоден в этой ОС, так как не имеет действий: %s"
+
+#, python-brace-format
+#~ msgid "Wiping path {pathname} with file system type {fstype}"
+#~ msgstr "Путь для стирания {pathname} с типом файловой системы {fstype}"
+
+#~ msgid "IRC client formerly known as XChat"
+#~ msgstr "IRC-клиент, ранее известный как XChat"
+
+#, python-format
+#~ msgid "Wiping path: %s"
+#~ msgstr "Перезапись пути: %s"
+
+#~ msgid ""
+#~ "Error loading the SQLite module: the antivirus software may be blocking "
+#~ "it."
+#~ msgstr "Ошибка загрузки модуля SQLite: возможно, его блокирует антивирус."
+
+#~ msgid ""
+#~ "The file python3.dll was found in c:\\ or c:\\dlls, which indicates a "
+#~ "possible attempt at DLL search-order hijacking."
+#~ msgstr ""
+#~ "Файл python3.dll был найден в c:\\ или c:\\dlls , что указывает на "
+#~ "возможную попытку перехвата порядка поиска DLL-файлов."
+
+#~ msgid "Warning"
+#~ msgstr "Предупреждение"

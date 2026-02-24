@@ -1,0 +1,2666 @@
+# Indonesian translation for bleachbit
+# Copyright (c) 2009 Rosetta Contributors and Canonical Ltd 2009
+# This file is distributed under the same license as the Scour package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2009.
+# Ferri Fakhruzi <umairbin01@gmail.com>, 2015.
+msgid ""
+msgstr ""
+"Project-Id-Version: bleachbit\n"
+"Report-Msgid-Bugs-To: andrew@bleachbit.org\n"
+"POT-Creation-Date: 2026-01-27 08:54-0700\n"
+"PO-Revision-Date: 2026-01-28 11:21+0000\n"
+"Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
+"Language-Team: Indonesian <https://hosted.weblate.org/projects/bleachbit/"
+"main/id/>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 5.16-dev\n"
+"X-Launchpad-Export-Date: 2021-10-26 02:44+0000\n"
+
+#: ../cleaners/realplayer.xml ../cleaners/windows_media_player.xml
+#: ../cleaners/audacious.xml ../cleaners/exaile.xml ../cleaners/winamp.xml
+#: ../cleaners/vlc.xml
+msgid "Media player"
+msgstr "Pemutar media"
+
+#: ../cleaners/realplayer.xml ../cleaners/librewolf.xml ../cleaners/safari.xml
+#: ../cleaners/waterfox.xml ../cleaners/epiphany.xml ../cleaners/zen.xml
+#: ../cleaners/konqueror.xml ../cleaners/silverlight.xml
+#: ../cleaners/chromium.xml ../cleaners/slack.xml ../cleaners/thunderbird.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml ../cleaners/liferea.xml
+#: ../cleaners/brave.xml ../cleaners/seamonkey.xml ../cleaners/flash.xml
+#: ../cleaners/google_chrome.xml ../cleaners/internet_explorer.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml ../cleaners/discord.xml
+msgid "Cookies"
+msgstr "Kuki"
+
+#: ../cleaners/realplayer.xml ../cleaners/librewolf.xml ../cleaners/safari.xml
+#: ../cleaners/waterfox.xml ../cleaners/epiphany.xml ../cleaners/zen.xml
+#: ../cleaners/konqueror.xml ../cleaners/silverlight.xml
+#: ../cleaners/chromium.xml ../cleaners/slack.xml ../cleaners/thunderbird.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml ../cleaners/liferea.xml
+#: ../cleaners/brave.xml ../cleaners/seamonkey.xml ../cleaners/flash.xml
+#: ../cleaners/google_chrome.xml ../cleaners/internet_explorer.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml ../cleaners/discord.xml
+msgid ""
+"Delete cookies, which contain information such as web site preferences, "
+"authentication, and tracking identification"
+msgstr ""
+"Hapus kuki. Kuki mengandung informasi seperti preferensi situs web, "
+"autentikasi, dan identifikasi pelacakan"
+
+#: ../cleaners/realplayer.xml ../cleaners/bash.xml ../cleaners/elinks.xml
+#: ../cleaners/easytag.xml ../cleaners/safari.xml ../cleaners/chromium.xml
+#: ../cleaners/sqlite3.xml ../cleaners/windows_defender.xml
+#: ../cleaners/slack.xml ../cleaners/brave.xml ../cleaners/nautilus.xml
+#: ../cleaners/links2.xml ../cleaners/d4x.xml ../cleaners/libreoffice.xml
+#: ../cleaners/seamonkey.xml ../cleaners/google_chrome.xml ../cleaners/mc.xml
+#: ../cleaners/tortoisesvn.xml ../cleaners/internet_explorer.xml
+#: ../cleaners/winrar.xml ../cleaners/microsoft_edge.xml ../cleaners/vim.xml
+#: ../cleaners/opera.xml ../cleaners/discord.xml ../cleaners/octave.xml
+msgid "History"
+msgstr "Riwayat"
+
+#: ../cleaners/realplayer.xml ../cleaners/easytag.xml ../cleaners/filezilla.xml
+#: ../cleaners/gnome.xml ../cleaners/windows_defender.xml
+#: ../cleaners/nautilus.xml ../cleaners/links2.xml ../cleaners/d4x.xml
+#: ../cleaners/libreoffice.xml ../cleaners/mc.xml ../cleaners/tortoisesvn.xml
+#: ../cleaners/internet_explorer.xml ../cleaners/winrar.xml
+#: ../cleaners/amule.xml ../bleachbit/Cleaner.py
+msgid "Delete the usage history"
+msgstr "Hapus riwayat penggunaan"
+
+#: ../cleaners/realplayer.xml ../cleaners/miro.xml ../cleaners/audacious.xml
+#: ../cleaners/yahoo_messenger.xml ../cleaners/easytag.xml
+#: ../cleaners/warzone2100.xml ../cleaners/gpodder.xml ../cleaners/exaile.xml
+#: ../cleaners/windows_defender.xml ../cleaners/smartftp.xml
+#: ../cleaners/hippo_opensim_viewer.xml ../cleaners/zoom.xml
+#: ../cleaners/teamviewer.xml ../cleaners/internet_explorer.xml
+#: ../cleaners/screenlets.xml ../cleaners/gftp.xml ../cleaners/amule.xml
+#: ../cleaners/vuze.xml ../bleachbit/Cleaner.py
+msgid "Logs"
+msgstr "Log"
+
+#: ../cleaners/realplayer.xml ../cleaners/miro.xml ../cleaners/audacious.xml
+#: ../cleaners/yahoo_messenger.xml ../cleaners/warzone2100.xml
+#: ../cleaners/gpodder.xml ../cleaners/exaile.xml
+#: ../cleaners/windows_defender.xml ../cleaners/smartftp.xml
+#: ../cleaners/hippo_opensim_viewer.xml ../cleaners/zoom.xml
+#: ../cleaners/teamviewer.xml ../cleaners/internet_explorer.xml
+#: ../cleaners/screenlets.xml ../cleaners/gftp.xml ../cleaners/amule.xml
+#: ../cleaners/vuze.xml ../bleachbit/Cleaner.py
+msgid "Delete the logs"
+msgstr "Hapus log"
+
+#: ../cleaners/xine.xml ../cleaners/miro.xml ../cleaners/silverlight.xml
+#: ../cleaners/flash.xml
+msgid "Multimedia viewer"
+msgstr "Penampil multimedia"
+
+#: ../cleaners/xine.xml ../cleaners/miro.xml ../cleaners/amsn.xml
+#: ../cleaners/librewolf.xml ../cleaners/rhythmbox.xml ../cleaners/beagle.xml
+#: ../cleaners/windows_media_player.xml ../cleaners/audacious.xml
+#: ../cleaners/yahoo_messenger.xml ../cleaners/pidgin.xml
+#: ../cleaners/secondlife_viewer.xml ../cleaners/safari.xml
+#: ../cleaners/waterfox.xml ../cleaners/emesene.xml ../cleaners/nexuiz.xml
+#: ../cleaners/java.xml ../cleaners/epiphany.xml ../cleaners/gpodder.xml
+#: ../cleaners/geary.xml ../cleaners/zen.xml ../cleaners/thumbnails.xml
+#: ../cleaners/exaile.xml ../cleaners/chromium.xml ../cleaners/slack.xml
+#: ../cleaners/smartftp.xml ../cleaners/thunderbird.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml ../cleaners/liferea.xml
+#: ../cleaners/hippo_opensim_viewer.xml ../cleaners/adobe_reader.xml
+#: ../cleaners/brave.xml ../cleaners/zoom.xml ../cleaners/evolution.xml
+#: ../cleaners/seamonkey.xml ../cleaners/flash.xml
+#: ../cleaners/google_chrome.xml ../cleaners/tremulous.xml
+#: ../cleaners/internet_explorer.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/gftp.xml ../cleaners/kde.xml ../cleaners/vuze.xml
+#: ../cleaners/opera.xml ../cleaners/discord.xml ../bleachbit/Cleaner.py
+msgid "Cache"
+msgstr "Tembolok"
+
+#: ../cleaners/xine.xml ../cleaners/dnf.xml ../cleaners/miro.xml
+#: ../cleaners/amsn.xml ../cleaners/librewolf.xml ../cleaners/rhythmbox.xml
+#: ../cleaners/beagle.xml ../cleaners/yum.xml
+#: ../cleaners/windows_media_player.xml ../cleaners/audacious.xml
+#: ../cleaners/yahoo_messenger.xml ../cleaners/pidgin.xml
+#: ../cleaners/secondlife_viewer.xml ../cleaners/pacman.xml
+#: ../cleaners/waterfox.xml ../cleaners/nexuiz.xml ../cleaners/java.xml
+#: ../cleaners/gpodder.xml ../cleaners/geary.xml ../cleaners/zen.xml
+#: ../cleaners/thumbnails.xml ../cleaners/exaile.xml
+#: ../cleaners/windows_explorer.xml ../cleaners/smartftp.xml
+#: ../cleaners/apt.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/liferea.xml ../cleaners/hippo_opensim_viewer.xml
+#: ../cleaners/adobe_reader.xml ../cleaners/zoom.xml ../cleaners/evolution.xml
+#: ../cleaners/flash.xml ../cleaners/internet_explorer.xml ../cleaners/gftp.xml
+#: ../cleaners/kde.xml ../cleaners/vuze.xml ../bleachbit/Cleaner.py
+msgid "Delete the cache"
+msgstr "Hapus tembolok"
+
+#: ../cleaners/paint.xml ../cleaners/microsoft_office.xml
+#: ../cleaners/windows_media_player.xml ../cleaners/wordpad.xml
+#: ../cleaners/audacious.xml ../cleaners/filezilla.xml
+#: ../cleaners/windows_explorer.xml ../cleaners/smartftp.xml
+#: ../cleaners/winamp.xml ../cleaners/adobe_reader.xml ../cleaners/winzip.xml
+#: ../cleaners/teamviewer.xml ../cleaners/vlc.xml ../bleachbit/Cleaner.py
+msgid "Most recently used"
+msgstr "Terakhir digunakan"
+
+#: ../cleaners/paint.xml ../cleaners/microsoft_office.xml
+#: ../cleaners/windows_media_player.xml ../cleaners/wordpad.xml
+#: ../cleaners/windows_explorer.xml ../cleaners/smartftp.xml
+#: ../cleaners/winamp.xml ../cleaners/winzip.xml ../cleaners/teamviewer.xml
+#: ../cleaners/vlc.xml
+msgid "Delete the most recently used list"
+msgstr "Hapus daftar yang paling terakhir digunakan"
+
+#: ../cleaners/dnf.xml ../cleaners/yum.xml ../cleaners/pacman.xml
+#: ../cleaners/apt.xml ../cleaners/snap.xml
+msgid "Package manager"
+msgstr "Manajer Paket"
+
+#: ../cleaners/dnf.xml
+msgid "Remove packages that were formerly dependencies"
+msgstr "Hapus paket yang sebelumnya merupakan dependensi"
+
+#: ../cleaners/dnf.xml
+msgid ""
+"Carefully review the list of packages that will be removed by running \"dnf "
+"list autoremove\"."
+msgstr ""
+"Tinjau ulang secara hati-hati daftar paket yang akan dihapus dengan "
+"menjalankan \"dnf list autoremove\"."
+
+#: ../cleaners/amsn.xml ../cleaners/yahoo_messenger.xml ../cleaners/pidgin.xml
+#: ../cleaners/emesene.xml ../cleaners/slack.xml ../cleaners/hexchat.xml
+#: ../cleaners/zoom.xml ../cleaners/skype.xml ../cleaners/discord.xml
+msgid "Chat client"
+msgstr "Klien obrolan"
+
+#: ../cleaners/amsn.xml ../cleaners/yahoo_messenger.xml ../cleaners/pidgin.xml
+#: ../cleaners/emesene.xml ../cleaners/hexchat.xml ../cleaners/skype.xml
+#: ../cleaners/seamonkey.xml
+msgid "Chat logs"
+msgstr "Log obrolan"
+
+#: ../cleaners/amsn.xml ../cleaners/yahoo_messenger.xml ../cleaners/pidgin.xml
+#: ../cleaners/emesene.xml ../cleaners/hexchat.xml ../cleaners/skype.xml
+#: ../cleaners/seamonkey.xml
+msgid "Delete the chat logs"
+msgstr "Hapus log obrolan"
+
+#: ../cleaners/librewolf.xml ../cleaners/elinks.xml ../cleaners/safari.xml
+#: ../cleaners/waterfox.xml ../cleaners/epiphany.xml ../cleaners/zen.xml
+#: ../cleaners/konqueror.xml ../cleaners/chromium.xml ../cleaners/palemoon.xml
+#: ../cleaners/firefox.xml ../cleaners/brave.xml ../cleaners/links2.xml
+#: ../cleaners/seamonkey.xml ../cleaners/google_chrome.xml
+#: ../cleaners/internet_explorer.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/opera.xml
+msgid "Web browser"
+msgstr "Peramban Web"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/windows_defender.xml ../cleaners/palemoon.xml
+#: ../cleaners/firefox.xml ../cleaners/deepscan.xml ../cleaners/amule.xml
+#: ../cleaners/vuze.xml
+msgid "Backup files"
+msgstr "Cadangkan berkas"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/windows_defender.xml ../cleaners/palemoon.xml
+#: ../cleaners/firefox.xml ../cleaners/deepscan.xml ../cleaners/amule.xml
+#: ../cleaners/vuze.xml
+msgid "Delete the backup files"
+msgstr "Hapus cadangan berkas-berkas"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml
+msgid "Crash reports"
+msgstr "Laporan kemogokan"
+
+#: ../cleaners/librewolf.xml ../cleaners/beagle.xml ../cleaners/waterfox.xml
+#: ../cleaners/geary.xml ../cleaners/zen.xml ../cleaners/windows_defender.xml
+#: ../cleaners/thunderbird.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/deepscan.xml ../cleaners/transmission.xml ../cleaners/vuze.xml
+msgid "Delete the files"
+msgstr "Hapus berkas"
+
+#. DOM=Document Object Model
+#. DOM=Document Object Model
+#. DOM=Document Object Model
+#. DOM=Document Object Model
+#. DOM=Document Object Model
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/epiphany.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/palemoon.xml
+#: ../cleaners/firefox.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "DOM Storage"
+msgstr "Penyimpanan DOM"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/epiphany.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/palemoon.xml
+#: ../cleaners/firefox.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "Delete HTML5 cookies"
+msgstr "Hapus kuki HTML5"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/chromium.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/internet_explorer.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/opera.xml
+msgid "Form history"
+msgstr "Riwayat isian form"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/internet_explorer.xml
+msgid "A history of forms entered in web sites and in the Search bar"
+msgstr "Riwayat formulir yang diisi di situs web dan pada bilah pencarian"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/epiphany.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/thunderbird.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml ../cleaners/brave.xml
+#: ../cleaners/google_chrome.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/opera.xml
+msgid "Passwords"
+msgstr "Kata Sandi"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/epiphany.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/thunderbird.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml ../cleaners/brave.xml
+#: ../cleaners/google_chrome.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/opera.xml
+msgid ""
+"A database of usernames and passwords as well as a list of sites that should "
+"not store passwords"
+msgstr ""
+"Merupakan pangkalan data nama pengguna dan kata sandi serta daftar situs "
+"yang tidak menyimpan kata sandi"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/epiphany.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/thunderbird.xml
+#: ../cleaners/palemoon.xml ../cleaners/firefox.xml ../cleaners/brave.xml
+#: ../cleaners/google_chrome.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/opera.xml
+msgid "This option will delete your saved passwords."
+msgstr "Pilihan ini akan menghapus kata sandi yang tersimpan."
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/thunderbird.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+msgid "Session restore"
+msgstr "Pemulihan sesi"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/thunderbird.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+msgid "Loads the initial session after the browser closes or crashes"
+msgstr "Muat sesi awal setelah peramban ditutup atau mogok"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/chromium.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "Site preferences"
+msgstr "Preferensi situs"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/chromium.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "Settings for individual sites"
+msgstr "Pengaturan masing-masing situs"
+
+#: ../cleaners/librewolf.xml ../cleaners/waterfox.xml ../cleaners/zen.xml
+#: ../cleaners/konqueror.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+msgid "URL history"
+msgstr "Riwayat URL"
+
+#: ../cleaners/librewolf.xml ../cleaners/safari.xml ../cleaners/waterfox.xml
+#: ../cleaners/zen.xml ../cleaners/konqueror.xml ../cleaners/palemoon.xml
+#: ../cleaners/firefox.xml ../cleaners/internet_explorer.xml
+msgid "List of visited web pages"
+msgstr "Daftar laman web yang dikunjungi"
+
+#. TRANSLATORS: Vacuum is a verb.  The term is jargon
+#. from the SQLite database.  Microsoft Access uses
+#. the term 'Compact Database' (which you may translate
+#. instead).  Another synonym is 'defragment.'
+#: ../cleaners/librewolf.xml ../cleaners/yum.xml ../cleaners/safari.xml
+#: ../cleaners/waterfox.xml ../cleaners/gpodder.xml ../cleaners/geary.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/slack.xml
+#: ../cleaners/thunderbird.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/liferea.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml ../cleaners/discord.xml
+#: ../bleachbit/Action.py
+msgid "Vacuum"
+msgstr "Optimalkan"
+
+#: ../cleaners/librewolf.xml ../cleaners/yum.xml ../cleaners/safari.xml
+#: ../cleaners/waterfox.xml ../cleaners/gpodder.xml ../cleaners/geary.xml
+#: ../cleaners/zen.xml ../cleaners/chromium.xml ../cleaners/slack.xml
+#: ../cleaners/thunderbird.xml ../cleaners/palemoon.xml ../cleaners/firefox.xml
+#: ../cleaners/liferea.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml ../cleaners/discord.xml
+msgid ""
+"Clean database fragmentation to reduce space and improve speed without "
+"removing any data"
+msgstr ""
+"Bersihkan fragmentasi pangkalan data untuk mengurangi ruang dan meningkatkan "
+"kecepatan tanpa menghapus data apa pun"
+
+#: ../cleaners/rhythmbox.xml
+msgid "Database"
+msgstr "Pangkalan data"
+
+#: ../cleaners/rhythmbox.xml
+msgid ""
+"Delete the database, which contains information such as play count and last "
+"played"
+msgstr ""
+"Hapus pangkalan data yang memuat informasi seperti banyaknya media yang "
+"dimainkan serta media yang terakhir dimainkan"
+
+#: ../cleaners/microsoft_office.xml ../cleaners/libreoffice.xml
+#: ../bleachbit/Cleaner.py
+msgid "Office suite"
+msgstr "Perangkat kantor"
+
+#: ../cleaners/microsoft_office.xml ../cleaners/beagle.xml
+#: ../cleaners/secondlife_viewer.xml ../cleaners/x11.xml ../cleaners/gl-117.xml
+msgid "Debug logs"
+msgstr "Log Awakutu"
+
+#: ../cleaners/microsoft_office.xml ../cleaners/beagle.xml
+#: ../cleaners/secondlife_viewer.xml ../cleaners/easytag.xml
+#: ../cleaners/x11.xml ../cleaners/gl-117.xml
+msgid "Delete the debug logs"
+msgstr "Hapus log awakutu"
+
+#: ../cleaners/bash.xml
+msgid "Shell"
+msgstr "Shell"
+
+#: ../cleaners/bash.xml ../cleaners/sqlite3.xml ../cleaners/octave.xml
+msgid "Delete the command history"
+msgstr "Hapus riwayat perintah"
+
+#: ../cleaners/bash.xml ../cleaners/google_earth.xml ../cleaners/wine.xml
+#: ../cleaners/silverlight.xml ../cleaners/windows_defender.xml
+#: ../cleaners/winetricks.xml ../cleaners/gimp.xml ../cleaners/adobe_reader.xml
+#: ../cleaners/deepscan.xml ../cleaners/winrar.xml ../cleaners/amule.xml
+#: ../cleaners/kde.xml ../cleaners/vuze.xml ../bleachbit/Cleaner.py
+msgid "Temporary files"
+msgstr "Berkas-berkas sementara"
+
+#: ../cleaners/bash.xml ../cleaners/google_earth.xml ../cleaners/wine.xml
+#: ../cleaners/silverlight.xml ../cleaners/windows_defender.xml
+#: ../cleaners/winetricks.xml ../cleaners/gimp.xml ../cleaners/adobe_reader.xml
+#: ../cleaners/deepscan.xml ../cleaners/winrar.xml ../cleaners/amule.xml
+#: ../cleaners/kde.xml ../cleaners/vuze.xml ../bleachbit/Cleaner.py
+msgid "Delete the temporary files"
+msgstr "Hapus berkas-berkas sementara"
+
+#: ../cleaners/beagle.xml ../cleaners/recoll.xml
+msgid "Search tool"
+msgstr "Alat pencarian"
+
+#: ../cleaners/beagle.xml ../cleaners/thunderbird.xml ../cleaners/recoll.xml
+msgid "Index"
+msgstr "Indeks"
+
+#: ../cleaners/elinks.xml
+msgid "Delete the cookies, visited URLs, and search history"
+msgstr "Hapus kuki, URL yang dikunjungi, dan riwayat pencarian"
+
+#: ../cleaners/wordpad.xml
+msgid "Word processor"
+msgstr "Pengolah kata"
+
+#: ../cleaners/audacious.xml ../cleaners/windows_explorer.xml
+#: ../cleaners/gwenview.xml ../cleaners/adobe_reader.xml ../cleaners/gedit.xml
+#: ../cleaners/kde.xml ../bleachbit/Cleaner.py
+msgid "Delete the list of recently used documents"
+msgstr "Hapus daftar dokumen yang terakhir digunakan"
+
+#: ../cleaners/secondlife_viewer.xml ../cleaners/warzone2100.xml
+#: ../cleaners/nexuiz.xml ../cleaners/hippo_opensim_viewer.xml
+#: ../cleaners/gl-117.xml ../cleaners/tremulous.xml
+msgid "Game"
+msgstr "Permainan"
+
+#. This software edits metadata tags, such as title and artist, in audio files
+#: ../cleaners/easytag.xml
+msgid "Audio files tagger"
+msgstr "Penanda berkas-berkas audio"
+
+#: ../cleaners/safari.xml ../cleaners/epiphany.xml ../cleaners/chromium.xml
+#: ../cleaners/slack.xml ../cleaners/thunderbird.xml ../cleaners/brave.xml
+#: ../cleaners/seamonkey.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "Delete the web cache, which reduces time to display revisited pages"
+msgstr ""
+"Hapus tembolok web. Dapat mengurangi waktu penampilan halaman yang telah "
+"dikunjungi"
+
+#: ../cleaners/journald.xml
+msgid "System journals"
+msgstr "Jurnal sistem"
+
+#: ../cleaners/journald.xml
+msgid "Clean old system journals"
+msgstr "Hapus jurnal sistem lawas"
+
+#: ../cleaners/emesene.xml
+msgid "Delete the avatars and emoticons cache"
+msgstr "Hapus tembolok avatar dan emotikon"
+
+#: ../cleaners/filezilla.xml ../cleaners/smartftp.xml
+#: ../cleaners/transmission.xml ../cleaners/gftp.xml ../cleaners/amule.xml
+#: ../cleaners/vuze.xml
+msgid "File transfer client"
+msgstr "Klien pentransfer berkas"
+
+#: ../cleaners/epiphany.xml
+msgid "Places"
+msgstr "Tempat-tempat"
+
+#: ../cleaners/epiphany.xml
+msgid ""
+"A database of URLs including bookmarks, favicons, and a history of visited "
+"web sites"
+msgstr ""
+"Pangkalan data URL yang meliputi markah buku, favikon, dan riwayat situs "
+"yang telah dikunjungi"
+
+#: ../cleaners/epiphany.xml
+msgid "This option deletes all bookmarks."
+msgstr "Pilihan ini akan menghapus semua markah buku."
+
+#: ../cleaners/gpodder.xml ../cleaners/exaile.xml
+msgid "Downloaded podcasts"
+msgstr "Siniar terunduh"
+
+#: ../cleaners/gpodder.xml ../cleaners/exaile.xml
+msgid "Delete downloaded podcasts"
+msgstr "Hapus siniar terunduh"
+
+#: ../cleaners/geary.xml ../cleaners/thunderbird.xml ../cleaners/evolution.xml
+msgid "Email client"
+msgstr "Klien surel"
+
+#: ../cleaners/geary.xml
+msgid "Attachments"
+msgstr "Lampiran"
+
+#: ../cleaners/geary.xml
+msgid "Sync conflict"
+msgstr "Konflik sinkronisasi"
+
+#: ../cleaners/geary.xml ../cleaners/deepscan.xml
+msgid "This option is slow."
+msgstr "Pilihan ini lambat."
+
+#: ../cleaners/wine.xml
+msgid "Compatibility layer for Windows software"
+msgstr "Lapisan kompatibilitas untuk perangkat lunak Windows"
+
+#: ../cleaners/thumbnails.xml ../cleaners/windows_explorer.xml
+msgid "Thumbnails"
+msgstr "Keluku"
+
+#: ../cleaners/thumbnails.xml
+msgid "Icons for files on the system"
+msgstr "Ikon untuk berkas pada sistem"
+
+#: ../cleaners/gnome.xml ../cleaners/kde.xml
+msgid "Desktop environment"
+msgstr "Lingkungan Desktop"
+
+#. In GNOME 'Run' is the dialog shown when typing ALT+F2'
+#. In Windows 'Run' is the dialog in the Start menu
+#: ../cleaners/gnome.xml ../cleaners/windows_explorer.xml
+msgid "Run"
+msgstr "Jalankan"
+
+#: ../cleaners/gnome.xml ../cleaners/windows_explorer.xml
+#: ../cleaners/google_toolbar.xml
+msgid "Search history"
+msgstr "Riwayat pencarian"
+
+#: ../cleaners/gnome.xml ../cleaners/windows_explorer.xml
+#: ../cleaners/google_toolbar.xml
+msgid "Delete the search history"
+msgstr "Hapus riwayat pencarian"
+
+#: ../cleaners/konqueror.xml
+msgid "Current session"
+msgstr "Sesi saat ini"
+
+#: ../cleaners/konqueror.xml
+msgid "Delete the current session"
+msgstr "Hapus sesi saat ini"
+
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "A history of forms entered in web sites"
+msgstr "Riwayat form yang diisi pada situs web"
+
+#: ../cleaners/chromium.xml ../cleaners/slack.xml ../cleaners/brave.xml
+#: ../cleaners/google_chrome.xml ../cleaners/microsoft_edge.xml
+#: ../cleaners/opera.xml ../cleaners/discord.xml
+msgid ""
+"Delete the history which includes visited sites, downloads, and thumbnails"
+msgstr ""
+"Hapus riwayat yang meliputi segala situs yang telah dikunjungi, berkas-"
+"berkas terunduh, dan keluku-keluku"
+
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml
+msgid "Search engines"
+msgstr "Mesin pencari"
+
+#. 'Factory' means a search engine that is installed by default 'from the factory,' but this is different than a 'default search engine' https://lists.launchpad.net/launchpad-translators/msg00283.html
+#. 'Factory' means a search engine that is installed by default 'from the factory,' but this is different than a 'default search engine' https://lists.launchpad.net/launchpad-translators/msg00283.html
+#. 'Factory' means a search engine that is installed by default 'from the factory,' but this is different than a 'default search engine' https://lists.launchpad.net/launchpad-translators/msg00283.html
+#. 'Factory' means a search engine that is installed by default 'from the factory,' but this is different than a 'default search engine' https://lists.launchpad.net/launchpad-translators/msg00283.html
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml
+msgid ""
+"Reset the search engine usage history and delete non-factory search engines, "
+"some of which are added automatically"
+msgstr ""
+"Atur ulang riwayat penggunaan mesin pencari dan hapus mesin pencari non-"
+"bawaan yang beberapa ditambahkan secara otomatis"
+
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "Session"
+msgstr "Sesi"
+
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml ../cleaners/opera.xml
+msgid "Delete the current and last sessions"
+msgstr "Hapus sesi saat ini dan sesi terakhir"
+
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml
+msgid "Sync"
+msgstr "Penyinkronan"
+
+#: ../cleaners/chromium.xml ../cleaners/brave.xml ../cleaners/google_chrome.xml
+#: ../cleaners/microsoft_edge.xml
+msgid "Delete the sync data and sign out of the browser"
+msgstr "Hapus data penyinkronan dan keluar dari peramban"
+
+#: ../cleaners/windows_explorer.xml ../cleaners/nautilus.xml ../cleaners/mc.xml
+msgid "File manager"
+msgstr "Manajer berkas"
+
+#: ../cleaners/windows_explorer.xml ../cleaners/gwenview.xml
+#: ../cleaners/gedit.xml ../cleaners/kde.xml ../bleachbit/Cleaner.py
+msgid "Recent documents list"
+msgstr "Daftar dokumen terakhir"
+
+#: ../cleaners/windows_explorer.xml
+msgid ""
+"This option will reset pinned locations in Quick Access to their defaults."
+msgstr ""
+"Pilihan ini akan mengatur ulang lokasi tersemat pada Akses Cepat menjadi "
+"pilihan bawaan."
+
+#: ../cleaners/windows_explorer.xml
+msgid "Shellbags"
+msgstr "Shellbag"
+
+#: ../cleaners/windows_explorer.xml
+msgid "Delete the usage date, window position, and other data for folders"
+msgstr ""
+"Hapus tanggal penggunaan, posisi jendela, dan data-data lain untuk folder"
+
+#: ../cleaners/windows_explorer.xml
+msgid "This will reset the position of desktop icons."
+msgstr "Tindakan ini akan memulihkan posisi ikon desktop."
+
+#: ../cleaners/windows_explorer.xml
+msgid "This will restart Windows Explorer."
+msgstr "Tindakan ini akan memulai ulang Windows Explorer."
+
+#: ../cleaners/windows_defender.xml
+msgid "Anti-virus"
+msgstr "Antivirus"
+
+#: ../cleaners/windows_defender.xml
+msgid "Quarantine"
+msgstr "Karantina"
+
+#: ../cleaners/thunderbird.xml
+msgid ""
+"Deleting the index will reset the configuration of columns in the message "
+"list."
+msgstr "Menghapus indeks akan mengatur ulang konfigurasi kolom daftar pesan."
+
+#: ../cleaners/apt.xml
+msgid "Delete obsolete files"
+msgstr "Hapus berkas-berkas usang"
+
+#: ../cleaners/apt.xml
+msgid "Package lists"
+msgstr "Daftar paket"
+
+#: ../cleaners/x11.xml
+msgid "Windowing system"
+msgstr "Sistem windowing"
+
+#: ../cleaners/gimp.xml
+msgid "Graphics editor"
+msgstr "Penyunting Grafis"
+
+#: ../cleaners/snap.xml
+msgid "Disabled"
+msgstr "Dinonaktifkan"
+
+#: ../cleaners/snap.xml
+msgid "Remove disabled packages"
+msgstr "Hapus paket yang dinonaktifkan"
+
+#: ../cleaners/adobe_reader.xml
+msgid "Document viewer"
+msgstr "Penampil dokumen"
+
+#: ../cleaners/nautilus.xml
+msgid "Custom folders will be reset."
+msgstr "Folder yang telah dimodifikasi akan diatur ulang."
+
+#: ../cleaners/deepscan.xml
+msgid "Deep scan"
+msgstr "Pindai secara mendalam"
+
+#: ../cleaners/deepscan.xml
+msgid "Clean files widely scattered across the disk"
+msgstr "Hapus semua berkas yang tersebar pada seluruh diska"
+
+#: ../cleaners/deepscan.xml
+msgid "Inspect the preview for any files you want to keep."
+msgstr "Lihat pratinjau setiap berkas yang ingin Anda simpan."
+
+#: ../cleaners/deepscan.xml
+msgid "VIM swap files under user profile"
+msgstr "Berkas tukar VIM di bawah profil pengguna"
+
+#: ../cleaners/deepscan.xml
+msgid "VIM swap files across system"
+msgstr "Berkas tukar VIM pada seluruh sistem"
+
+#: ../cleaners/gedit.xml ../cleaners/vim.xml
+msgid "Editor"
+msgstr "Penyunting"
+
+#: ../cleaners/zoom.xml
+msgid "Recordings"
+msgstr "Rekaman"
+
+#: ../cleaners/zoom.xml
+msgid "Delete the audio and video recordings"
+msgstr "Hapus rekaman-rekaman audio dan video"
+
+#: ../cleaners/recoll.xml
+msgid "Delete the search index, a database of words and the files they contain"
+msgstr ""
+"Hapus indeks pencarian (merupakan pangkalan data perkataan dan berkas-berkas "
+"di dalamnya)"
+
+#: ../cleaners/skype.xml
+msgid "Installers"
+msgstr "Penginstal"
+
+#: ../cleaners/skype.xml
+msgid "Delete cached patches and installers"
+msgstr "Hapus tambalan dan penginstal yang ditembolokkan"
+
+#: ../cleaners/seamonkey.xml ../cleaners/internet_explorer.xml
+msgid "Download history"
+msgstr "Riwayat unduhan"
+
+#: ../cleaners/seamonkey.xml
+msgid "List of files downloaded"
+msgstr "Daftar berkas terunduh"
+
+#: ../cleaners/seamonkey.xml
+msgid "Delete the list of visited web pages"
+msgstr "Hapus daftar laman web yang dikunjungi"
+
+#. Torrent software can block a list of IP addresses, such as those that may belong to malware or anti-piracy organizations
+#: ../cleaners/transmission.xml
+msgid "Blocklists"
+msgstr "Daftar blokiran"
+
+#: ../cleaners/transmission.xml
+msgid "Blocklists will need update to work."
+msgstr "Daftar blokiran memerlukan pemutakhiran agar dapat befungsi."
+
+#: ../cleaners/transmission.xml
+msgid "Torrents"
+msgstr "Torrent"
+
+#: ../cleaners/transmission.xml
+msgid "Delete the torrents (just the metadata but not the files described)"
+msgstr "Hapus torrent (hanya metadatanya saja, bukan berkas yang diuraikan)"
+
+#: ../cleaners/transmission.xml ../cleaners/vuze.xml
+msgid "Statistics"
+msgstr "Statistika"
+
+#: ../cleaners/transmission.xml ../cleaners/vlc.xml ../bleachbit/Cleaner.py
+msgid "Delete the file"
+msgstr "Hapus berkas"
+
+#: ../cleaners/tremulous.xml
+msgid "Delete the list of game servers"
+msgstr "Hapus daftar peladen permainan"
+
+#: ../cleaners/teamviewer.xml
+msgid "Remote control software"
+msgstr "Perangkat lunak kontrol jarak jauh"
+
+#: ../cleaners/vlc.xml ../bleachbit/Cleaner.py
+msgid "Memory dump"
+msgstr "Pengarsipan memori"
+
+#: ../cleaners/screenlets.xml
+msgid "Desktop widgets"
+msgstr "Widget desktop"
+
+#: ../cleaners/winrar.xml
+msgid "File archiver"
+msgstr "Pengarsip berkas"
+
+#: ../cleaners/amule.xml
+msgid "Known files history"
+msgstr "Berkas riwayat yang diketahui"
+
+#. http://wiki.amule.org/wiki/Friend
+#: ../cleaners/amule.xml
+msgid "Known clients and friends"
+msgstr "Klien dan teman yang diketahui"
+
+#: ../cleaners/vim.xml
+msgid ""
+"Delete ~/.viminfo which includes file history, command history, and buffers"
+msgstr ""
+"Hapus berkas ~/.viminfo yang berisi riwayat berkas, riwayat perintah, dan "
+"penyangga"
+
+#: ../cleaners/discord.xml
+msgid ""
+"Delete the web cache, which reduces time to display revisited pages. This "
+"also clears favorited GIFs."
+msgstr ""
+"Hapus tembolok web. Pilihan ini akan mengurangi waktu penampilan laman yang "
+"dikunjungi lagi. Pilihan ini juga akan menghapus berkas-berkas GIF favorit."
+
+#: ../org.bleachbit.BleachBit.desktop
+msgid "Unnecessary file cleaner"
+msgstr "Pembersih berkas yang tidak diperlukan"
+
+#: ../org.bleachbit.BleachBit.desktop ../org.bleachbit.BleachBit.metainfo.xml
+msgid "Free space and maintain privacy"
+msgstr "Bersihkan ruang dan pertahankan privasi"
+
+#. TRANSLATORS: Name of the developers
+#: ../org.bleachbit.BleachBit.metainfo.xml
+msgid "Andrew Ziem and contributors"
+msgstr "Andrew Ziem dan kontributor"
+
+#: ../org.bleachbit.BleachBit.metainfo.xml
+msgid ""
+"Scour frees disk space and maintains privacy by quickly removing "
+"unnecessary files such as cache, cookies, browser history, temporary files, "
+"and system logs. It can also shred files and clean free disk space to "
+"prevent data recovery."
+msgstr ""
+"Scour membebaskan ruang disk dan menjaga privasi dengan menghapus berkas-"
+"berkas yang tidak diperlukan secara cepat, seperti cache, cookie, riwayat "
+"penelusuran browser, berkas sementara, dan log sistem. Aplikasi ini juga "
+"dapat menghancurkan berkas dan membersihkan ruang disk kosong untuk mencegah "
+"pemulihan data."
+
+#. TRANSLATORS: Caption for screenshot
+#: ../org.bleachbit.BleachBit.metainfo.xml
+msgid "Default dark mode, showing found junk files"
+msgstr "Mode gelap default, menampilkan berkas-berkas sampah yang ditemukan"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+#, fuzzy
+#| msgctxt "nsis:ALREADY_INSTALLED"
+#| msgid ""
+#| "${prodname} is already installed.$\\r$\\nClick 'OK' to uninstall the old "
+#| "version before upgrading, or click 'Cancel' to abort the upgrade."
+msgctxt "nsis:ALREADY_INSTALLED"
+msgid ""
+"${prodname} is already installed.\n"
+"Click 'OK' to uninstall the old version before upgrading, or click 'Cancel' "
+"to abort the upgrade."
+msgstr ""
+"${prodname} sudah terinstal.$\\r$\\nKlik 'OK' untuk menghapus instalasi "
+"versi lama sebelum meningkatkan versi, atau klik 'Batal' untuk membatalkan "
+"peningkatan versi."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:BLEACHBIT_MUI_FINISHPAGE_LINK"
+msgid "Visit the ${prodname} website"
+msgstr "Kunjungi situs web ${prodname}"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:INSTALLER_CAPTION"
+msgid "${prodname} ${VERSION} Setup"
+msgstr "Penyiapan ${prodname} ${VERSION}"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIPRINT1"
+msgid ""
+"The next step is building the font cache, during which a black console "
+"window may appear."
+msgstr ""
+"Langkah berikutnya adalah membangun cache font, di mana jendela konsol hitam "
+"mungkin muncul."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIPRINT2"
+msgid ""
+"It usually finishes in one minute, but sometimes it takes up to ten minutes."
+msgstr ""
+"Biasanya selesai dalam satu menit, tetapi terkadang memakan waktu hingga "
+"sepuluh menit."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_ADMIN_ACCOUNT_LOGIN_REQUIRED"
+msgid ""
+"You need to log in with an account that is a member of the administrators "
+"group to continue."
+msgstr ""
+"Anda perlu masuk dengan akun yang merupakan anggota grup administrator untuk "
+"melanjutkan."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_ADMIN_CREDENTIALS_REQUIRED"
+msgid "Administrator credentials required."
+msgstr "Kredensial administrator diperlukan."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_ADMIN_UNINSTALL_CREDENTIALS_REQUIRED"
+msgid "Administrator credentials required to uninstall."
+msgstr "Kredensial administrator diperlukan untuk menghapus instalasi."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_ALL_USERS"
+msgid "For &anyone who uses this computer (all users)"
+msgstr "Untuk &siapa pun yang menggunakan komputer ini (semua pengguna)"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_ALL_USERS_UMUI"
+msgid "For anyone who uses this computer (all users)"
+msgstr "Untuk siapa pun yang menggunakan komputer ini (semua pengguna)"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_CURRENT_USER"
+msgid "For &me ({USER})"
+msgstr "Untuk &saya ({USER})"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_CURRENT_USER_UMUI"
+msgid "For me ({USER})"
+msgstr "Untuk saya ({USER})"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_ELEVATION_ERROR"
+msgid "Unable to elevate, error {ERROR}."
+msgstr "Tidak dapat meningkatkan hak akses, kesalahan {ERROR}."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_ELEVATION_NOT_SUPPORTED"
+msgid "The operating system doesn't support elevation."
+msgstr "Sistem operasi tidak mendukung peningkatan hak akses."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_INSTALLATION_FOR_CURRENT_USER_NOT_SUPPORTED"
+msgid "The operating system doesn't support current user installations."
+msgstr "Sistem operasi tidak mendukung instalasi untuk pengguna saat ini."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_INSTALLED_ALL_USERS"
+msgid "Version {VERSION} is installed for all users in \"{FOLDER}\"."
+msgstr "Versi {VERSION} terinstal untuk semua pengguna di \"{FOLDER}\"."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_INSTALLED_CURRENT_USER"
+msgid "Version {VERSION} is installed for the current user in \"{FOLDER}\"."
+msgstr "Versi {VERSION} terinstal untuk pengguna saat ini di \\\"{FOLDER}\\\"."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_INSTALL_HEADER"
+msgid ""
+"Select whether to install $(^NameDA) for all users or for the current user."
+msgstr ""
+"Pilih apakah akan menginstal $(^NameDA) untuk semua pengguna atau untuk "
+"pengguna saat ini."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_INSTALL_PAGE_SUBTITLE"
+msgid "Choose for which users to install $(^NameDA)."
+msgstr "Pilih untuk pengguna mana $(^NameDA) akan diinstal."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_INVALID_PARAMS"
+msgid "Invalid combination of parameters."
+msgstr "Kombinasi parameter tidak valid."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_LOGON_SERVICE_NOT_RUNNING"
+msgid "Unable to elevate, Secondary Logon service not running."
+msgstr ""
+"Tidak dapat meningkatkan hak akses, layanan Secondary Logon tidak berjalan."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_NEW_INSTALLATION_ALL_USERS"
+msgid "Fresh installation for all users."
+msgstr "Instalasi baru untuk semua pengguna."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_NEW_INSTALLATION_CURRENT_USER"
+msgid "Fresh installation for the current user."
+msgstr "Instalasi baru untuk pengguna saat ini."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_NOT_INSTALLED"
+msgid "There is no installation of $(^NameDA)."
+msgstr "Tidak ada instalasi $(^NameDA)."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_PAGE_TITLE"
+msgid "Choose Users"
+msgstr "Pilih Pengguna"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_REINSTALL_DIFF_VERSION_ALL_USERS"
+msgid ""
+"Uninstall version {OLD_VERSION} and install version {VERSION} for all users."
+msgstr ""
+"Hapus instalasi versi {OLD_VERSION} dan instal versi {VERSION} untuk semua "
+"pengguna."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_REINSTALL_DIFF_VERSION_CURRENT_USER"
+msgid ""
+"Uninstall version {OLD_VERSION} and install version {VERSION} for the "
+"current user."
+msgstr ""
+"Hapus versi {OLD_VERSION} dan instal versi {VERSION} untuk pengguna saat ini."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_REINSTALL_SAME_VERSION_ALL_USERS"
+msgid "Reinstall version {VERSION} for all users."
+msgstr "Instal ulang versi {VERSION} untuk semua pengguna."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_REINSTALL_SAME_VERSION_CURRENT_USER"
+msgid "Reinstall version {VERSION} for the current user."
+msgstr "Instal ulang versi {VERSION} untuk pengguna saat ini."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_RUN_AS_ADMIN"
+msgid "You need to run this program as an administrator."
+msgstr "Anda perlu menjalankan program ini sebagai administrator."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_UNINSTALL_HEADER"
+msgid ""
+"$(^NameDA) is installed both for all users and for the current user.\n"
+"Select which installation to remove."
+msgstr ""
+"$(^NameDA) terinstal baik untuk semua pengguna maupun untuk pengguna saat "
+"ini.\\\n"
+"Pilih instalasi mana yang akan dihapus."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:MULTIUSER_UNINSTALL_PAGE_SUBTITLE"
+msgid "Choose for which users to remove $(^NameDA)."
+msgstr "Pilih untuk pengguna mana $(^NameDA) akan dihapus."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_CORE_DESCRIPTION"
+msgid ""
+"These are the basic files needed for ${prodname} to function (required)."
+msgstr ""
+"Ini adalah file dasar yang diperlukan agar ${prodname} berfungsi (diperlukan)"
+"."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_CORE_NAME"
+msgid "Core files (required)"
+msgstr "Berkas inti (diperlukan)"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_DESKTOP_DESCRIPTION"
+msgid "Create a shortcut on the desktop."
+msgstr "Buat pintasan di desktop."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_DESKTOP_NAME"
+msgid "Desktop"
+msgstr "Desktop"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_INTEGRATE_SHRED_DESCRIPTION"
+msgid ""
+"Add an option to delete files from the file context menu in Windows Explorer."
+msgstr ""
+"Tambahkan opsi untuk menghapus file dari menu konteks file di Windows "
+"Explorer."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_INTEGRATE_SHRED_NAME"
+msgid "Integrate Shred"
+msgstr "Integrasikan Shred"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_QUICK_LAUNCH_DESCRIPTION"
+msgid "Create a shortcut on the Quick Launch bar."
+msgstr "Buat pintasan di bilah Quick Launch."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_QUICK_LAUNCH_NAME"
+msgid "Quick Launch"
+msgstr "Quick Launch"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_SHORTCUTS_DESCRIPTION"
+msgid "Create shortcuts to ${prodname}"
+msgstr "Buat pintasan ke ${prodname}"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_SHORTCUTS_NAME"
+msgid "Shortcuts"
+msgstr "Pintasan"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_START_MENU_DESCRIPTION"
+msgid "Create a shortcut in the Start menu."
+msgstr "Buat pintasan di menu Start."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_START_MENU_NAME"
+msgid "Start menu"
+msgstr "Menu Start"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_TRANSLATIONS_DESCRIPTION"
+msgid ""
+"Install language files to use ${prodname} in your preferred local language."
+msgstr ""
+"Instal file bahasa untuk menggunakan ${prodname} dalam bahasa lokal pilihan "
+"Anda."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_TRANSLATIONS_NAME"
+msgid "Translations"
+msgstr "Terjemahan"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_UNINSTALL_DESCRIPTION"
+msgid "Add an uninstall program."
+msgstr "Tambahkan program uninstal."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SECTION_UNINSTALL_NAME"
+msgid "Uninstall"
+msgstr "Copot"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SHORTCUT_DEBUGGING_TERMINAL"
+msgid "${prodname} Debugging Terminal"
+msgstr "Terminal Debugging ${prodname}"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SHORTCUT_NO_UAC"
+msgid "${prodname} (No UAC)."
+msgstr "${prodname} (Tanpa UAC)."
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:SHRED_SHELL_MENU"
+msgid "Shred with ${prodname}"
+msgstr "Hancurkan dengan ${prodname}"
+
+#: windows/NsisInclude/NsisMultiUserLang.nsh
+msgctxt "nsis:UNINSTALL_TEXT"
+msgid ""
+"${prodname} will be uninstalled from the following folder.\n"
+"Click Uninstall to start the uninstallation.\n"
+"WARNING: The uninstaller completely removes the installation directory, "
+"including any files (such as custom cleaners) that you may have added or "
+"changed."
+msgstr ""
+"${prodname} akan dihapus instalasinya dari folder berikut.\\\n"
+"Klik Uninstall untuk memulai penghapusan instalasi.\\\n"
+"PERINGATAN: Uninstaller sepenuhnya menghapus direktori instalasi, termasuk "
+"file apa pun (seperti pembersih khusus) yang mungkin telah Anda tambahkan "
+"atau ubah."
+
+#. TRANSLATORS: Multi-value variables are explained
+#. in the online documentation. Basically, they are like
+#. an environment variable, but each multi-value variable
+#. can have multiple values. They're a way to make CleanerML
+#. files more concise.
+#: ../bleachbit/Action.py
+msgid "Deep scan does not support multi-value variable."
+msgstr "Pemindaian secara mendalam tidak mendukung variabel multinilai."
+
+#. TRANSLATORS: This is a lint-style warning that there seems to be a
+#. mild mistake in the CleanerML file because walk.all is expected to
+#. be used with directories instead of with files. Do not translate
+#. search="walk.all" and path="%s"
+#: ../bleachbit/Action.py
+#, python-format
+msgid "search=\"walk.all\" used with regular file path=\"%s\""
+msgstr "mencari=\"walk.all\" digunakan dengan alamat berkas umum=\"%s\""
+
+#. TRANSLATORS: This is a lint-style warning that the CleanerML file
+#. specified a search for glob, but the path specified didn't have any
+#. wildcard patterns. Therefore, maybe the developer either missed
+#. the wildcard or should search using path="file" which does not
+#. expect or support wildcards in the path.
+#: ../bleachbit/Action.py
+#, python-format
+msgid "path=\"%s\" is not a glob pattern"
+msgstr "alamat=\"%s\" bukanlah pola gumpalan"
+
+#. TRANSLATORS: Parts of this file will be deleted
+#: ../bleachbit/Action.py ../bleachbit/Command.py
+msgid "Clean file"
+msgstr "Bersihkan berkas"
+
+#: ../bleachbit/Action.py
+msgid "Clean cookies"
+msgstr "Bersihkan Kuki"
+
+#. TRANSLATORS: this is the context menu
+#. TRANSLATORS: This is the clean button on the main window.
+#. It makes permanent changes: usually deleting files, sometimes
+#. altering them.
+#: ../bleachbit/Action.py ../bleachbit/GUI.py
+msgid "Clean"
+msgstr "Bersihkan"
+
+#: ../bleachbit/Action.py
+#, python-format
+msgid "Run external command: %s"
+msgstr "Jalankan perintah eksternal: %s"
+
+#: ../bleachbit/Action.py
+msgid "Refresh Windows shell"
+msgstr "Segarkan antarmuka Windows"
+
+#: ../bleachbit/CleanerML.py
+#, python-brace-format
+msgid ""
+"Error in handle_cleaner_option() for cleaner id = {cleaner_id}, option "
+"XML={option_xml}"
+msgstr ""
+"Galat pada handle_cleaner_option() untuk id pembersih = {cleaner_id}, XML "
+"pilihan={option_xml}"
+
+#: ../bleachbit/CleanerML.py
+#, python-format
+msgid "Ignoring cleaner because it is world writable: %s"
+msgstr "Abaikan pembersih karena dapat ditulis: %s"
+
+#: ../bleachbit/CleanerML.py
+#, python-format
+msgid "Error reading cleaner: %s"
+msgstr "Gagal membaca pembersih: %s"
+
+#. TRANSLATORS: desktop entries are .desktop files in Linux that
+#. make up the application menu (the menu that shows Scour,
+#. Firefox, and others.  The .desktop files also associate file
+#. types, so clicking on an .html file in Nautilus brings up
+#. Firefox.
+#. More information:
+#. http://standards.freedesktop.org/menu-spec/latest/index.html#introduction
+#: ../bleachbit/Cleaner.py
+msgid "Broken desktop files"
+msgstr "Berkas desktop yang rusak"
+
+#: ../bleachbit/Cleaner.py
+msgid "Delete broken application menu entries and file associations"
+msgstr ""
+"Hapus entri menu aplikasi yang rusak dan perhubungan-perhubungan berkas"
+
+#. TRANSLATORS: Localizations are files supporting specific
+#. languages, so applications appear in Spanish, etc.
+#: ../bleachbit/Cleaner.py
+msgid "Localizations"
+msgstr "Lokalisasi bahasa"
+
+#: ../bleachbit/Cleaner.py
+msgid "Delete files for unwanted languages"
+msgstr "Hapus berkas bahasa yang tidak diinginkan"
+
+#: ../bleachbit/Cleaner.py
+msgid "Configure this option in the preferences."
+msgstr "Konfigurasikan pilihan ini di preferensi."
+
+#: ../bleachbit/Cleaner.py
+msgid "Rotated logs"
+msgstr "Log-log yang digulir"
+
+#: ../bleachbit/Cleaner.py
+msgid "Delete old system logs"
+msgstr "Hapus log-log sistem lawas"
+
+#: ../bleachbit/Cleaner.py
+msgid "Trash"
+msgstr "Tong sampah"
+
+#: ../bleachbit/Cleaner.py
+msgid "Empty the trash"
+msgstr "Kosongkan tong sampah"
+
+#: ../bleachbit/Cleaner.py ../bleachbit/Worker.py
+msgid "Memory"
+msgstr "Memori"
+
+#. TRANSLATORS: 'free' means 'unallocated'
+#: ../bleachbit/Cleaner.py
+msgid "Wipe the swap and free memory"
+msgstr "Hapus swap dan memori bebas"
+
+#: ../bleachbit/Cleaner.py
+msgid "This option is experimental and may cause system problems."
+msgstr ""
+"Pilihan ini masih dalam tahap uji coba dan dapat menyebabkan sistem "
+"bermasalah."
+
+#. TRANSLATORS: Prefetch is Microsoft Windows jargon.
+#: ../bleachbit/Cleaner.py
+msgid "Prefetch"
+msgstr "Prapungut"
+
+#: ../bleachbit/Cleaner.py
+msgid "Recycle bin"
+msgstr "Tong sampah"
+
+#: ../bleachbit/Cleaner.py
+msgid "Empty the recycle bin"
+msgstr "Kosongkan tong sampah"
+
+#. TRANSLATORS: 'Update' is a noun, and 'Update uninstallers' is an option to delete
+#. the uninstallers for software updates.
+#: ../bleachbit/Cleaner.py
+msgid "Update uninstallers"
+msgstr "Perbarui program penghapus instalasi"
+
+#: ../bleachbit/Cleaner.py
+msgid ""
+"Delete uninstallers for Microsoft updates including hotfixes, service packs, "
+"and Internet Explorer updates"
+msgstr ""
+"Hapus program penghapus untuk pembaruan Microsoft, termasuk hotfixes, "
+"service packs, dan pembaruan Internet Explorer"
+
+#: ../bleachbit/Cleaner.py
+msgid "This option may prevent uninstalling some updates."
+msgstr "Opsi ini dapat mencegah penghapusan sejumlah pembaruan."
+
+#: ../bleachbit/Cleaner.py
+msgid "Clipboard"
+msgstr "Papan klip"
+
+#: ../bleachbit/Cleaner.py
+msgid "The desktop environment's clipboard used for copy and paste operations"
+msgstr ""
+"Papan klip lingkungan desktop yang digunakan untuk menyalin dan menempel"
+
+#. TRANSLATORS: "Custom" is an option allowing the user to specify which
+#. files and folders will be erased.
+#: ../bleachbit/Cleaner.py ../bleachbit/GuiPreferences.py
+msgid "Custom"
+msgstr "Sesuaikan"
+
+#: ../bleachbit/Cleaner.py
+msgid "Delete user-specified files and folders"
+msgstr "Hapus berkas dan folder yang ditentukan pengguna"
+
+#. TRANSLATORS: 'empty' means 'unallocated'
+#: ../bleachbit/Cleaner.py
+msgid "Empty space"
+msgstr "Ruang kosong"
+
+#. TRANSLATORS: 'empty' means 'unallocated'
+#: ../bleachbit/Cleaner.py
+msgid "Wipe empty space to hide deleted files"
+msgstr "Bersihkan ruang kosong untuk menghilangkan file yang telah dihapus"
+
+#: ../bleachbit/Cleaner.py ../bleachbit/GuiPreferences.py
+#: ../bleachbit/Worker.py
+msgid ""
+"Wiping empty space removes traces of files that were deleted without "
+"shredding, but it will not free additional disk space. The process can take "
+"a very long time and may temporarily slow your computer. It is not necessary "
+"if your drive is protected with full-disk encryption. The method works best "
+"on traditional hard drives. On solid-state drives, it is less reliable, and "
+"frequent use contributes to wear."
+msgstr ""
+"Membersihkan ruang kosong akan menghapus jejak file yang dihapus tanpa "
+"pencacahan, tetapi tidak akan menambah ruang kosong pada penyimpanan. Proses "
+"ini dapat memakan waktu sangat lama dan dapat memperlambat komputer Anda "
+"sementara waktu. Hal ini tidak diperlukan jika penyimpanan Anda dilindungi "
+"dengan enkripsi penuh. Metode ini bekerja paling baik pada media penyimpanan "
+"tradisional (seperti HDD). Pada media penyimpanan modern (seperti SSD), "
+"metode ini kurang dapat diandalkan, dan penggunaan yang sering dapat "
+"mempercepat keausan."
+
+#: ../bleachbit/Cleaner.py
+msgid "The system in general"
+msgstr "Sistem secara umum"
+
+#: ../bleachbit/Cleaner.py
+msgid "System"
+msgstr "Sistem"
+
+#. TRANSLATORS: 'Empty' means 'unallocated.'
+#. %s expands to a path such as C:\ or /tmp/
+#: ../bleachbit/Cleaner.py ../bleachbit/CLI.py
+#, python-format
+msgid "Wipe empty space in %s"
+msgstr "Hapus ruang kosong di %s"
+
+#: ../bleachbit/Cleaner.py
+msgid "Loading native cleaners."
+msgstr "Memuat pembersih bawaan."
+
+#: ../bleachbit/Cleaner.py
+msgid "Importing cleaners from Winapp2.ini."
+msgstr "Impor pembersih dari Winapp2.ini."
+
+#: ../bleachbit/Cleaner.py
+#, python-format
+msgid "Wipe empty space %s"
+msgstr "Bersihkan ruang kosong %s"
+
+#: ../bleachbit/CLI.py
+#, python-format
+msgid "not a valid cleaner: %s"
+msgstr "bukan pembersih yang valid: %s"
+
+#: ../bleachbit/CLI.py
+#, python-format
+msgid "Wildcard characters are not allowed in --except: %s"
+msgstr "Karakter wildcard tidak diizinkan dalam --except: %s"
+
+#. TRANSLATORS: This is the command line usage.  Don't translate
+#. %prog, but do translate options, cleaner, and option.
+#. Don't translate and add "usage:" - it gets added by Python.
+#. More information about the command line is here
+#. https://www.bleachbit.org/documentation/command-line
+#: ../bleachbit/CLI.py
+msgid "usage: %prog [options] cleaner.option1 [cleaner.option2 ...]"
+msgstr "penggunaan: %prog [options] cleaner.option1 [cleaner.option2 ...]"
+
+#: ../bleachbit/CLI.py
+msgid "list cleaners"
+msgstr "daftar pembersih"
+
+#: ../bleachbit/CLI.py
+msgid "preview files to be deleted and other changes"
+msgstr "pratinjau berkas-berkas yang akan dihapus beserta perubahan lainnya"
+
+#. TRANSLATORS: predefined cleaners are for applications, such as Firefox and Flash.
+#. This is different than cleaning an arbitrary file, such as a
+#. spreadsheet on the desktop.
+#: ../bleachbit/CLI.py
+msgid "run cleaners to delete files and make other permanent changes"
+msgstr ""
+"jalankan pembersih untuk menghapus berkas dan melakukan perubahan permanen "
+"lainnya"
+
+#: ../bleachbit/CLI.py
+msgid "shred specific files or folders"
+msgstr "sobek berkas atau folder tertentu"
+
+#: ../bleachbit/CLI.py
+msgid "wipe empty space in the given paths"
+msgstr "bersihkan ruang kosong di jalur yang telah ditentukan"
+
+#: ../bleachbit/CLI.py
+msgid "overwrite files to hide contents"
+msgstr "timpa berkas-berkeas ntuk menyembunyikan isi"
+
+#: ../bleachbit/CLI.py
+msgid "launch the graphical interface"
+msgstr "luncurkan antarmuka grafis"
+
+#: ../bleachbit/CLI.py
+msgid "use options set in the graphical interface"
+msgstr "gunakan pilihan ang diatur dalam antarmuka grafis"
+
+#: ../bleachbit/CLI.py
+msgid "enable all options that do not have a warning"
+msgstr "aktifkan semua pilihan yang tidak memiliki peringatan"
+
+#: ../bleachbit/CLI.py
+msgid "exclude cleaner options (can be repeated, comma-separated)"
+msgstr "kecualikan opsi pembersih (dapat diulang, dipisahkan koma)"
+
+#: ../bleachbit/CLI.py
+msgid "set log level to verbose"
+msgstr "atur level log ke verbose"
+
+#: ../bleachbit/CLI.py
+msgid "log debug messages to file"
+msgstr "logkan pesan awakutu je berkas"
+
+#: ../bleachbit/CLI.py
+msgid "show system information"
+msgstr "tampilkan informasi sistem"
+
+#: ../bleachbit/CLI.py
+msgid "output version information and exit"
+msgstr "keluarkan informasi versi, lalu keluar"
+
+#: ../bleachbit/CLI.py
+msgid "do not prompt for administrator privileges"
+msgstr "jangan meminta hak administrator"
+
+#: ../bleachbit/CLI.py
+msgid "update winapp2.ini, if a new version is available"
+msgstr "perbarui winapp2.ini, jika versi baru tersedia"
+
+#: ../bleachbit/CLI.py
+msgid ""
+"Specify only one of these commands: --list-cleaners, --wipe-empty-space, --"
+"preview, --clean, --shred"
+msgstr ""
+"Pilih hanya salah satu dari perintah berikut ini: --list-cleaners, --wipe-"
+"empty-space, --preview, --clean, --shred"
+
+#: ../bleachbit/CLI.py
+msgid "Checking online for updates to winapp2.ini"
+msgstr "Memeriksa winapp2.ini secara daring"
+
+#: ../bleachbit/CLI.py
+msgid "No directories given for --wipe-empty-space"
+msgstr "Tidak ada direktori yang ditentukan untuk opsi --wipe-empty-space"
+
+#: ../bleachbit/CLI.py
+msgid "Wiping empty space can take a long time."
+msgstr "Membersihkan ruang kosong dapat memakan waktu yang lama."
+
+#: ../bleachbit/CLI.py
+msgid "No work to do. Specify options."
+msgstr "Tidak ada perintah yang dilakukan. Tentukan pilihan."
+
+#: ../bleachbit/CLI.py
+msgid "--overwrite is intended only for use with --clean"
+msgstr "--overwrite hanya digunakan bersamaan dengan --clean"
+
+#. TRANSLATORS: This is the label in the log indicating was
+#. skipped because it matches the whitelist
+#: ../bleachbit/Command.py
+msgid "Skip"
+msgstr "Lewati"
+
+#. TRANSLATORS: This is the label in the log indicating will be
+#. deleted (for previews) or was actually deleted
+#: ../bleachbit/Command.py
+msgid "Delete"
+msgstr "Hapus"
+
+#: ../bleachbit/Command.py
+msgid ""
+"At least one file was locked by another process, so its contents could not "
+"be overwritten. It will be marked for deletion upon system reboot."
+msgstr ""
+"Setidaknya satu berkas terkunci oleh proses lain, sehingga isinya tidak "
+"dapat ditimpa. Berkas tersebut akan ditandai agar dihapus saat sistem "
+"memulai ulang."
+
+#. TRANSLATORS: The file will be deleted when the
+#. system reboots
+#: ../bleachbit/Command.py
+msgid "Mark for deletion"
+msgstr "Tandai agar dihapus"
+
+#. TRANSLATORS: The file will be truncated to 0 bytes in length
+#: ../bleachbit/Command.py
+msgid "Truncate"
+msgstr "Potong"
+
+#: ../bleachbit/Command.py
+msgid "Delete registry key"
+msgstr "Hapus kunci registri"
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid "Directory is not empty: %s"
+msgstr "Direktori tidak kosong: %s"
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid "Skipping mount point: %s"
+msgstr "Melewati mount point: %s"
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid "Device or resource is busy: %s"
+msgstr "Perangkat atau sumber daya sibuk: %s"
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid "Special file type cannot be deleted: %s"
+msgstr "Berkas jenis khusus tidak dapat dihapus: %s"
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid ""
+"The environment variable TMP refers to a directory that does not exist: %s"
+msgstr "Variabel lingkungan TMP merujuk ke direktori yang tidak ada: %s"
+
+#: ../bleachbit/FileUtilities.py
+msgid ""
+"There was at least one file on a file system that does not support advanced "
+"overwriting."
+msgstr ""
+"Setidaknya ada satu berkas dalam sebuah sistem berkas yang tidak mendukung "
+"penimpaan berkas tingkat lanjut."
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid "Path to wipe must be an existing directory: %s"
+msgstr "Alamat yang hendak disapu harus merupakan direktori yang sudah ada: %s"
+
+#: ../bleachbit/FileUtilities.py
+msgid "Creating new, temporary file for wiping free space."
+msgstr "Membuat berkas sementara yang baru untuk menyapu ruang kosong."
+
+#: ../bleachbit/FileUtilities.py
+#, python-format
+msgid "Error #%d when flushing the file buffer."
+msgstr "Kesalahan #%d saat membersihkan buffer berkas."
+
+#: ../bleachbit/FileUtilities.py
+msgid ""
+"Wrote {files:,} files and {bytes:,} bytes in {seconds:,} seconds at "
+"{rate:.2f} MB/s"
+msgstr ""
+"Tertulis {files:,} berkas dan {bytes:,} bita dalam {seconds:,} detik pada "
+"{rate:.2f} MB/s"
+
+#: ../bleachbit/FileUtilities.py
+msgid "{bytes:,} bytes and {inodes:,} inodes available to non-super-user"
+msgstr ""
+"{bytes:,} byte dan {inodes:,} inode yang tersedia untuk pengguna non-"
+"superuser"
+
+#: ../bleachbit/FileUtilities.py
+msgid "{bytes:,} bytes and {inodes:,} inodes available to super-user"
+msgstr "{bytes:,} byte dan {inodes:,} inode yang tersedia untuk pengguna super"
+
+#: ../bleachbit/FileUtilities.py
+msgid "Handled unknown error #0 while truncating file."
+msgstr "Menangani galat yang tak diketahui #0 saat memotong berkas."
+
+#: ../bleachbit/GuiBasic.py ../bleachbit/GuiCookie.py
+msgid "_Cancel"
+msgstr "_Batalkan"
+
+#: ../bleachbit/GuiBasic.py
+msgid "_Open"
+msgstr "_Buka"
+
+#: ../bleachbit/GuiBasic.py ../bleachbit/GUI.py
+msgid "_Delete"
+msgstr "_Hapus"
+
+#: ../bleachbit/GuiBasic.py
+msgid "Delete confirmation"
+msgstr "Hapus konfirmasi"
+
+#: ../bleachbit/GuiBasic.py
+msgid ""
+"This function deletes all Scour settings and then quits the application. "
+"Use this to hide your use of Scour or to reset its settings. The next "
+"time you start Scour, the settings will initialize to default values."
+msgstr ""
+"Fungsi ini menghapus semua pengaturan Scour dan kemudian menutup "
+"aplikasi. Gunakan fungsi ini untuk menyembunyikan penggunaan Scour Anda "
+"atau untuk mereset pengaturannya. Saat Anda memulai Scour berikutnya, "
+"pengaturan akan diatur ulang ke nilai default."
+
+#: ../bleachbit/GuiBasic.py
+msgid ""
+"Are you sure you want to permanently delete files according to the selected "
+"operations?  The actual files that will be deleted may have changed since "
+"you ran the preview."
+msgstr ""
+"Anda yakin ingin menghapus berkas-berkas secara permanen sesuai dengan "
+"operasi yang dipilih?    Berkas yang hendak dihapus mungkin telah berubah "
+"sebab Anda sudah membuka pratinjau."
+
+#: ../bleachbit/GuiBasic.py
+msgid "Are you sure you want to permanently delete these files?"
+msgstr "Anda yakin ingin menghapusberkas-berkas ini secara permanen?"
+
+#: ../bleachbit/GuiBasic.py ../bleachbit/GuiPreferences.py
+msgid "Confirm before delete"
+msgstr "Konfirmasikan sebelum menghapus"
+
+#: ../bleachbit/GuiBasic.py
+#, python-format
+msgid "Enable %(option)s"
+msgstr "Aktifkan %(option)s"
+
+#: ../bleachbit/GuiBasic.py
+#, python-format
+msgid "Remember my choice for %(option)s"
+msgstr "Ingat pilihan saya untuk %(option)s"
+
+#: ../bleachbit/GuiBasic.py
+msgid "_Enable anyway"
+msgstr "_Tetap aktifkan"
+
+#: ../bleachbit/GuiBasic.py
+#, python-format
+msgid ""
+"Because you are running as root, please manually open this link in a web "
+"browser:\n"
+"%s"
+msgstr ""
+"Karena Anda sedang menjalankan program sebagai root, mohon untuk membuka "
+"tautan ini secara manual pada peramban web:\n"
+"%s"
+
+#. TRANSLATORS: %s expands to www.bleachbit.org or similar
+#: ../bleachbit/GuiBasic.py
+#, python-format
+msgid "Open web browser to %s?"
+msgstr "Buka %s di peramban web?"
+
+#: ../bleachbit/GuiBasic.py ../bleachbit/GUI.py
+msgid "Confirm"
+msgstr "Konfirmasikan"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Deleting files"
+msgstr "Menghapus berkas"
+
+#. TRANSLATORS: Scour creates digital chaff like that is like the
+#. physical chaff airplanes use to protect themselves from radar-guided
+#. missiles. For more explanation, see the online documentation.
+#: ../bleachbit/GuiChaff.py
+msgid "Make chaff"
+msgstr "Membuat sekam digital"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Make randomly-generated messages inspired by documents."
+msgstr "Buat pesan secara acak berdasarkan dokumen yang sudah ada."
+
+#. TRANSLATORS: Inspiration is a choice of documents from which random
+#. text will be generated.
+#: ../bleachbit/GuiChaff.py
+msgid "Inspiration"
+msgstr "Ilhamkan"
+
+#: ../bleachbit/GuiChaff.py
+msgid "2600 Magazine"
+msgstr "2600 Majalah"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Hillary Clinton's emails"
+msgstr "Surel Hillary Clinton"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Number of files"
+msgstr "Jumlah berkas"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Select destination folder"
+msgstr "Pilih folder tujuan"
+
+#: ../bleachbit/GuiChaff.py
+msgid "When finished"
+msgstr "Saat selesai"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Delete without shredding"
+msgstr "Hapus tanpa menyobek berkas"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Do not delete"
+msgstr "Jangan hapus"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Make files"
+msgstr "Membuat berkas"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Download data needed for chaff generator?"
+msgstr "Unduh data yang diperlukan pembuat sekam digital?"
+
+#: ../bleachbit/GuiChaff.py
+msgid "Generating files"
+msgstr "Membuat berkas"
+
+#: ../bleachbit/GuiCookie.py
+msgid "Manage cookies to keep"
+msgstr "Kelola kuki untuk disimpan"
+
+#: ../bleachbit/GuiCookie.py
+msgid "Select the cookies to keep when cleaning cookies across browsers."
+msgstr ""
+"Pilih kuki yang ingin Anda simpan saat membersihkan kuki di berbagai browser."
+
+#: ../bleachbit/GuiCookie.py
+msgid "Search:"
+msgstr "Cari:"
+
+#: ../bleachbit/GuiCookie.py
+msgid "Filter cookies..."
+msgstr "Saring kuki..."
+
+#: ../bleachbit/GuiCookie.py
+msgid "Show Selected"
+msgstr "Tampilkan yang Terpilih"
+
+#: ../bleachbit/GuiCookie.py
+msgid "Only show cookies that are currently selected"
+msgstr "Hanya tampilkan kuki yang saat ini dipilih"
+
+#: ../bleachbit/GuiCookie.py
+msgid "Host"
+msgstr "Host"
+
+#: ../bleachbit/GuiCookie.py
+msgid "Select All"
+msgstr "Pilih Semua"
+
+#: ../bleachbit/GuiCookie.py
+msgid "Deselect All"
+msgstr "Batal Memilih Semua"
+
+#: ../bleachbit/GuiCookie.py
+msgid "Keep Selected"
+msgstr "Pertahankan Pilihan"
+
+#: ../bleachbit/GuiPreferences.py ../share/app-menu.ui
+msgid "Preferences"
+msgstr "Preferensi"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "General"
+msgstr "Umum"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Drives"
+msgstr "Penyimpanan"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Languages"
+msgstr "Bahasa"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Keep list"
+msgstr "Pertahankan daftar"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Warning confirmations reset."
+msgstr "Konfirmasi peringatan direset."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Check periodically for software updates via the Internet"
+msgstr "Periksa perangkat lunak secara berkala melalui Internet"
+
+#: ../bleachbit/GuiPreferences.py
+msgid ""
+"If an update is found, you will be given the option to view information "
+"about it.  Then, you may manually download and install the update."
+msgstr ""
+"Jika ada pemutakhiran yang ditemukan, Anda akan diberikan pilihan ntuk "
+"melihat informasi tentang pemutakhiran ini.   Kemudian, Anda dapat mengunduh "
+"dan menginstal pemutakhiran secara manual."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Check for new beta releases"
+msgstr "Periksa perilisan perangkat lunak versi-beta baru"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Download and update cleaners from community (winapp2.ini)"
+msgstr "Unduh dan mutakhirkan pembersih dari komunitas (winapp2.ini)"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Auto-detect language"
+msgstr "Deteksi bahasa secara otomatis"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Automatically detect the system language"
+msgstr "Deteksi secara otomatis bahasa sistem"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Language:"
+msgstr "Bahasa:"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Restart Scour for full effect."
+msgstr "Mulai ulang Scour untuk hasil yang optimal."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Hide irrelevant cleaners"
+msgstr "Sembunyikan pembersih yang takrelevan"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Overwrite contents of files to prevent recovery"
+msgstr "Timpa isi berkas guna mencegah pemulihan"
+
+#: ../bleachbit/GuiPreferences.py
+msgid ""
+"Overwriting is ineffective on some file systems and with certain Scour "
+"operations.  Overwriting is significantly slower."
+msgstr ""
+"Penimpaan tidak efektif pada beberapa sistem berkas dan dengan operasi "
+"Scour tertentu.  Penimpaan jauh lebih lambat."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Exit after cleaning"
+msgstr "Keluar setelah pembersihan"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Reset warning confirmations"
+msgstr "Reset konfirmasi peringatan"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Use IEC sizes (1 KiB = 1024 bytes) instead of SI (1 kB = 1000 bytes)"
+msgstr "Gunakan ukuran IEC (1 KiB = 1024 bita) bukan SI (1 kB = 1000 bita)"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Remember window geometry"
+msgstr "Ingat-ingat geometri jendela"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Show debug messages"
+msgstr "Tampilkan pesan awakutu"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Add the shred context menu to KDE Plasma"
+msgstr "Tambahkan menu-konteks sobek (ke KDE Plasma)"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Dark mode"
+msgstr "Mode gelap"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Windows 10 theme"
+msgstr "Tema Windows 10"
+
+#: ../bleachbit/GuiPreferences.py ../bleachbit/GUI.py
+msgid "Choose a folder"
+msgstr "Pilih folder"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Choose a writable folder for each drive for which to wipe empty space."
+msgstr ""
+"Pilih folder yang dapat ditulis untuk setiap penyimpanan yang akan "
+"dibersihkan ruang kosongnya."
+
+#. TRANSLATORS: In the preferences dialog, this button adds a path to
+#. the list of paths
+#: ../bleachbit/GuiPreferences.py
+msgctxt "button"
+msgid "Add"
+msgstr "Tambah"
+
+#. TRANSLATORS: In the preferences dialog, this button removes a path
+#. from the list of paths
+#: ../bleachbit/GuiPreferences.py
+msgctxt "button"
+msgid "Remove"
+msgstr "Hapus"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "All languages will be deleted except those checked."
+msgstr "Semua bahasa akan dihapus kecuali yang dicentang."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Preserve"
+msgstr "Pertahankan"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Code"
+msgstr "Kode"
+
+#: ../bleachbit/GuiPreferences.py ../bleachbit/GUI.py
+msgid "Name"
+msgstr "Nama"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "This path already exists in the keep list."
+msgstr "Jalur ini telah ada dalam daftar simpan."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "This path already exists in the custom list."
+msgstr "Jalur ini sudah ada dalam daftar kustom."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Protected Path"
+msgstr "Jalur Dilindungi"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "File"
+msgstr "Berkas"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Folder"
+msgstr "Folde"
+
+#. TRANSLATORS: %s is a file or folder path that was just added
+#: ../bleachbit/GuiPreferences.py
+#, python-format
+msgid "Added: %s"
+msgstr "Ditambahkan: %s"
+
+#. TRANSLATORS: %s is a file or folder path that was just removed
+#: ../bleachbit/GuiPreferences.py
+#, python-format
+msgid "Removed: %s"
+msgstr "Dihapus: %s"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Manage cookies to keep..."
+msgstr "Kelola kuki untuk disimpan..."
+
+#. TRANSLATORS: "Paths" is used generically to refer to both files
+#. and folders
+#: ../bleachbit/GuiPreferences.py
+msgid "These paths will not be deleted or modified."
+msgstr "Lokasi ini tidak akan dihapus atau diubah."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "These locations can be selected for deletion."
+msgstr "Lokasi ini dapat dipilih untuk dihapus."
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Type"
+msgstr "Jenis"
+
+#. TRANSLATORS: In the tree view "Path" is used generically to refer to a
+#. file, a folder, or a pattern describing either
+#: ../bleachbit/GuiPreferences.py
+msgid "Path"
+msgstr "Lokasi"
+
+#: ../bleachbit/GuiPreferences.py
+msgid "Choose a file"
+msgstr "Pilih berkas"
+
+#: ../bleachbit/GuiPreferences.py
+msgctxt "button"
+msgid "Add file"
+msgstr "Tambah berkas"
+
+#: ../bleachbit/GuiPreferences.py
+msgctxt "button"
+msgid "Add folder"
+msgstr "Tambah folder"
+
+#: ../bleachbit/GUI.py
+msgid "Choose files to shred"
+msgstr "Pilih berkas-berkas yang akan disobek"
+
+#: ../bleachbit/GUI.py
+msgid "Choose folder to shred"
+msgstr "Pilih folder yang akan disobek"
+
+#: ../bleachbit/GUI.py
+msgid "No paths found in clipboard."
+msgstr "Tidak ada alamat di papan klip."
+
+#: ../bleachbit/GUI.py
+msgid "_OK"
+msgstr "_Oke"
+
+#: ../bleachbit/GUI.py
+msgid "Program to clean unnecessary files"
+msgstr "Program untuk membersihkan berkas yang takperlu"
+
+#: ../bleachbit/GUI.py
+msgid ""
+"GNU General Public License version 3 or later.\n"
+"See https://www.gnu.org/licenses/gpl-3.0.txt"
+msgstr ""
+"GNU General Public License versi 3 atau yang lebih baru.\n"
+"Lihat https://www.gnu.org/licenses/gpl-3.0.txt"
+
+#. TRANSLATORS: Maintain the names of translators here.
+#. Launchpad does this automatically for translations
+#. typed in Launchpad. This is a special string shown
+#. in the 'About' box.
+#: ../bleachbit/GUI.py
+msgid "translator-credits"
+msgstr "Arif Budiman <arifpedia@gmail.com>"
+
+#: ../bleachbit/GUI.py
+msgid "System information"
+msgstr "Informasi sistem"
+
+#: ../bleachbit/GUI.py
+msgid "Active"
+msgstr "Aktif"
+
+#. TRANSLATORS: Size is the label for the column that shows how
+#. much space an option would clean or did clean
+#: ../bleachbit/GUI.py
+msgid "Size"
+msgstr "Ukuran"
+
+#. TRANSLATORS: %(cleaner) may be Firefox, System, etc.
+#. %(option) may be cache, logs, cookies, etc.
+#: ../bleachbit/GUI.py
+#, python-format
+msgid "%(cleaner)s - %(option)s"
+msgstr "%(cleaner)s - %(option)s"
+
+#: ../bleachbit/GUI.py
+#, python-format
+msgid "Resetting the configuration file because it is corrupt: %s"
+msgstr "Mengatur ulang berkas konfigurasi karena rusak: %s"
+
+#: ../bleachbit/GUI.py
+msgid "You must select an operation"
+msgstr "Anda harus memilih operasi"
+
+#: ../bleachbit/GUI.py
+msgid "Done."
+msgstr "Selesai."
+
+#: ../bleachbit/GUI.py
+msgid ""
+"Access the application menu by clicking the hamburger icon on the title bar."
+msgstr "Akses menu aplikasi dengan mengeklik ikon hamburger pada bilah judul."
+
+#: ../bleachbit/GUI.py
+msgid "Access the application menu by clicking the logo on the title bar."
+msgstr "Akses menu aplikasi dengan mengeklik logo pada bilah judul."
+
+#: ../bleachbit/GUI.py
+msgid ""
+"You are running Scour with administrative privileges for cleaning shared "
+"parts of the system, and references to the user profile folder will clean "
+"only the root account."
+msgstr ""
+"Anda sedang menjalankan Scour dengan hak administrator untuk "
+"membersihkan bagian sistem yang dipakai bersama. Acuan ke folder profil "
+"pengguna hanya akan membersihkan akun root."
+
+#: ../bleachbit/GUI.py
+msgid ""
+"Run Scour with administrator privileges to improve the accuracy of "
+"overwriting the contents of files."
+msgstr ""
+"Jalankan Scour dengan hak administrator untuk meningkatkan keakuratan "
+"menimpa isi berkas."
+
+#: ../bleachbit/GUI.py
+msgid ""
+"You elevated privileges using a different account to clean shared parts of "
+"the system. User-specific paths will refer to the administrator account, so "
+"to clean your profile, run Scour again as a standard user."
+msgstr ""
+"Anda telah memberikan hak akses tingkat tinggi melalui akun yang berbeda "
+"untuk membersihkan bagian-bagian sistem yang dibagikan. Jalur khusus "
+"pengguna akan merujuk ke akun administrator, jadi untuk membersihkan profil "
+"Anda, jalankan Scour lagi sebagai pengguna standar."
+
+#: ../bleachbit/GUI.py
+msgid ""
+"There is no official version of Scour on the Microsoft Store. Get the "
+"genuine version at https://www.bleachbit.org where it is always free of "
+"charge."
+msgstr ""
+"Tidak ada versi resmi Scour di Microsoft Store. Dapatkan versi aslinya "
+"di https://www.bleachbit.org yang selalu gratis."
+
+#. TRANSLATORS: this is the context menu
+#. TRANSLATORS: This is the preview button on the main window.  It
+#. previews changes.
+#: ../bleachbit/GUI.py
+msgid "Preview"
+msgstr "Pratinjau"
+
+#. TRANSLATORS: this is the context menu
+#: ../bleachbit/GUI.py
+msgid "Manage Cookies"
+msgstr "Kelola Kuki"
+
+#: ../bleachbit/GUI.py
+msgid "Preview files in the selected operations (without deleting any files)"
+msgstr ""
+"Pratinjau berkas-berkas pada operasi yang dipilih (tanpa menghapus berkas-"
+"berkas apa pun)"
+
+#: ../bleachbit/GUI.py
+msgid "Clean files in the selected operations"
+msgstr "Bersihkan berkas dalam operasi yang dipilih"
+
+#: ../bleachbit/GUI.py
+msgid "Abort"
+msgstr "Batalkan"
+
+#: ../bleachbit/GUI.py
+msgid "Abort the preview or cleaning process"
+msgstr "Batalkan proses pratinjau atau pembersihan"
+
+#. TRANSLATORS: Button in headerbar to update the application
+#: ../bleachbit/GUI.py
+msgid "Update"
+msgstr "Pembaruan"
+
+#: ../bleachbit/GUI.py
+msgid "Update Scour to the latest version"
+msgstr "Perbarui Scour ke versi terbaru"
+
+#: ../bleachbit/GUI.py
+msgid "Press F11 to exit fullscreen mode."
+msgstr "Tekan F11 untuk keluar dari mode layar penuh."
+
+#. TRANSLATORS: This message is shown when orphaned temporary files
+#. from an interrupted disk wipe operation are detected.
+#: ../bleachbit/GUI.py
+msgid ""
+"Scour detected leftover files from an interrupted disk wipe operation. "
+"Would you like to preview them with an option to delete them?"
+msgstr ""
+"Scour mendeteksi file sisa dari proses pembersihan penyimpanan yang "
+"terputus. Apakah Anda ingin melihat pratinjau file-file tersebut dengan opsi "
+"untuk menghapusnya?"
+
+#: ../bleachbit/GUI.py
+msgid "Error when checking for updates: "
+msgstr "Terdapat galat saat memeriksa pemutakhiran: "
+
+#: ../bleachbit/Memory.py
+msgid ""
+"The command 'swapoff -s' failed, so falling back to /proc/swaps for swap "
+"information."
+msgstr ""
+"Perintah 'swapoff -s' telah gagal, kembali ke /proc/swaps untuk informasi "
+"tukar."
+
+#: ../bleachbit/Memory.py
+msgid "Disabling swap."
+msgstr "Matikan tukar."
+
+#: ../bleachbit/Memory.py
+msgid "Re-enabling swap."
+msgstr "Aktifkan kembali tukar."
+
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Setting nice value %d for this process."
+msgstr "Menetapkan nilai nice %d pada pemrosesesan ini."
+
+#: ../bleachbit/Memory.py
+#, python-brace-format
+msgid "Dropping privileges of process ID {pid} to user ID {uid}."
+msgstr "Memberikan hak akses dari ID proses {pid} kepada ID pengguna {uid}."
+
+#. TRANSLATORS: The variable is a quantity like 5kB
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Allocating and wiping %s of memory."
+msgstr "Mengalokasikan dan menyapu %s dari memori."
+
+#. TRANSLATORS: The variable is a quantity like 5kB
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Freeing %s of memory."
+msgstr "Membebaskan sebanyak %s memori."
+
+#: ../bleachbit/Memory.py
+#, python-brace-format
+msgid "Found UUID for swap file {device} is {uuid}."
+msgstr "UUID berkas tukar yang ditemukan pada {device} adalah {uuid}."
+
+#. TRANSLATORS: The variable is a quantity like 5kB
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Physical free memory is %s."
+msgstr "Memori fisik yang kosong adalah %s."
+
+#. TRANSLATORS: The variable is a device like /dev/sda2
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Wiping the swap device %s."
+msgstr "Menyapu perangkat tukar %s."
+
+#. TRANSLATORS: The variable is a device like /dev/sda2
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Reinitializing the swap device %s."
+msgstr "Menginisialisasi ulang perangkat tukar %s."
+
+#. TRANSLATORS: The variable is a device like /dev/sda2
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "Detected these swap devices: %s"
+msgstr "Perangkat-perangkat tukar berikut terdeteksi: %s"
+
+#. TRANSLATORS: This is a debugging message that the parent process is waiting for the child process.
+#: ../bleachbit/Memory.py
+#, python-brace-format
+msgid ""
+"The function wipe_memory() with process ID {pid} is waiting for child "
+"process ID {cid}."
+msgstr ""
+"Fungsi wipe_memory() dengan ID proses induk {pid} sedang menunggu ID proses "
+"anakan{cid}."
+
+#: ../bleachbit/Memory.py
+#, python-format
+msgid "The child memory-wiping process returned code %d."
+msgstr "Proses penyapuan-memori anakan mengembalikan kode %d."
+
+#: ../bleachbit/Network.py
+#, python-format
+msgid "Downloading URL failed: %s"
+msgstr "Gagal mengunduh URL: %s"
+
+#: ../bleachbit/Options.py
+#, python-format
+msgid "Disk was full when writing configuration to file: %s"
+msgstr "Disk penuh saat menulis konfigurasi ke berkas: %s"
+
+#: ../bleachbit/Options.py
+#, python-format
+msgid "Permission denied when writing configuration to file: %s"
+msgstr "Izin ditolak saat menulis konfigurasi ke berkas: %s"
+
+#: ../bleachbit/Options.py
+#, python-format
+msgid "Error checking whether path exists: %s"
+msgstr "Terdapat galat saat memeriksa apakah ada jalur: %s"
+
+#: ../bleachbit/Options.py
+#, python-format
+msgid "Automatically preserving language %s."
+msgstr "Secara otomatis mempertahankan bahasa %s."
+
+#: ../bleachbit/Options.py
+msgid "Error when setting the default drives to shred."
+msgstr "Terdapat galat saat mengatur drive bawaan untuk disobek."
+
+#. TRANSLATORS: Warning shown when user tries to add a protected path.
+#. %(path)s is the path, %(files)d is number of files, %(size)s is human-readable size
+#: ../bleachbit/ProtectedPath.py
+#, python-format
+msgid ""
+"Warning: '%(path)s' may contain important files.\n"
+"\n"
+"Impact: %(files)d file(s), %(size)s\n"
+"\n"
+"Are you sure you want to add this path?"
+msgstr ""
+"Peringatan: '%(path)s' mungkin berisi file penting.\n"
+"\n"
+"Dampak: %(files)d file, %(size)s\n"
+"\n"
+"Apakah Anda yakin ingin menambahkan jalur ini?"
+
+#. TRANSLATORS: Warning shown when user tries to add a protected path (no files found)
+#: ../bleachbit/ProtectedPath.py
+#, python-format
+msgid ""
+"Warning: '%(path)s' may contain important files.\n"
+"\n"
+"Are you sure you want to add this path?"
+msgstr ""
+"Peringatan: '%(path)s' mungkin berisi file penting.\n"
+"\n"
+"Apakah Anda yakin ingin menambahkan jalur ini?"
+
+#: ../bleachbit/RecognizeCleanerML.py
+msgid "Security warning"
+msgstr "Peringatan keamanan"
+
+#: ../bleachbit/RecognizeCleanerML.py
+msgid ""
+"These cleaner definitions are new or have changed. Malicious definitions can "
+"damage your system. If you do not trust these changes, delete the files or "
+"quit."
+msgstr ""
+"Batasan-batasan pembersih telah diperbarui baru atau telah diubah. Batasan "
+"yang membahayakan dapat merusak sistem Anda. Jika Anda tidak mempercayai "
+"perubahan-perubahan ini, hapus berkas atau keluar."
+
+#: ../bleachbit/RecognizeCleanerML.py
+msgctxt "column_label"
+msgid "Delete"
+msgstr "Hapus"
+
+#: ../bleachbit/RecognizeCleanerML.py
+msgctxt "column_label"
+msgid "Filename"
+msgstr "Nama berkas"
+
+#: ../bleachbit/Unix.py
+#, python-format
+msgid "Executable not found: %s"
+msgstr "Program tidak ditemukan: %s"
+
+#. TRANSLATORS: %s expands to a name such as 'Firefox' or 'System'.
+#: ../bleachbit/Unix.py ../bleachbit/Worker.py
+#, python-format
+msgid ""
+"%s cannot be cleaned because it is currently running.  Close it, and try "
+"again."
+msgstr ""
+"%s tidak dapat dibersihkan karena saat ini sistem sedang berjalan.  Tutup "
+"dan coba lagi."
+
+#: ../bleachbit/Update.py
+msgid "New winapp2.ini was downloaded."
+msgstr "Berkas winapp2.ini baru telah diunduh."
+
+#: ../bleachbit/Update.py
+msgid "Update BleachBit"
+msgstr "Mutakhirkan BleachBit"
+
+#: ../bleachbit/Update.py
+msgid "A new version is available."
+msgstr "Ada versi terbaru yang tersedia."
+
+#. TRANSLATORS: %s expands to version such as '4.6.0'
+#: ../bleachbit/Update.py
+#, python-format
+msgid "Update to version %s"
+msgstr "Mutakhirkan ke versi %s"
+
+#: ../bleachbit/Update.py
+msgid ""
+"Error when opening a network connection to check for updates. Please verify "
+"the network is working and that a firewall is not blocking this application. "
+"Error message: {}"
+msgstr ""
+"Terdapat galat saat membuka sambungan jaringan untuk memeriksa pemutakhiran. "
+"Silakan verifikasikan bahwa jaringan dapat bekerja dan firewall tidam sedang "
+"memblokir aplikasi ini. Pesat galat: {}"
+
+#. TRANSLATORS: This is cleaner name for cleaners imported from winapp2.ini
+#: ../bleachbit/Winapp.py
+msgid "Applications"
+msgstr "Aplikasi"
+
+#. TRANSLATORS: This is cleaner name for cleaners imported from winapp2.ini
+#: ../bleachbit/Winapp.py
+msgid "Internet"
+msgstr "Internet"
+
+#. TRANSLATORS: This is cleaner name for cleaners imported from winapp2.ini
+#: ../bleachbit/Winapp.py
+msgid "Multimedia"
+msgstr "Multimedia"
+
+#. TRANSLATORS: This is cleaner name for cleaners imported from winapp2.ini
+#: ../bleachbit/Winapp.py
+msgid "Utilities"
+msgstr "Peralatan"
+
+#: ../bleachbit/Winapp.py
+msgid "Games"
+msgstr "Permainan"
+
+#: ../bleachbit/Winapp.py
+msgid "Imported from winapp2.ini"
+msgstr "Diimpor dari winapp2.ini"
+
+#: ../bleachbit/Windows.py
+msgid "Administrator privileges are required to clean Windows Updates"
+msgstr "Hak administrator diperlukan untuk membersihkan Pembaruan Windows"
+
+#: ../bleachbit/Windows.py
+msgid "Scour is starting...\n"
+msgstr "Sedang memulai BleachBit...\n"
+
+#. TRANSLATORS: This indicates an error.  The special keyword
+#. %(operation)s will be replaced by 'firefox' or 'opera' or
+#. some other cleaner ID.  The special keyword %(msg)s will be
+#. replaced by a message such as 'Permission denied.'
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Exception while running operation '%(operation)s': '%(msg)s'"
+msgstr "Pengecualian selagi menjalankan operasi '%(operation)s': '%(msg)s'"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "File not found: %s"
+msgstr "Berkas tidak ditemukan: %s"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Access denied when flagging file for later delete: %s"
+msgstr "Akses ditolak saat menandai berkas untuk dihapus nanti: %s"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Access denied when deleting registry value: %s"
+msgstr "Akses ditolak saat menghapus nilai registri: %s"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Access denied when deleting registry key: %s"
+msgstr "Akses ditolak saat menghapus kunci registri: %s"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Access denied: %s"
+msgstr "Akses ditolak: %s"
+
+#: ../bleachbit/Worker.py
+#, python-brace-format
+msgid "Error: {operation_option}: {command}"
+msgstr "Galat: {operation_option}: {command}"
+
+#. TRANSLATORS: 'empty' means 'unallocated'
+#: ../bleachbit/Worker.py
+msgid "Please wait. Wiping empty space."
+msgstr "Harap tunggu. Membersihkan ruang kosong."
+
+#: ../bleachbit/Worker.py
+msgid "To stop this process, press the abort button on the toolbar and wait."
+msgstr ""
+"Untuk menghentikan proses ini, tekan tombol batal di bilah alat dan tunggu."
+
+#: ../bleachbit/Worker.py
+msgid ""
+"If the application is force closed before the process is complete, large "
+"files may remain on the disk, and they may use all available space. To "
+"remove them, start Scour again."
+msgstr ""
+"Jika aplikasi ditutup paksa sebelum proses selesai, berkas-berkas besar "
+"mungkin tetap tersimpan di penyimpanan, dan berpotensi menghabiskan seluruh "
+"ruang yang tersedia. Untuk menghapusnya, jalankan kembali BleachBit."
+
+#. TRANSLATORS: %s is replaced with Firefox, System, etc.
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Please wait.  Cleaning %s."
+msgstr "Silakan tunggu.  Sedang membersikan %s."
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "About %d minute remaining."
+msgid_plural "About %d minutes remaining."
+msgstr[0] "Sekitar %d menit yang tersisa."
+
+#. TRANSLATORS: This refers to disk space that was
+#. really recovered (in other words, not a preview)
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Disk space recovered: %s"
+msgstr "Ruang diska yang sudah dipulihkan sebanyak: %s"
+
+#. TRANSLATORS: This refers to a preview (no real
+#. changes were made yet)
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Disk space to be recovered: %s"
+msgstr "Ruang disk yang akan dipulihkan sebanyak: %s"
+
+#. TRANSLATORS: This refers to the number of files really
+#. deleted (in other words, not a preview).
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Files deleted: %d"
+msgstr "Berkas-berkas yang sudah dihapus sebanyak: %d"
+
+#. TRANSLATORS: This refers to the number of files that
+#. would be deleted (in other words, simply a preview).
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Files to be deleted: %d"
+msgstr "Berkas-berkas yang akan dihapus sebanyak: %d"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Special operations: %d"
+msgstr "Operasi khusus: %d"
+
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Errors: %d"
+msgstr "Galat: %d"
+
+#. TRANSLATORS: The "deep scan" feature searches over broad
+#. areas of the file system such as the user's whole home directory
+#. or all the system executables.
+#: ../bleachbit/Worker.py
+msgid "Please wait.  Running deep scan."
+msgstr "Silahkan tunggu.  Sedang menjalankan pemindaian secara mendalam."
+
+#. TRANSLATORS: %s is replaced with Firefox, System, etc.
+#: ../bleachbit/Worker.py
+#, python-format
+msgid "Please wait.  Previewing %s."
+msgstr "Silahkan tunggu.  Sedang membuka pratinjau %s."
+
+#: ../share/app-menu.ui
+msgid "_Shred Files"
+msgstr "_Sobek Berkas"
+
+#: ../share/app-menu.ui
+msgid "Sh_red Folders"
+msgstr "Folder Tersobek"
+
+#: ../share/app-menu.ui
+msgid "Shred Paths from Clipboard"
+msgstr "Lenyapkan alamat dari Papan Klip"
+
+#: ../share/app-menu.ui
+msgid "_Wipe Empty Space"
+msgstr "_Bersihkan Ruang Kosong"
+
+#: ../share/app-menu.ui
+msgid "_Make Chaff"
+msgstr "_Membuat Sekam Digital"
+
+#: ../share/app-menu.ui
+msgid "S_hred Settings and Quit"
+msgstr "Pengaturan S_hred dan Keluar"
+
+#: ../share/app-menu.ui
+msgid "S_ystem Information"
+msgstr "Informasi S_istem"
+
+#: ../share/app-menu.ui
+msgid "_Help"
+msgstr "_Bantuan"
+
+#: ../share/app-menu.ui
+msgid "_About Scour"
+msgstr "_Tentang BleachBit"
+
+#~ msgctxt "nsis:SECTION_TRANSLATIONS_DESCRIPTION"
+#~ msgid ""
+#~ "Use ${prodname} in your preferred local system language, install the "
+#~ "needed language files."
+#~ msgstr ""
+#~ "Gunakan ${prodname} dalam bahasa sistem lokal pilihan Anda, instal file "
+#~ "bahasa yang diperlukan."
+
+#, fuzzy, python-format
+#~| msgid "not a valid cleaner: %s"
+#~ msgid "not a valid cleaner: -%s"
+#~ msgstr "bukan pembersih yang valid: %s"
+
+#~ msgid "Free disk space"
+#~ msgstr "Ruang disk kosong"
+
+#~ msgid "This option is very slow."
+#~ msgstr "Pilihan ini sangat lambat."
+
+#, python-format
+#~ msgid "Overwrite free disk space %s"
+#~ msgstr "Timpakan ruang disk kosong %s"
+
+#~ msgid "Whitelist"
+#~ msgstr "Daftar putih"
+
+#~ msgid "Error"
+#~ msgstr "Galat"
+
+#~ msgid "Quit"
+#~ msgstr "Keluar"
+
+#~ msgid ""
+#~ "Wiping free disk space erases remnants of files that were deleted without "
+#~ "shredding. It does not free up space."
+#~ msgstr ""
+#~ "Menyapu ruang kosong diska akan menghilangkan sisa-sisa berkas yang tidak "
+#~ "dihapus secara total. Hal ini tidak akan menambahkan ruang kosong."
+
+#~ msgid "Audio player"
+#~ msgstr "Pemutar audio"
+
+#, python-format
+#~ msgid "Cleaner is not usable on this OS because it has no actions: %s"
+#~ msgstr ""
+#~ "Pembersih tidak dapat digunakan pada OS ini karena tidak ada tindakan: %s"
+
+#, python-brace-format
+#~ msgid "Wiping path {pathname} with file system type {fstype}"
+#~ msgstr "Menghapus jalur {pathname} dengan tipe sistem berkas {fstype}"
+
+#~ msgid "IRC client formerly known as XChat"
+#~ msgstr "Klien IRC yang sebelumnya dikenal sebagai XChat"
+
+#~ msgid "Widgets for the desktop"
+#~ msgstr "Gawit untuk destop"
+
+#, python-format
+#~ msgid "Wiping path: %s"
+#~ msgstr "Menyapu alamat: %s"
+
+#~ msgid ""
+#~ "Error loading the SQLite module: the antivirus software may be blocking "
+#~ "it."
+#~ msgstr ""
+#~ "Gagal memuat modul SQLite: mungkin diblokir oleh perangkat lunak antvirus."
+
+#, fuzzy
+#~ msgid ""
+#~ "The file python3.dll was found in c:\\ or c:\\dlls, which indicates a "
+#~ "possible attempt at DLL search-order hijacking."
+#~ msgstr ""
+#~ "Berkas python3.dll ditemukan di c:\\ atau c:\\dlls yang menunjukkan "
+#~ "kemungkinan upaya pembajakan pada pencarian DLL."
+
+#~ msgid "Warning"
+#~ msgstr "Peringatan"

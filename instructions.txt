@@ -1,0 +1,18 @@
+1. Create a folder 'dependencies' inside scour-cleanup-win project
+2. install Microsoft Visual C++ 14.0  or greater using this link :  https://visualstudio.microsoft.com/visual-cpp-build-tools/
+   ---during installation make sure Desktop development with C++ should select
+3. Run build-environment-install.bat file from this directory. This downloads all software required for building or running Scour cleaner locally
+   cd dependencies
+   ..\windows\build-environment-install.bat
+4. Go back to scour-cleanup-win root directory
+   cd ../
+5. .\dependencies\vcpkg_installed\x86-windows\tools\python3\python.exe cleanup.py 
+
+Extra steps for building the executable and installer
+
+5. Open Ubuntu (WSL)
+6. cd /mnt/c/Sreenivas/SVN/scour/scour-cleanup-win  (drive C is mounted on /mnt directory)
+7. sudo apt install make gettext automake
+8. make -C po local
+9. Download and install NSIS (https://nsis.sourceforge.io/Download)
+10. .\dependencies\vcpkg_installed\x86-windows\tools\python3\python.exe -m windows.setup

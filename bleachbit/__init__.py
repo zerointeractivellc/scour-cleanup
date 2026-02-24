@@ -1,0 +1,268 @@
+# vim: ts=4:sw=4:expandtab
+# -*- coding: UTF-8 -*-
+
+# BleachBit
+# Copyright (C) 2008-2025 Andrew Ziem
+# https://www.bleachbit.org
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program.  If not, see <http://www.gnu.org/licenses/>.
+
+"""
+Code that is commonly shared throughout BleachBit
+"""
+
+import os
+import re
+import sys
+import getpass
+from bleachbit import Log
+from configparser import RawConfigParser, NoOptionError  # used in other files
+
+APP_VERSION = "1.0.0"
+APP_NAME = "Scour CleanUp"
+APP_URL = "https://www.scour.com"
+APP_COPYRIGHT = "Scour CleanUp is based on BleachBit.\n Original Copyright (C) Andrew Ziem and contributors.\n Modifications (C) 2026 Zero Interactive LLC.\n Licensed under <a href=\"https://www.gnu.org/licenses/gpl-3.0.txt\">GNU General Public License v3</a>.\n\n This program is distributed without any warranty.\n The corresponding source code for this version is available <a href=\"https://github.com/your-repo/scour-cleanup\">here</a>."
+
+socket_timeout = 10
+
+if sys.version_info < (3, 8, 0):
+    print('Scour CleanUp requires Python version 3.8 or later')
+    sys.exit(1)
+
+if hasattr(sys, 'frozen') and sys.frozen == 'windows_exe':
+    stdout_encoding = 'utf-8'
+else:
+    stdout_encoding = sys.stdout.encoding
+
+logger = Log.init_log()
+
+# Setting below value to false disables update notification (useful
+# for packages in repositories).
+online_update_notification_enabled = True
+
+#
+# Paths
+#
+
+# Windows
+bleachbit_exe_path = None
+if hasattr(sys, 'frozen'):
+    # running frozen in py2exe
+    bleachbit_exe_path = os.path.dirname(sys.executable)
+else:
+    # __file__ is absolute path to __init__.py
+    bleachbit_exe_path = os.path.dirname(os.path.dirname(__file__))
+
+# license
+license_filename = None
+license_filenames = ('/usr/share/common-licenses/GPL-3',  # Debian, Ubuntu
+                     # Microsoft Windows
+                     os.path.join(bleachbit_exe_path, 'COPYING'),
+                     '/usr/share/doc/bleachbit-' + APP_VERSION + '/COPYING',  # CentOS, Fedora, RHEL
+                     '/usr/share/licenses/bleachbit/COPYING',  # Fedora 21+, RHEL 7+
+                     '/usr/share/doc/packages/bleachbit/COPYING',  # OpenSUSE 11.1
+                     '/usr/pkg/share/doc/bleachbit/COPYING',  # NetBSD 5
+                     '/usr/share/licenses/common/GPL3/license.txt')  # Arch Linux
+for lf in license_filenames:
+    if os.path.exists(lf):
+        license_filename = lf
+        break
+
+# configuration
+portable_mode = False
+options_dir = None
+if 'posix' == os.name:
+    # os.path.expanduser('~') returns '~' unchanged when HOME is unset
+    # and the user has no passwd entry (e.g., Docker containers).
+    if not os.getenv('HOME'):
+        _home = os.path.expanduser('~')
+        if _home == '~':
+            _home = '/tmp'
+            logger.warning('HOME not set and no passwd entry; using %s', _home)
+        os.environ['HOME'] = _home
+    options_dir = os.path.expanduser("~/.config/scour-cleanup")
+elif 'nt' == os.name:
+    os.environ.pop('FONTCONFIG_FILE', None)
+    if os.path.exists(os.path.join(bleachbit_exe_path, 'scour-cleanup.ini')):
+        # portable mode
+        portable_mode = True
+        options_dir = bleachbit_exe_path
+    else:
+        # installed mode
+        options_dir = os.path.expandvars(r"${APPDATA}\Scour CleanUp")
+
+try:
+    options_dir = os.environ['BLEACHBIT_TEST_OPTIONS_DIR']
+except KeyError:
+    pass
+
+options_file = os.path.join(options_dir, "scour-cleanup.ini")
+
+# check whether the application is running from the source tree
+if not portable_mode:
+    paths = (
+        '../cleaners',
+        '../Makefile',
+        '../COPYING')
+    existing = (
+        os.path.exists(os.path.join(bleachbit_exe_path, path))
+        for path in paths)
+    portable_mode = all(existing)
+
+# personal cleaners
+personal_cleaners_dir = os.path.join(options_dir, "cleaners")
+
+# system cleaners
+# On Windows in portable mode, the bleachbit_exe_path is equal to
+# options_dir, so be careful that system_cleaner_dir is not set to
+# personal_cleaners_dir.
+if os.path.isdir(os.path.join(bleachbit_exe_path, 'cleaners')) and not portable_mode:
+    system_cleaners_dir = os.path.join(bleachbit_exe_path, 'cleaners')
+elif sys.platform in ('linux', 'darwin'):
+    system_cleaners_dir = '/usr/share/scour-cleanup/cleaners'
+elif sys.platform == 'win32':
+    system_cleaners_dir = os.path.join(bleachbit_exe_path, 'share\\cleaners\\')
+elif sys.platform[:6] == 'netbsd':
+    system_cleaners_dir = '/usr/pkg/share/scour-cleanup/cleaners'
+elif sys.platform.startswith('openbsd') or sys.platform.startswith('freebsd'):
+    system_cleaners_dir = '/usr/local/share/scour-cleanup/cleaners'
+else:
+    system_cleaners_dir = None
+    logger.warning(
+        'unknown system cleaners directory for platform %s ', sys.platform)
+
+# local cleaners directory for running without installation (Windows or Linux)
+local_cleaners_dir = None
+if portable_mode:
+    local_cleaners_dir = os.path.join(bleachbit_exe_path, 'cleaners')
+
+
+def get_share_dirs():
+    """Return ordered list of directories to search for shared data files."""
+    if hasattr(sys, 'frozen'):
+        # frozen in py2exe
+        base_dirs = [
+            os.path.join(bleachbit_exe_path, 'share'),
+            bleachbit_exe_path,
+        ]
+    else:
+        # installed .rpm has `__file__` = "/usr/share/bleachbit/__init__.py",
+        # so that dirname() is the share directory.
+        package_dir = os.path.dirname(__file__)
+        # When running from source, share directory is `../share/` from `__init__.py`.
+        repo_root = os.path.normpath(os.path.join(package_dir, '..'))
+        base_dirs = [
+            package_dir,
+            os.path.join(repo_root, 'share')
+        ]
+    if system_cleaners_dir:
+        # One directory up from the system cleaners directory.
+        # This works when installed, like under `/usr/share`.
+        base_dirs.append(os.path.dirname(system_cleaners_dir))
+    # Remove duplicates while preserving the order.
+    seen = set()
+    unique_dirs = []
+    for base_dir in base_dirs:
+        if base_dir in seen:
+            continue
+        seen.add(base_dir)
+        unique_dirs.append(base_dir)
+    return unique_dirs
+
+
+def get_share_path(filename):
+    """Return path to a shared data file if it exists, else None."""
+    for base_dir in get_share_dirs():
+        candidate = os.path.normpath(os.path.join(base_dir, filename))
+        if os.path.exists(candidate):
+            return candidate
+    logger.error('unknown location for %s', filename)
+    return None
+
+
+# windows10 theme
+windows10_theme_path = os.path.normpath(
+    os.path.join(bleachbit_exe_path, 'themes/windows10'))
+
+# application icon
+__icons = (
+    '/usr/share/pixmaps/scour.png',  # Linux
+    '/usr/pkg/share/pixmaps/scour.png',  # NetBSD
+    '/usr/local/share/pixmaps/scour.png',  # FreeBSD and OpenBSD
+    os.path.normpath(os.path.join(bleachbit_exe_path,
+                                  'share\\scour.png')),  # Windows
+    # When running from source (i.e., not installed).
+    os.path.normpath(os.path.join(bleachbit_exe_path, 'scour.png')),
+)
+appicon_path = None
+for __icon in __icons:
+    if os.path.exists(__icon):
+        appicon_path = __icon
+
+# locale directory
+if os.path.exists("./locale/"):
+    # local locale (personal)
+    locale_dir = os.path.abspath("./locale/")
+# system-wide installed locale
+elif sys.platform in ('linux', 'darwin'):
+    locale_dir = "/usr/share/locale/"
+elif sys.platform == "win32":
+    locale_dir = os.path.join(bleachbit_exe_path, "share\\locale\\")
+elif sys.platform[:6] == "netbsd":
+    locale_dir = "/usr/pkg/share/locale/"
+elif sys.platform.startswith("openbsd") or sys.platform.startswith("freebsd"):
+    locale_dir = "/usr/local/share/locale/"
+
+
+#
+# URLs
+#
+base_url = "https://update.bleachbit.org"
+help_contents_url = "https://www.scour.com/help"
+update_check_url = "%s/update/%s" % (base_url, APP_VERSION)
+
+# set up environment variables
+if 'nt' == os.name:
+    from bleachbit import Windows
+    Windows.setup_environment()
+
+if 'posix' == os.name:
+    # Set fallbacks for environment variables.
+    envs = {
+        'PATH': '/usr/bin:/bin:/usr/sbin:/sbin',
+        'XDG_CACHE_HOME': os.path.expanduser('~/.cache'),
+        'XDG_CONFIG_HOME': os.path.expanduser('~/.config'),
+        'XDG_DATA_HOME': os.path.expanduser('~/.local/share')
+    }
+    if not os.getenv('USER'):
+        try:
+            envs['USER'] = getpass.getuser()
+        except (OSError, KeyError):
+            pass
+    for varname, value in envs.items():
+        if not os.getenv(varname):
+            os.environ[varname] = value
+
+# should be re.IGNORECASE on macOS
+fs_scan_re_flags = 0 if os.name == 'posix' else re.IGNORECASE
+
+if 'win32' == sys.platform:
+    import win32process
+
+    for process in win32process.EnumProcessModules(-1):
+        name = win32process.GetModuleFileNameEx(-1, process)
+        if re.search(r'python\d+.dll$', name, re.IGNORECASE):
+            bindir = os.path.dirname(name)
+            os.environ['GDK_PIXBUF_MODULE_FILE'] = os.path.join(
+                bindir, 'lib', 'gdk-pixbuf-2.0', '2.10.0', 'loaders.cache')
